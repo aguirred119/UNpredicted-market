@@ -12,7 +12,7 @@
       "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_12_ATL_MIN-form-v1",
-      "checkedAt": "2026-11-27T21:27:50.968Z"
+      "checkedAt": "2026-11-28T20:20:05.953Z"
     },
     {
       "league": "NFL",
@@ -24,7 +24,7 @@
       "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_12_BAL_HOU-form-v1",
-      "checkedAt": "2026-11-27T21:27:50.968Z"
+      "checkedAt": "2026-11-28T20:20:05.953Z"
     },
     {
       "league": "NFL",
@@ -36,7 +36,7 @@
       "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_12_NO_CIN-form-v1",
-      "checkedAt": "2026-11-27T21:27:50.968Z"
+      "checkedAt": "2026-11-28T20:20:05.953Z"
     },
     {
       "league": "NFL",
@@ -48,7 +48,7 @@
       "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_12_NYG_IND-form-v1",
-      "checkedAt": "2026-11-27T21:27:50.968Z"
+      "checkedAt": "2026-11-28T20:20:05.953Z"
     },
     {
       "league": "NFL",
@@ -60,7 +60,7 @@
       "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_12_NYJ_MIA-form-v1",
-      "checkedAt": "2026-11-27T21:27:50.968Z"
+      "checkedAt": "2026-11-28T20:20:05.953Z"
     },
     {
       "league": "NFL",
@@ -72,7 +72,7 @@
       "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_12_TEN_JAX-form-v1",
-      "checkedAt": "2026-11-27T21:27:50.968Z"
+      "checkedAt": "2026-11-28T20:20:05.953Z"
     },
     {
       "league": "NFL",
@@ -84,7 +84,7 @@
       "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_12_NE_LAC-form-v1",
-      "checkedAt": "2026-11-27T21:27:50.968Z"
+      "checkedAt": "2026-11-28T20:20:05.953Z"
     },
     {
       "league": "NFL",
@@ -96,7 +96,7 @@
       "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_12_SEA_SF-form-v1",
-      "checkedAt": "2026-11-27T21:27:50.968Z"
+      "checkedAt": "2026-11-28T20:20:05.953Z"
     },
     {
       "league": "NFL",
@@ -108,7 +108,7 @@
       "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_12_WAS_ARI-form-v1",
-      "checkedAt": "2026-11-27T21:27:50.968Z"
+      "checkedAt": "2026-11-28T20:20:05.953Z"
     },
     {
       "league": "NFL",
@@ -117,21 +117,33 @@
       "home": "Cleveland Browns",
       "away": "Las Vegas Raiders",
       "eventStart": "2026-11-30T01:20:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_12_LV_CLE-form-v1",
-      "checkedAt": "2026-11-27T21:27:50.968Z"
+      "checkedAt": "2026-11-28T20:20:05.953Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "2cdaecba7c0bff9b58a48a82e6ee17a7",
+      "sourceGameId": "2026_12_CAR_TB",
+      "home": "Tampa Bay Buccaneers",
+      "away": "Carolina Panthers",
+      "eventStart": "2026-12-01T01:15:00.000Z",
+      "status": "published",
+      "reasons": [],
+      "forecastId": "nfl-2026_12_CAR_TB-form-v1",
+      "checkedAt": "2026-11-28T20:20:05.953Z"
     }
   ],
   "mode": "experimental",
-  "lastAttemptAt": "2026-11-27T21:27:48.670Z",
+  "lastAttemptAt": "2026-11-28T20:20:03.872Z",
   "state": "published",
   "publishedThisRun": 1,
-  "gradedThisRun": 0,
+  "gradedThisRun": 2,
   "skipped": [],
   "cadence": "Daily, approximately 05:27 Pacific daylight time / 04:27 Pacific standard time. Scheduled jobs can be delayed.",
   "grading": "Completed results from the licensed historical source, at least 48 hours after scheduled start. Postponed, changed or ambiguous events remain pending for review.",
-  "sourceThrough": "2026-11-24T01:15:00.000Z",
-  "scheduleAsOf": "2026-11-27T21:27:50.922Z",
-  "completedAt": "2026-11-27T21:27:51.002Z"
+  "sourceThrough": "2026-11-26T18:00:00.000Z",
+  "scheduleAsOf": "2026-11-28T20:20:05.935Z",
+  "completedAt": "2026-11-28T20:20:06.020Z"
 }
