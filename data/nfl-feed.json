@@ -4,87 +4,17 @@
   "checks": [
     {
       "league": "NFL",
-      "eventId": "6a05021bdb6bab24b9bb381ffff10f0c",
-      "sourceGameId": "2026_12_ATL_MIN",
-      "home": "Minnesota Vikings",
-      "away": "Atlanta Falcons",
-      "eventStart": "2026-11-29T18:00:00.000Z",
-      "status": "already-published",
-      "reasons": [],
-      "forecastId": "nfl-2026_12_ATL_MIN-form-v1",
-      "checkedAt": "2026-11-28T20:20:05.953Z"
-    },
-    {
-      "league": "NFL",
-      "eventId": "60d0c074801985c1062795362a24200e",
-      "sourceGameId": "2026_12_BAL_HOU",
-      "home": "Houston Texans",
-      "away": "Baltimore Ravens",
-      "eventStart": "2026-11-29T18:00:00.000Z",
-      "status": "already-published",
-      "reasons": [],
-      "forecastId": "nfl-2026_12_BAL_HOU-form-v1",
-      "checkedAt": "2026-11-28T20:20:05.953Z"
-    },
-    {
-      "league": "NFL",
-      "eventId": "f7d3ae7a8fe2438cef7d7d7bc67e31db",
-      "sourceGameId": "2026_12_NO_CIN",
-      "home": "Cincinnati Bengals",
-      "away": "New Orleans Saints",
-      "eventStart": "2026-11-29T18:00:00.000Z",
-      "status": "already-published",
-      "reasons": [],
-      "forecastId": "nfl-2026_12_NO_CIN-form-v1",
-      "checkedAt": "2026-11-28T20:20:05.953Z"
-    },
-    {
-      "league": "NFL",
-      "eventId": "e9da808e36e1b7475698a57465ad4519",
-      "sourceGameId": "2026_12_NYG_IND",
-      "home": "Indianapolis Colts",
-      "away": "New York Giants",
-      "eventStart": "2026-11-29T18:00:00.000Z",
-      "status": "already-published",
-      "reasons": [],
-      "forecastId": "nfl-2026_12_NYG_IND-form-v1",
-      "checkedAt": "2026-11-28T20:20:05.953Z"
-    },
-    {
-      "league": "NFL",
-      "eventId": "5ea0e3ea5944b0ad5169f21c0787b331",
-      "sourceGameId": "2026_12_NYJ_MIA",
-      "home": "Miami Dolphins",
-      "away": "New York Jets",
-      "eventStart": "2026-11-29T18:00:00.000Z",
-      "status": "already-published",
-      "reasons": [],
-      "forecastId": "nfl-2026_12_NYJ_MIA-form-v1",
-      "checkedAt": "2026-11-28T20:20:05.953Z"
-    },
-    {
-      "league": "NFL",
-      "eventId": "81a8fee5b649a3ad5ad59e9528f2f376",
-      "sourceGameId": "2026_12_TEN_JAX",
-      "home": "Jacksonville Jaguars",
-      "away": "Tennessee Titans",
-      "eventStart": "2026-11-29T18:00:00.000Z",
-      "status": "already-published",
-      "reasons": [],
-      "forecastId": "nfl-2026_12_TEN_JAX-form-v1",
-      "checkedAt": "2026-11-28T20:20:05.953Z"
-    },
-    {
-      "league": "NFL",
       "eventId": "c64ceba13ede564e8658693e3171e7f9",
       "sourceGameId": "2026_12_NE_LAC",
       "home": "Los Angeles Chargers",
       "away": "New England Patriots",
       "eventStart": "2026-11-29T21:05:00.000Z",
-      "status": "already-published",
-      "reasons": [],
-      "forecastId": "nfl-2026_12_NE_LAC-form-v1",
-      "checkedAt": "2026-11-28T20:20:05.953Z"
+      "status": "blocked",
+      "reasons": [
+        "Less than 30 minutes before start"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-11-29T20:41:44.982Z"
     },
     {
       "league": "NFL",
@@ -96,7 +26,7 @@
       "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_12_SEA_SF-form-v1",
-      "checkedAt": "2026-11-28T20:20:05.953Z"
+      "checkedAt": "2026-11-29T20:41:44.982Z"
     },
     {
       "league": "NFL",
@@ -108,7 +38,7 @@
       "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_12_WAS_ARI-form-v1",
-      "checkedAt": "2026-11-28T20:20:05.953Z"
+      "checkedAt": "2026-11-29T20:41:44.982Z"
     },
     {
       "league": "NFL",
@@ -120,7 +50,7 @@
       "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_12_LV_CLE-form-v1",
-      "checkedAt": "2026-11-28T20:20:05.953Z"
+      "checkedAt": "2026-11-29T20:41:44.982Z"
     },
     {
       "league": "NFL",
@@ -129,21 +59,29 @@
       "home": "Tampa Bay Buccaneers",
       "away": "Carolina Panthers",
       "eventStart": "2026-12-01T01:15:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_12_CAR_TB-form-v1",
-      "checkedAt": "2026-11-28T20:20:05.953Z"
+      "checkedAt": "2026-11-29T20:41:44.982Z"
     }
   ],
   "mode": "experimental",
-  "lastAttemptAt": "2026-11-28T20:20:03.872Z",
-  "state": "published",
-  "publishedThisRun": 1,
-  "gradedThisRun": 2,
-  "skipped": [],
+  "lastAttemptAt": "2026-11-29T20:41:43.278Z",
+  "state": "waiting-for-eligible-games",
+  "publishedThisRun": 0,
+  "gradedThisRun": 3,
+  "skipped": [
+    {
+      "event": "New England Patriots at Los Angeles Chargers",
+      "eventStart": "2026-11-29T21:05:00.000Z",
+      "reasons": [
+        "Less than 30 minutes before start"
+      ]
+    }
+  ],
   "cadence": "Daily, approximately 05:27 Pacific daylight time / 04:27 Pacific standard time. Scheduled jobs can be delayed.",
   "grading": "Completed results from the licensed historical source, at least 48 hours after scheduled start. Postponed, changed or ambiguous events remain pending for review.",
-  "sourceThrough": "2026-11-26T18:00:00.000Z",
-  "scheduleAsOf": "2026-11-28T20:20:05.935Z",
-  "completedAt": "2026-11-28T20:20:06.020Z"
+  "sourceThrough": "2026-11-27T20:00:00.000Z",
+  "scheduleAsOf": "2026-11-29T20:41:44.960Z",
+  "completedAt": "2026-11-29T20:41:45.028Z"
 }
