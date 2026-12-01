@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "retrospective-research",
-  "generatedAt": "2026-11-29T20:41:43.279Z",
+  "generatedAt": "2026-12-01T02:37:52.449Z",
   "dataThrough": "2026-11-27T20:00:00.000Z",
   "holdoutSeasons": [
     2024,
@@ -15,12 +15,12 @@
     "sources": [
       {
         "url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
-        "sha256": "60d109b5580d4e4515427b56ddd31124cadda845c6b8c85f3b33d15563431db1"
+        "sha256": "0241837681adb299862ffbedfcde23df57122557748140ec6864554c4a8b7600"
       }
     ]
   },
   "processing": {
-    "excluded": 5195,
+    "excluded": 5205,
     "completedGames": 2249,
     "lagHours": 48,
     "minimumGamesPerTeam": 4,
@@ -147,7 +147,7 @@
     "season": 2026,
     "window": 8,
     "lagHours": 48,
-    "cutoff": "2026-11-27T20:41:43.279Z",
+    "cutoff": "2026-11-29T02:37:52.449Z",
     "completedGames": 159,
     "dataThrough": "2026-11-27T20:00:00.000Z",
     "teams": [
@@ -1851,650 +1851,118 @@
   },
   "upcoming": [
     {
-      "sourceEventId": "2026_12_NE_LAC",
-      "home": "Los Angeles Chargers",
-      "away": "New England Patriots",
-      "event": "New England Patriots at Los Angeles Chargers",
-      "eventStart": "2026-11-29T21:05:00.000Z",
+      "sourceEventId": "2026_13_KC_LA",
+      "home": "Los Angeles Rams",
+      "away": "Kansas City Chiefs",
+      "event": "Kansas City Chiefs at Los Angeles Rams",
+      "eventStart": "2026-12-04T01:15:00.000Z",
       "form": {
         "season": 2026,
         "window": 8,
         "lagHours": 48,
-        "cutoff": "2026-11-27T21:05:00.000Z",
+        "cutoff": "2026-12-02T01:15:00.000Z",
         "home": {
-          "team": "Los Angeles Chargers",
+          "team": "Los Angeles Rams",
           "count": 8,
-          "wins": 1,
-          "losses": 7,
+          "wins": 6,
+          "losses": 2,
           "ties": 0,
-          "averageMargin": -9.25,
-          "averageScored": 17.5,
-          "averageAllowed": 26.75,
-          "inputAsOf": "2026-11-22T21:05:00.000Z",
+          "averageMargin": 9.5,
+          "averageScored": 26.625,
+          "averageAllowed": 17.125,
+          "inputAsOf": "2026-11-26T01:00:00.000Z",
           "recent": [
             {
-              "date": "2026-11-22T21:05:00.000Z",
-              "opponent": "New York Jets",
-              "venue": "home",
-              "scored": 24,
-              "allowed": 27,
-              "result": "L"
-            },
-            {
-              "date": "2026-11-17T01:15:00.000Z",
-              "opponent": "Baltimore Ravens",
-              "venue": "away",
-              "scored": 23,
-              "allowed": 20,
-              "result": "W"
-            },
-            {
-              "date": "2026-11-08T21:05:00.000Z",
-              "opponent": "Houston Texans",
-              "venue": "home",
-              "scored": 22,
-              "allowed": 44,
-              "result": "L"
-            },
-            {
-              "date": "2026-11-01T21:05:00.000Z",
-              "opponent": "Los Angeles Rams",
-              "venue": "away",
-              "scored": 9,
-              "allowed": 24,
-              "result": "L"
-            },
-            {
-              "date": "2026-10-18T20:25:00.000Z",
-              "opponent": "Kansas City Chiefs",
-              "venue": "away",
-              "scored": 6,
-              "allowed": 22,
-              "result": "L"
-            }
-          ]
-        },
-        "away": {
-          "team": "New England Patriots",
-          "count": 8,
-          "wins": 5,
-          "losses": 3,
-          "ties": 0,
-          "averageMargin": 0.875,
-          "averageScored": 25.125,
-          "averageAllowed": 24.25,
-          "inputAsOf": "2026-11-08T21:25:00.000Z",
-          "recent": [
-            {
-              "date": "2026-11-08T21:25:00.000Z",
+              "date": "2026-11-26T01:00:00.000Z",
               "opponent": "Green Bay Packers",
               "venue": "home",
-              "scored": 27,
-              "allowed": 45,
-              "result": "L"
-            },
-            {
-              "date": "2026-11-01T21:25:00.000Z",
-              "opponent": "Miami Dolphins",
-              "venue": "away",
-              "scored": 24,
-              "allowed": 19,
-              "result": "W"
-            },
-            {
-              "date": "2026-10-23T00:15:00.000Z",
-              "opponent": "Chicago Bears",
-              "venue": "away",
-              "scored": 24,
-              "allowed": 30,
-              "result": "L"
-            },
-            {
-              "date": "2026-10-18T17:00:00.000Z",
-              "opponent": "New York Jets",
-              "venue": "home",
               "scored": 26,
-              "allowed": 19,
-              "result": "W"
-            },
-            {
-              "date": "2026-10-11T17:00:00.000Z",
-              "opponent": "Las Vegas Raiders",
-              "venue": "home",
-              "scored": 45,
-              "allowed": 17,
-              "result": "W"
-            }
-          ]
-        }
-      },
-      "eligible": true,
-      "reasons": [],
-      "features": {
-        "x": [
-          -10.125,
-          -0.5
-        ],
-        "inputAsOf": "2026-11-22T21:05:00.000Z",
-        "oldestLatest": "2026-11-08T21:25:00.000Z",
-        "sampleSizes": [
-          8,
-          8
-        ]
-      }
-    },
-    {
-      "sourceEventId": "2026_12_SEA_SF",
-      "home": "San Francisco 49ers",
-      "away": "Seattle Seahawks",
-      "event": "Seattle Seahawks at San Francisco 49ers",
-      "eventStart": "2026-11-29T21:25:00.000Z",
-      "form": {
-        "season": 2026,
-        "window": 8,
-        "lagHours": 48,
-        "cutoff": "2026-11-27T21:25:00.000Z",
-        "home": {
-          "team": "San Francisco 49ers",
-          "count": 8,
-          "wins": 7,
-          "losses": 1,
-          "ties": 0,
-          "averageMargin": 8.125,
-          "averageScored": 31.75,
-          "averageAllowed": 23.625,
-          "inputAsOf": "2026-11-15T21:25:00.000Z",
-          "recent": [
-            {
-              "date": "2026-11-15T21:25:00.000Z",
-              "opponent": "Dallas Cowboys",
-              "venue": "away",
-              "scored": 46,
-              "allowed": 40,
-              "result": "W"
-            },
-            {
-              "date": "2026-11-08T21:25:00.000Z",
-              "opponent": "Las Vegas Raiders",
-              "venue": "home",
-              "scored": 38,
-              "allowed": 17,
-              "result": "W"
-            },
-            {
-              "date": "2026-10-25T17:00:00.000Z",
-              "opponent": "Atlanta Falcons",
-              "venue": "away",
-              "scored": 20,
-              "allowed": 29,
-              "result": "L"
-            },
-            {
-              "date": "2026-10-20T00:15:00.000Z",
-              "opponent": "Washington Commanders",
-              "venue": "home",
-              "scored": 23,
-              "allowed": 17,
-              "result": "W"
-            },
-            {
-              "date": "2026-10-11T20:25:00.000Z",
-              "opponent": "Seattle Seahawks",
-              "venue": "away",
-              "scored": 32,
-              "allowed": 29,
-              "result": "W"
-            }
-          ]
-        },
-        "away": {
-          "team": "Seattle Seahawks",
-          "count": 8,
-          "wins": 4,
-          "losses": 4,
-          "ties": 0,
-          "averageMargin": 2.625,
-          "averageScored": 22.375,
-          "averageAllowed": 19.75,
-          "inputAsOf": "2026-11-15T21:05:00.000Z",
-          "recent": [
-            {
-              "date": "2026-11-15T21:05:00.000Z",
-              "opponent": "Las Vegas Raiders",
-              "venue": "away",
-              "scored": 21,
               "allowed": 13,
               "result": "W"
             },
             {
-              "date": "2026-11-08T21:25:00.000Z",
+              "date": "2026-11-15T21:05:00.000Z",
               "opponent": "Arizona Cardinals",
-              "venue": "home",
-              "scored": 17,
-              "allowed": 3,
+              "venue": "away",
+              "scored": 34,
+              "allowed": 6,
               "result": "W"
             },
             {
-              "date": "2026-11-03T01:15:00.000Z",
-              "opponent": "Chicago Bears",
-              "venue": "home",
-              "scored": 17,
-              "allowed": 34,
-              "result": "L"
-            },
-            {
-              "date": "2026-10-26T00:20:00.000Z",
-              "opponent": "Kansas City Chiefs",
-              "venue": "home",
+              "date": "2026-11-08T18:00:00.000Z",
+              "opponent": "Washington Commanders",
+              "venue": "away",
               "scored": 20,
-              "allowed": 3,
+              "allowed": 13,
               "result": "W"
             },
             {
-              "date": "2026-10-16T00:15:00.000Z",
-              "opponent": "Denver Broncos",
-              "venue": "away",
-              "scored": 14,
-              "allowed": 17,
-              "result": "L"
-            }
-          ]
-        }
-      },
-      "eligible": true,
-      "reasons": [],
-      "features": {
-        "x": [
-          5.5,
-          0.375
-        ],
-        "inputAsOf": "2026-11-15T21:25:00.000Z",
-        "oldestLatest": "2026-11-15T21:05:00.000Z",
-        "sampleSizes": [
-          8,
-          8
-        ]
-      }
-    },
-    {
-      "sourceEventId": "2026_12_WAS_ARI",
-      "home": "Arizona Cardinals",
-      "away": "Washington Commanders",
-      "event": "Washington Commanders at Arizona Cardinals",
-      "eventStart": "2026-11-29T21:25:00.000Z",
-      "form": {
-        "season": 2026,
-        "window": 8,
-        "lagHours": 48,
-        "cutoff": "2026-11-27T21:25:00.000Z",
-        "home": {
-          "team": "Arizona Cardinals",
-          "count": 8,
-          "wins": 2,
-          "losses": 6,
-          "ties": 0,
-          "averageMargin": -14.25,
-          "averageScored": 16,
-          "averageAllowed": 30.25,
-          "inputAsOf": "2026-11-22T18:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-11-22T18:00:00.000Z",
-              "opponent": "Kansas City Chiefs",
-              "venue": "away",
-              "scored": 7,
-              "allowed": 34,
-              "result": "L"
-            },
-            {
-              "date": "2026-11-15T21:05:00.000Z",
-              "opponent": "Los Angeles Rams",
+              "date": "2026-11-01T21:05:00.000Z",
+              "opponent": "Los Angeles Chargers",
               "venue": "home",
-              "scored": 6,
-              "allowed": 34,
-              "result": "L"
-            },
-            {
-              "date": "2026-11-08T21:25:00.000Z",
-              "opponent": "Seattle Seahawks",
-              "venue": "away",
-              "scored": 3,
-              "allowed": 17,
-              "result": "L"
-            },
-            {
-              "date": "2026-11-01T18:00:00.000Z",
-              "opponent": "Dallas Cowboys",
-              "venue": "away",
-              "scored": 33,
-              "allowed": 30,
-              "result": "W"
-            },
-            {
-              "date": "2026-10-25T20:05:00.000Z",
-              "opponent": "Denver Broncos",
-              "venue": "home",
-              "scored": 16,
-              "allowed": 30,
-              "result": "L"
-            }
-          ]
-        },
-        "away": {
-          "team": "Washington Commanders",
-          "count": 8,
-          "wins": 4,
-          "losses": 3,
-          "ties": 1,
-          "averageMargin": -0.75,
-          "averageScored": 22.875,
-          "averageAllowed": 23.625,
-          "inputAsOf": "2026-11-24T01:15:00.000Z",
-          "recent": [
-            {
-              "date": "2026-11-24T01:15:00.000Z",
-              "opponent": "Cincinnati Bengals",
-              "venue": "home",
-              "scored": 22,
-              "allowed": 20,
-              "result": "W"
-            },
-            {
-              "date": "2026-11-13T01:15:00.000Z",
-              "opponent": "New York Giants",
-              "venue": "away",
               "scored": 24,
-              "allowed": 21,
-              "result": "W"
-            },
-            {
-              "date": "2026-11-08T18:00:00.000Z",
-              "opponent": "Los Angeles Rams",
-              "venue": "home",
-              "scored": 13,
-              "allowed": 20,
-              "result": "L"
-            },
-            {
-              "date": "2026-11-02T01:20:00.000Z",
-              "opponent": "Philadelphia Eagles",
-              "venue": "home",
-              "scored": 27,
-              "allowed": 10,
-              "result": "W"
-            },
-            {
-              "date": "2026-10-20T00:15:00.000Z",
-              "opponent": "San Francisco 49ers",
-              "venue": "away",
-              "scored": 17,
-              "allowed": 23,
-              "result": "L"
-            }
-          ]
-        }
-      },
-      "eligible": true,
-      "reasons": [],
-      "features": {
-        "x": [
-          -13.5,
-          -0.25
-        ],
-        "inputAsOf": "2026-11-24T01:15:00.000Z",
-        "oldestLatest": "2026-11-22T18:00:00.000Z",
-        "sampleSizes": [
-          8,
-          8
-        ]
-      }
-    },
-    {
-      "sourceEventId": "2026_12_LV_CLE",
-      "home": "Cleveland Browns",
-      "away": "Las Vegas Raiders",
-      "event": "Las Vegas Raiders at Cleveland Browns",
-      "eventStart": "2026-11-30T01:20:00.000Z",
-      "form": {
-        "season": 2026,
-        "window": 8,
-        "lagHours": 48,
-        "cutoff": "2026-11-28T01:20:00.000Z",
-        "home": {
-          "team": "Cleveland Browns",
-          "count": 8,
-          "wins": 5,
-          "losses": 3,
-          "ties": 0,
-          "averageMargin": -1.5,
-          "averageScored": 19.375,
-          "averageAllowed": 20.875,
-          "inputAsOf": "2026-11-15T18:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-11-15T18:00:00.000Z",
-              "opponent": "Houston Texans",
-              "venue": "home",
-              "scored": 27,
-              "allowed": 24,
-              "result": "W"
-            },
-            {
-              "date": "2026-11-08T18:00:00.000Z",
-              "opponent": "New Orleans Saints",
-              "venue": "away",
-              "scored": 22,
-              "allowed": 23,
-              "result": "L"
-            },
-            {
-              "date": "2026-11-01T18:00:00.000Z",
-              "opponent": "Pittsburgh Steelers",
-              "venue": "away",
-              "scored": 6,
-              "allowed": 27,
-              "result": "L"
-            },
-            {
-              "date": "2026-10-25T17:00:00.000Z",
-              "opponent": "Tennessee Titans",
-              "venue": "away",
-              "scored": 27,
-              "allowed": 24,
-              "result": "W"
-            },
-            {
-              "date": "2026-10-18T17:00:00.000Z",
-              "opponent": "Baltimore Ravens",
-              "venue": "home",
-              "scored": 13,
-              "allowed": 10,
-              "result": "W"
-            }
-          ]
-        },
-        "away": {
-          "team": "Las Vegas Raiders",
-          "count": 8,
-          "wins": 1,
-          "losses": 7,
-          "ties": 0,
-          "averageMargin": -10.75,
-          "averageScored": 23.375,
-          "averageAllowed": 34.125,
-          "inputAsOf": "2026-11-22T21:25:00.000Z",
-          "recent": [
-            {
-              "date": "2026-11-22T21:25:00.000Z",
-              "opponent": "Denver Broncos",
-              "venue": "away",
-              "scored": 24,
-              "allowed": 38,
-              "result": "L"
-            },
-            {
-              "date": "2026-11-15T21:05:00.000Z",
-              "opponent": "Seattle Seahawks",
-              "venue": "home",
-              "scored": 13,
-              "allowed": 21,
-              "result": "L"
-            },
-            {
-              "date": "2026-11-08T21:25:00.000Z",
-              "opponent": "San Francisco 49ers",
-              "venue": "away",
-              "scored": 17,
-              "allowed": 38,
-              "result": "L"
-            },
-            {
-              "date": "2026-11-01T18:00:00.000Z",
-              "opponent": "New York Jets",
-              "venue": "away",
-              "scored": 38,
-              "allowed": 33,
+              "allowed": 9,
               "result": "W"
             },
             {
               "date": "2026-10-25T20:25:00.000Z",
-              "opponent": "Los Angeles Rams",
-              "venue": "home",
-              "scored": 21,
-              "allowed": 35,
-              "result": "L"
-            }
-          ]
-        }
-      },
-      "eligible": true,
-      "reasons": [],
-      "features": {
-        "x": [
-          9.25,
-          0.5
-        ],
-        "inputAsOf": "2026-11-22T21:25:00.000Z",
-        "oldestLatest": "2026-11-15T18:00:00.000Z",
-        "sampleSizes": [
-          8,
-          8
-        ]
-      }
-    },
-    {
-      "sourceEventId": "2026_12_CAR_TB",
-      "home": "Tampa Bay Buccaneers",
-      "away": "Carolina Panthers",
-      "event": "Carolina Panthers at Tampa Bay Buccaneers",
-      "eventStart": "2026-12-01T01:15:00.000Z",
-      "form": {
-        "season": 2026,
-        "window": 8,
-        "lagHours": 48,
-        "cutoff": "2026-11-29T01:15:00.000Z",
-        "home": {
-          "team": "Tampa Bay Buccaneers",
-          "count": 8,
-          "wins": 3,
-          "losses": 5,
-          "ties": 0,
-          "averageMargin": 3,
-          "averageScored": 22.125,
-          "averageAllowed": 19.125,
-          "inputAsOf": "2026-11-22T18:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-11-22T18:00:00.000Z",
-              "opponent": "Detroit Lions",
+              "opponent": "Las Vegas Raiders",
               "venue": "away",
-              "scored": 21,
-              "allowed": 31,
-              "result": "L"
-            },
-            {
-              "date": "2026-11-09T01:20:00.000Z",
-              "opponent": "Chicago Bears",
-              "venue": "away",
-              "scored": 24,
-              "allowed": 27,
-              "result": "L"
-            },
-            {
-              "date": "2026-11-01T18:00:00.000Z",
-              "opponent": "Atlanta Falcons",
-              "venue": "home",
-              "scored": 16,
-              "allowed": 0,
+              "scored": 35,
+              "allowed": 21,
               "result": "W"
-            },
-            {
-              "date": "2026-10-25T17:00:00.000Z",
-              "opponent": "Carolina Panthers",
-              "venue": "away",
-              "scored": 43,
-              "allowed": 13,
-              "result": "W"
-            },
-            {
-              "date": "2026-10-18T17:00:00.000Z",
-              "opponent": "Pittsburgh Steelers",
-              "venue": "home",
-              "scored": 19,
-              "allowed": 26,
-              "result": "L"
             }
           ]
         },
         "away": {
-          "team": "Carolina Panthers",
+          "team": "Kansas City Chiefs",
           "count": 8,
-          "wins": 4,
-          "losses": 4,
+          "wins": 5,
+          "losses": 3,
           "ties": 0,
-          "averageMargin": -3,
-          "averageScored": 22.875,
-          "averageAllowed": 25.875,
-          "inputAsOf": "2026-11-22T18:00:00.000Z",
+          "averageMargin": 8.375,
+          "averageScored": 24.125,
+          "averageAllowed": 15.75,
+          "inputAsOf": "2026-11-27T01:20:00.000Z",
           "recent": [
             {
+              "date": "2026-11-27T01:20:00.000Z",
+              "opponent": "Buffalo Bills",
+              "venue": "away",
+              "scored": 10,
+              "allowed": 13,
+              "result": "L"
+            },
+            {
               "date": "2026-11-22T18:00:00.000Z",
-              "opponent": "Baltimore Ravens",
+              "opponent": "Arizona Cardinals",
               "venue": "home",
-              "scored": 35,
-              "allowed": 33,
+              "scored": 34,
+              "allowed": 7,
               "result": "W"
             },
             {
               "date": "2026-11-15T18:00:00.000Z",
-              "opponent": "New Orleans Saints",
+              "opponent": "Atlanta Falcons",
               "venue": "away",
-              "scored": 20,
-              "allowed": 17,
+              "scored": 35,
+              "allowed": 13,
               "result": "W"
             },
             {
               "date": "2026-11-08T18:00:00.000Z",
+              "opponent": "New York Jets",
+              "venue": "home",
+              "scored": 35,
+              "allowed": 12,
+              "result": "W"
+            },
+            {
+              "date": "2026-11-01T21:25:00.000Z",
               "opponent": "Denver Broncos",
-              "venue": "home",
-              "scored": 21,
-              "allowed": 26,
-              "result": "L"
-            },
-            {
-              "date": "2026-10-30T00:15:00.000Z",
-              "opponent": "Green Bay Packers",
               "venue": "away",
-              "scored": 19,
-              "allowed": 27,
-              "result": "L"
-            },
-            {
-              "date": "2026-10-25T17:00:00.000Z",
-              "opponent": "Tampa Bay Buccaneers",
-              "venue": "home",
-              "scored": 13,
-              "allowed": 43,
+              "scored": 24,
+              "allowed": 28,
               "result": "L"
             }
           ]
@@ -2504,11 +1972,11 @@
       "reasons": [],
       "features": {
         "x": [
-          6,
-          -0.125
+          1.125,
+          0.125
         ],
-        "inputAsOf": "2026-11-22T18:00:00.000Z",
-        "oldestLatest": "2026-11-22T18:00:00.000Z",
+        "inputAsOf": "2026-11-27T01:20:00.000Z",
+        "oldestLatest": "2026-11-26T01:00:00.000Z",
         "sampleSizes": [
           8,
           8

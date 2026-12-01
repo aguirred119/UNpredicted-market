@@ -4,84 +4,26 @@
   "checks": [
     {
       "league": "NFL",
-      "eventId": "c64ceba13ede564e8658693e3171e7f9",
-      "sourceGameId": "2026_12_NE_LAC",
-      "home": "Los Angeles Chargers",
-      "away": "New England Patriots",
-      "eventStart": "2026-11-29T21:05:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "Less than 30 minutes before start"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-11-29T20:41:44.982Z"
-    },
-    {
-      "league": "NFL",
-      "eventId": "d68dced0b26726890b9c79bd19a5ffe5",
-      "sourceGameId": "2026_12_SEA_SF",
-      "home": "San Francisco 49ers",
-      "away": "Seattle Seahawks",
-      "eventStart": "2026-11-29T21:25:00.000Z",
-      "status": "already-published",
+      "eventId": "06e52a676b516186989e3b181a37c8a7",
+      "sourceGameId": "2026_13_KC_LA",
+      "home": "Los Angeles Rams",
+      "away": "Kansas City Chiefs",
+      "eventStart": "2026-12-04T01:15:00.000Z",
+      "status": "published",
       "reasons": [],
-      "forecastId": "nfl-2026_12_SEA_SF-form-v1",
-      "checkedAt": "2026-11-29T20:41:44.982Z"
-    },
-    {
-      "league": "NFL",
-      "eventId": "69a1dbe9de3d3212c3a7a55be5d204ab",
-      "sourceGameId": "2026_12_WAS_ARI",
-      "home": "Arizona Cardinals",
-      "away": "Washington Commanders",
-      "eventStart": "2026-11-29T21:25:00.000Z",
-      "status": "already-published",
-      "reasons": [],
-      "forecastId": "nfl-2026_12_WAS_ARI-form-v1",
-      "checkedAt": "2026-11-29T20:41:44.982Z"
-    },
-    {
-      "league": "NFL",
-      "eventId": "eaa993c3d62d6b5aeb6142cdd7862fd5",
-      "sourceGameId": "2026_12_LV_CLE",
-      "home": "Cleveland Browns",
-      "away": "Las Vegas Raiders",
-      "eventStart": "2026-11-30T01:20:00.000Z",
-      "status": "already-published",
-      "reasons": [],
-      "forecastId": "nfl-2026_12_LV_CLE-form-v1",
-      "checkedAt": "2026-11-29T20:41:44.982Z"
-    },
-    {
-      "league": "NFL",
-      "eventId": "2cdaecba7c0bff9b58a48a82e6ee17a7",
-      "sourceGameId": "2026_12_CAR_TB",
-      "home": "Tampa Bay Buccaneers",
-      "away": "Carolina Panthers",
-      "eventStart": "2026-12-01T01:15:00.000Z",
-      "status": "already-published",
-      "reasons": [],
-      "forecastId": "nfl-2026_12_CAR_TB-form-v1",
-      "checkedAt": "2026-11-29T20:41:44.982Z"
+      "forecastId": "nfl-2026_13_KC_LA-form-v1",
+      "checkedAt": "2026-12-01T02:37:54.424Z"
     }
   ],
   "mode": "experimental",
-  "lastAttemptAt": "2026-11-29T20:41:43.278Z",
-  "state": "waiting-for-eligible-games",
-  "publishedThisRun": 0,
-  "gradedThisRun": 3,
-  "skipped": [
-    {
-      "event": "New England Patriots at Los Angeles Chargers",
-      "eventStart": "2026-11-29T21:05:00.000Z",
-      "reasons": [
-        "Less than 30 minutes before start"
-      ]
-    }
-  ],
+  "lastAttemptAt": "2026-12-01T02:37:52.449Z",
+  "state": "published",
+  "publishedThisRun": 1,
+  "gradedThisRun": 0,
+  "skipped": [],
   "cadence": "Daily, approximately 05:27 Pacific daylight time / 04:27 Pacific standard time. Scheduled jobs can be delayed.",
   "grading": "Completed results from the licensed historical source, at least 48 hours after scheduled start. Postponed, changed or ambiguous events remain pending for review.",
   "sourceThrough": "2026-11-27T20:00:00.000Z",
-  "scheduleAsOf": "2026-11-29T20:41:44.960Z",
-  "completedAt": "2026-11-29T20:41:45.028Z"
+  "scheduleAsOf": "2026-12-01T02:37:54.364Z",
+  "completedAt": "2026-12-01T02:37:54.461Z"
 }
