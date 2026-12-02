@@ -9,21 +9,21 @@
       "home": "Los Angeles Rams",
       "away": "Kansas City Chiefs",
       "eventStart": "2026-12-04T01:15:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_13_KC_LA-form-v1",
-      "checkedAt": "2026-12-01T02:37:54.424Z"
+      "checkedAt": "2026-12-02T10:59:23.967Z"
     }
   ],
   "mode": "experimental",
-  "lastAttemptAt": "2026-12-01T02:37:52.449Z",
-  "state": "published",
-  "publishedThisRun": 1,
-  "gradedThisRun": 0,
+  "lastAttemptAt": "2026-12-02T10:59:22.413Z",
+  "state": "waiting-for-eligible-games",
+  "publishedThisRun": 0,
+  "gradedThisRun": 10,
   "skipped": [],
   "cadence": "Daily, approximately 05:27 Pacific daylight time / 04:27 Pacific standard time. Scheduled jobs can be delayed.",
   "grading": "Completed results from the licensed historical source, at least 48 hours after scheduled start. Postponed, changed or ambiguous events remain pending for review.",
-  "sourceThrough": "2026-11-27T20:00:00.000Z",
-  "scheduleAsOf": "2026-12-01T02:37:54.364Z",
-  "completedAt": "2026-12-01T02:37:54.461Z"
+  "sourceThrough": "2026-11-30T01:20:00.000Z",
+  "scheduleAsOf": "2026-12-02T10:59:23.925Z",
+  "completedAt": "2026-12-02T10:59:24.117Z"
 }
