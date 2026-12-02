@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-01T03:01:37.189Z",
+  "lastAttemptAt": "2026-12-02T11:14:15.962Z",
   "cadence": "Daily retrieval; upstream community results are not guaranteed to update daily.",
   "leagues": {
     "Premier League": {
@@ -8,7 +8,7 @@
       "league": "Premier League",
       "season": "2026-27",
       "status": "descriptive-statistics",
-      "generatedAt": "2026-12-01T03:01:37.189Z",
+      "generatedAt": "2026-12-02T11:14:15.962Z",
       "dataThrough": "2026-09-20",
       "completedGames": 50,
       "source": {
@@ -26,7 +26,7 @@
         "excluded": 0,
         "limitations": "Community-maintained results can be delayed or corrected. Match dates have day precision; source kickoff times are not used. Only same-season domestic league games. No cup games, injuries, lineups, xG or model probabilities."
       },
-      "scheduleAsOf": "2026-12-01T03:01:37.994Z",
+      "scheduleAsOf": "2026-12-02T11:14:16.745Z",
       "scheduleState": "matched-schedule",
       "teams": [
         {
@@ -1369,10 +1369,6 @@
       ],
       "skipped": [
         {
-          "event": "Ipswich Town at Coventry City",
-          "reason": "No unique uncompleted source fixture for these teams and competition-local date"
-        },
-        {
           "event": "Fulham at Tottenham Hotspur",
           "reason": "No unique uncompleted source fixture for these teams and competition-local date"
         },
@@ -1395,7 +1391,7 @@
       "league": "La Liga",
       "season": "2026-27",
       "status": "descriptive-statistics",
-      "generatedAt": "2026-12-01T03:01:37.189Z",
+      "generatedAt": "2026-12-02T11:14:15.962Z",
       "dataThrough": "2026-09-20",
       "completedGames": 69,
       "source": {
@@ -1413,7 +1409,7 @@
         "excluded": 0,
         "limitations": "Community-maintained results can be delayed or corrected. Match dates have day precision; source kickoff times are not used. Only same-season domestic league games. No cup games, injuries, lineups, xG or model probabilities."
       },
-      "scheduleAsOf": "2026-12-01T03:01:38.195Z",
+      "scheduleAsOf": "2026-12-02T11:14:16.937Z",
       "scheduleState": "matched-schedule",
       "teams": [
         {
@@ -2755,7 +2751,7 @@
       "league": "Serie A",
       "season": "2026-27",
       "status": "descriptive-statistics",
-      "generatedAt": "2026-12-01T03:01:37.189Z",
+      "generatedAt": "2026-12-02T11:14:15.962Z",
       "dataThrough": "2026-09-20",
       "completedGames": 50,
       "source": {
@@ -2773,7 +2769,7 @@
         "excluded": 0,
         "limitations": "Community-maintained results can be delayed or corrected. Match dates have day precision; source kickoff times are not used. Only same-season domestic league games. No cup games, injuries, lineups, xG or model probabilities."
       },
-      "scheduleAsOf": "2026-12-01T03:01:38.353Z",
+      "scheduleAsOf": "2026-12-02T11:14:17.069Z",
       "scheduleState": "matched-schedule",
       "teams": [
         {
@@ -4107,7 +4103,7 @@
       "league": "Bundesliga",
       "season": "2026-27",
       "status": "descriptive-statistics",
-      "generatedAt": "2026-12-01T03:01:37.189Z",
+      "generatedAt": "2026-12-02T11:14:15.962Z",
       "dataThrough": "2026-09-20",
       "completedGames": 36,
       "source": {
@@ -4125,7 +4121,7 @@
         "excluded": 0,
         "limitations": "Community-maintained results can be delayed or corrected. Match dates have day precision; source kickoff times are not used. Only same-season domestic league games. No cup games, injuries, lineups, xG or model probabilities."
       },
-      "scheduleAsOf": "2026-12-01T03:01:38.466Z",
+      "scheduleAsOf": "2026-12-02T11:14:17.175Z",
       "scheduleState": "matched-schedule",
       "teams": [
         {
@@ -5184,7 +5180,7 @@
       "league": "Ligue 1",
       "season": "2026-27",
       "status": "descriptive-statistics",
-      "generatedAt": "2026-12-01T03:01:37.189Z",
+      "generatedAt": "2026-12-02T11:14:15.962Z",
       "dataThrough": "2026-09-20",
       "completedGames": 45,
       "source": {
@@ -5202,7 +5198,7 @@
         "excluded": 0,
         "limitations": "Community-maintained results can be delayed or corrected. Match dates have day precision; source kickoff times are not used. Only same-season domestic league games. No cup games, injuries, lineups, xG or model probabilities."
       },
-      "scheduleAsOf": "2026-12-01T03:01:38.556Z",
+      "scheduleAsOf": "2026-12-02T11:14:17.285Z",
       "scheduleState": "matched-schedule",
       "teams": [
         {
@@ -6422,31 +6418,31 @@
   "refresh": {
     "Premier League": {
       "state": "updated",
-      "attemptedAt": "2026-12-01T03:01:37.189Z",
+      "attemptedAt": "2026-12-02T11:14:15.962Z",
       "resultsChanged": false,
       "sourceFileChanged": false
     },
     "La Liga": {
       "state": "updated",
-      "attemptedAt": "2026-12-01T03:01:37.189Z",
+      "attemptedAt": "2026-12-02T11:14:15.962Z",
       "resultsChanged": false,
       "sourceFileChanged": false
     },
     "Serie A": {
       "state": "updated",
-      "attemptedAt": "2026-12-01T03:01:37.189Z",
+      "attemptedAt": "2026-12-02T11:14:15.962Z",
       "resultsChanged": false,
       "sourceFileChanged": false
     },
     "Bundesliga": {
       "state": "updated",
-      "attemptedAt": "2026-12-01T03:01:37.189Z",
+      "attemptedAt": "2026-12-02T11:14:15.962Z",
       "resultsChanged": false,
       "sourceFileChanged": false
     },
     "Ligue 1": {
       "state": "updated",
-      "attemptedAt": "2026-12-01T03:01:37.189Z",
+      "attemptedAt": "2026-12-02T11:14:15.962Z",
       "resultsChanged": false,
       "sourceFileChanged": false
     }
