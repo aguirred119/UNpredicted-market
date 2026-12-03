@@ -12,18 +12,18 @@
       "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_13_KC_LA-form-v1",
-      "checkedAt": "2026-12-02T10:59:23.967Z"
+      "checkedAt": "2026-12-03T15:08:08.308Z"
     }
   ],
   "mode": "experimental",
-  "lastAttemptAt": "2026-12-02T10:59:22.413Z",
+  "lastAttemptAt": "2026-12-03T15:08:06.546Z",
   "state": "waiting-for-eligible-games",
   "publishedThisRun": 0,
-  "gradedThisRun": 10,
+  "gradedThisRun": 1,
   "skipped": [],
   "cadence": "Daily, approximately 05:27 Pacific daylight time / 04:27 Pacific standard time. Scheduled jobs can be delayed.",
   "grading": "Completed results from the licensed historical source, at least 48 hours after scheduled start. Postponed, changed or ambiguous events remain pending for review.",
-  "sourceThrough": "2026-11-30T01:20:00.000Z",
-  "scheduleAsOf": "2026-12-02T10:59:23.925Z",
-  "completedAt": "2026-12-02T10:59:24.117Z"
+  "sourceThrough": "2026-12-01T01:15:00.000Z",
+  "scheduleAsOf": "2026-12-03T15:08:08.248Z",
+  "completedAt": "2026-12-03T15:08:08.340Z"
 }

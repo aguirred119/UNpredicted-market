@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "status": "retrospective-research",
-  "generatedAt": "2026-12-02T10:59:22.413Z",
-  "dataThrough": "2026-11-30T01:20:00.000Z",
+  "generatedAt": "2026-12-03T15:08:06.546Z",
+  "dataThrough": "2026-12-01T01:15:00.000Z",
   "holdoutSeasons": [
     2024,
     2025
@@ -15,13 +15,13 @@
     "sources": [
       {
         "url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
-        "sha256": "744a2cf39f55b9ad561ace728f319d58d17816553ffc0b96912cc00bb452543d"
+        "sha256": "7a9f6ca870e9c543d86bd3c7933d393cba2070e4ea83ab29f773b2fa35e47c32"
       }
     ]
   },
   "processing": {
-    "excluded": 5196,
-    "completedGames": 2259,
+    "excluded": 5195,
+    "completedGames": 2260,
     "lagHours": 48,
     "minimumGamesPerTeam": 4,
     "historyWindow": 8,
@@ -147,9 +147,9 @@
     "season": 2026,
     "window": 8,
     "lagHours": 48,
-    "cutoff": "2026-11-30T10:59:22.413Z",
-    "completedGames": 169,
-    "dataThrough": "2026-11-30T01:20:00.000Z",
+    "cutoff": "2026-12-01T15:08:06.546Z",
+    "completedGames": 170,
+    "dataThrough": "2026-12-01T01:15:00.000Z",
     "teams": [
       {
         "team": "Arizona Cardinals",
@@ -366,14 +366,22 @@
       {
         "team": "Carolina Panthers",
         "count": 8,
-        "wins": 4,
-        "losses": 4,
+        "wins": 5,
+        "losses": 3,
         "ties": 0,
-        "averageMargin": -3,
-        "averageScored": 22.875,
-        "averageAllowed": 25.875,
-        "inputAsOf": "2026-11-22T18:00:00.000Z",
+        "averageMargin": -0.375,
+        "averageScored": 25.375,
+        "averageAllowed": 25.75,
+        "inputAsOf": "2026-12-01T01:15:00.000Z",
         "recent": [
+          {
+            "date": "2026-12-01T01:15:00.000Z",
+            "opponent": "Tampa Bay Buccaneers",
+            "venue": "away",
+            "scored": 38,
+            "allowed": 20,
+            "result": "W"
+          },
           {
             "date": "2026-11-22T18:00:00.000Z",
             "opponent": "Baltimore Ravens",
@@ -404,14 +412,6 @@
             "venue": "away",
             "scored": 19,
             "allowed": 27,
-            "result": "L"
-          },
-          {
-            "date": "2026-10-25T17:00:00.000Z",
-            "opponent": "Tampa Bay Buccaneers",
-            "venue": "home",
-            "scored": 13,
-            "allowed": 43,
             "result": "L"
           }
         ]
@@ -1694,11 +1694,19 @@
         "wins": 3,
         "losses": 5,
         "ties": 0,
-        "averageMargin": 3,
-        "averageScored": 22.125,
-        "averageAllowed": 19.125,
-        "inputAsOf": "2026-11-22T18:00:00.000Z",
+        "averageMargin": 1.625,
+        "averageScored": 22.625,
+        "averageAllowed": 21,
+        "inputAsOf": "2026-12-01T01:15:00.000Z",
         "recent": [
+          {
+            "date": "2026-12-01T01:15:00.000Z",
+            "opponent": "Carolina Panthers",
+            "venue": "home",
+            "scored": 20,
+            "allowed": 38,
+            "result": "L"
+          },
           {
             "date": "2026-11-22T18:00:00.000Z",
             "opponent": "Detroit Lions",
@@ -1730,14 +1738,6 @@
             "scored": 43,
             "allowed": 13,
             "result": "W"
-          },
-          {
-            "date": "2026-10-18T17:00:00.000Z",
-            "opponent": "Pittsburgh Steelers",
-            "venue": "home",
-            "scored": 19,
-            "allowed": 26,
-            "result": "L"
           }
         ]
       },
