@@ -9,10 +9,10 @@
       "home": "Cleveland Browns",
       "away": "Cincinnati Bengals",
       "eventStart": "2026-12-06T18:00:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_13_CIN_CLE-form-v1",
-      "checkedAt": "2026-12-04T20:59:53.547Z"
+      "checkedAt": "2026-12-05T20:42:12.235Z"
     },
     {
       "league": "NFL",
@@ -21,10 +21,10 @@
       "home": "Atlanta Falcons",
       "away": "Detroit Lions",
       "eventStart": "2026-12-06T18:00:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_13_DET_ATL-form-v1",
-      "checkedAt": "2026-12-04T20:59:53.547Z"
+      "checkedAt": "2026-12-05T20:42:12.235Z"
     },
     {
       "league": "NFL",
@@ -33,10 +33,10 @@
       "home": "New Orleans Saints",
       "away": "Green Bay Packers",
       "eventStart": "2026-12-06T18:00:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_13_GB_NO-form-v1",
-      "checkedAt": "2026-12-04T20:59:53.547Z"
+      "checkedAt": "2026-12-05T20:42:12.235Z"
     },
     {
       "league": "NFL",
@@ -45,10 +45,10 @@
       "home": "Chicago Bears",
       "away": "Jacksonville Jaguars",
       "eventStart": "2026-12-06T18:00:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_13_JAX_CHI-form-v1",
-      "checkedAt": "2026-12-04T20:59:53.547Z"
+      "checkedAt": "2026-12-05T20:42:12.235Z"
     },
     {
       "league": "NFL",
@@ -57,10 +57,10 @@
       "home": "Tampa Bay Buccaneers",
       "away": "Los Angeles Chargers",
       "eventStart": "2026-12-06T18:00:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_13_LAC_TB-form-v1",
-      "checkedAt": "2026-12-04T20:59:53.547Z"
+      "checkedAt": "2026-12-05T20:42:12.235Z"
     },
     {
       "league": "NFL",
@@ -69,10 +69,10 @@
       "home": "New York Giants",
       "away": "San Francisco 49ers",
       "eventStart": "2026-12-06T18:00:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_13_SF_NYG-form-v1",
-      "checkedAt": "2026-12-04T20:59:53.547Z"
+      "checkedAt": "2026-12-05T20:42:12.235Z"
     },
     {
       "league": "NFL",
@@ -81,10 +81,10 @@
       "home": "Tennessee Titans",
       "away": "Washington Commanders",
       "eventStart": "2026-12-06T18:00:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_13_WAS_TEN-form-v1",
-      "checkedAt": "2026-12-04T20:59:53.547Z"
+      "checkedAt": "2026-12-05T20:42:12.235Z"
     },
     {
       "league": "NFL",
@@ -93,10 +93,10 @@
       "home": "Denver Broncos",
       "away": "Miami Dolphins",
       "eventStart": "2026-12-06T21:05:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_13_MIA_DEN-form-v1",
-      "checkedAt": "2026-12-04T20:59:53.547Z"
+      "checkedAt": "2026-12-05T20:42:12.235Z"
     },
     {
       "league": "NFL",
@@ -105,10 +105,10 @@
       "home": "Arizona Cardinals",
       "away": "Philadelphia Eagles",
       "eventStart": "2026-12-06T21:05:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_13_PHI_ARI-form-v1",
-      "checkedAt": "2026-12-04T20:59:53.547Z"
+      "checkedAt": "2026-12-05T20:42:12.235Z"
     },
     {
       "league": "NFL",
@@ -117,10 +117,10 @@
       "home": "New England Patriots",
       "away": "Buffalo Bills",
       "eventStart": "2026-12-06T21:25:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_13_BUF_NE-form-v1",
-      "checkedAt": "2026-12-04T20:59:53.547Z"
+      "checkedAt": "2026-12-05T20:42:12.235Z"
     },
     {
       "league": "NFL",
@@ -129,10 +129,10 @@
       "home": "Minnesota Vikings",
       "away": "Carolina Panthers",
       "eventStart": "2026-12-06T21:25:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_13_CAR_MIN-form-v1",
-      "checkedAt": "2026-12-04T20:59:53.547Z"
+      "checkedAt": "2026-12-05T20:42:12.235Z"
     },
     {
       "league": "NFL",
@@ -141,21 +141,33 @@
       "home": "Pittsburgh Steelers",
       "away": "Houston Texans",
       "eventStart": "2026-12-07T01:20:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_13_HOU_PIT-form-v1",
-      "checkedAt": "2026-12-04T20:59:53.547Z"
+      "checkedAt": "2026-12-05T20:42:12.235Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "0db4646c964ecdff19957373fe707546",
+      "sourceGameId": "2026_13_DAL_SEA",
+      "home": "Seattle Seahawks",
+      "away": "Dallas Cowboys",
+      "eventStart": "2026-12-08T01:15:00.000Z",
+      "status": "published",
+      "reasons": [],
+      "forecastId": "nfl-2026_13_DAL_SEA-form-v1",
+      "checkedAt": "2026-12-05T20:42:12.235Z"
     }
   ],
   "mode": "experimental",
-  "lastAttemptAt": "2026-12-04T20:59:51.580Z",
+  "lastAttemptAt": "2026-12-05T20:42:09.703Z",
   "state": "published",
-  "publishedThisRun": 12,
+  "publishedThisRun": 1,
   "gradedThisRun": 0,
   "skipped": [],
   "cadence": "Daily, approximately 05:27 Pacific daylight time / 04:27 Pacific standard time. Scheduled jobs can be delayed.",
   "grading": "Completed results from the licensed historical source, at least 48 hours after scheduled start. Postponed, changed or ambiguous events remain pending for review.",
   "sourceThrough": "2026-12-01T01:15:00.000Z",
-  "scheduleAsOf": "2026-12-04T20:59:53.474Z",
-  "completedAt": "2026-12-04T20:59:53.668Z"
+  "scheduleAsOf": "2026-12-05T20:42:12.182Z",
+  "completedAt": "2026-12-05T20:42:12.280Z"
 }
