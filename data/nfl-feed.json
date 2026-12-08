@@ -4,105 +4,26 @@
   "checks": [
     {
       "league": "NFL",
-      "eventId": "9a55467e1cd6310ae2af20d8154612e1",
-      "sourceGameId": "2026_13_MIA_DEN",
-      "home": "Denver Broncos",
-      "away": "Miami Dolphins",
-      "eventStart": "2026-12-06T21:05:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "Less than 30 minutes before start"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-06T20:43:11.920Z"
-    },
-    {
-      "league": "NFL",
-      "eventId": "f4897f48a5351881280f7598bd826408",
-      "sourceGameId": "2026_13_PHI_ARI",
-      "home": "Arizona Cardinals",
-      "away": "Philadelphia Eagles",
-      "eventStart": "2026-12-06T21:05:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "Less than 30 minutes before start"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-06T20:43:11.920Z"
-    },
-    {
-      "league": "NFL",
-      "eventId": "4116dbff75ab7957b69c2152f204b74d",
-      "sourceGameId": "2026_13_BUF_NE",
+      "eventId": "01548e41e7ba5318bb25c9bc2a32f73d",
+      "sourceGameId": "2026_14_MIN_NE",
       "home": "New England Patriots",
-      "away": "Buffalo Bills",
-      "eventStart": "2026-12-06T21:25:00.000Z",
-      "status": "already-published",
+      "away": "Minnesota Vikings",
+      "eventStart": "2026-12-11T01:15:00.000Z",
+      "status": "published",
       "reasons": [],
-      "forecastId": "nfl-2026_13_BUF_NE-form-v1",
-      "checkedAt": "2026-12-06T20:43:11.920Z"
-    },
-    {
-      "league": "NFL",
-      "eventId": "c186c605febd6370b292469c9151cfb3",
-      "sourceGameId": "2026_13_CAR_MIN",
-      "home": "Minnesota Vikings",
-      "away": "Carolina Panthers",
-      "eventStart": "2026-12-06T21:25:00.000Z",
-      "status": "already-published",
-      "reasons": [],
-      "forecastId": "nfl-2026_13_CAR_MIN-form-v1",
-      "checkedAt": "2026-12-06T20:43:11.920Z"
-    },
-    {
-      "league": "NFL",
-      "eventId": "26bf8e165d2d273ed0772a355f07ab16",
-      "sourceGameId": "2026_13_HOU_PIT",
-      "home": "Pittsburgh Steelers",
-      "away": "Houston Texans",
-      "eventStart": "2026-12-07T01:20:00.000Z",
-      "status": "already-published",
-      "reasons": [],
-      "forecastId": "nfl-2026_13_HOU_PIT-form-v1",
-      "checkedAt": "2026-12-06T20:43:11.920Z"
-    },
-    {
-      "league": "NFL",
-      "eventId": "0db4646c964ecdff19957373fe707546",
-      "sourceGameId": "2026_13_DAL_SEA",
-      "home": "Seattle Seahawks",
-      "away": "Dallas Cowboys",
-      "eventStart": "2026-12-08T01:15:00.000Z",
-      "status": "already-published",
-      "reasons": [],
-      "forecastId": "nfl-2026_13_DAL_SEA-form-v1",
-      "checkedAt": "2026-12-06T20:43:11.920Z"
+      "forecastId": "nfl-2026_14_MIN_NE-form-v1",
+      "checkedAt": "2026-12-08T02:24:39.215Z"
     }
   ],
   "mode": "experimental",
-  "lastAttemptAt": "2026-12-06T20:43:09.999Z",
-  "state": "waiting-for-eligible-games",
-  "publishedThisRun": 0,
-  "gradedThisRun": 1,
-  "skipped": [
-    {
-      "event": "Miami Dolphins at Denver Broncos",
-      "eventStart": "2026-12-06T21:05:00.000Z",
-      "reasons": [
-        "Less than 30 minutes before start"
-      ]
-    },
-    {
-      "event": "Philadelphia Eagles at Arizona Cardinals",
-      "eventStart": "2026-12-06T21:05:00.000Z",
-      "reasons": [
-        "Less than 30 minutes before start"
-      ]
-    }
-  ],
+  "lastAttemptAt": "2026-12-08T02:24:37.890Z",
+  "state": "published",
+  "publishedThisRun": 1,
+  "gradedThisRun": 0,
+  "skipped": [],
   "cadence": "Daily, approximately 05:27 Pacific daylight time / 04:27 Pacific standard time. Scheduled jobs can be delayed.",
   "grading": "Completed results from the licensed historical source, at least 48 hours after scheduled start. Postponed, changed or ambiguous events remain pending for review.",
   "sourceThrough": "2026-12-04T01:15:00.000Z",
-  "scheduleAsOf": "2026-12-06T20:43:11.863Z",
-  "completedAt": "2026-12-06T20:43:11.955Z"
+  "scheduleAsOf": "2026-12-08T02:24:39.160Z",
+  "completedAt": "2026-12-08T02:24:39.241Z"
 }
