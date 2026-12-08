@@ -9,21 +9,21 @@
       "home": "New England Patriots",
       "away": "Minnesota Vikings",
       "eventStart": "2026-12-11T01:15:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_14_MIN_NE-form-v1",
-      "checkedAt": "2026-12-08T02:24:39.215Z"
+      "checkedAt": "2026-12-08T23:38:02.573Z"
     }
   ],
   "mode": "experimental",
-  "lastAttemptAt": "2026-12-08T02:24:37.890Z",
-  "state": "published",
-  "publishedThisRun": 1,
-  "gradedThisRun": 0,
+  "lastAttemptAt": "2026-12-08T23:38:01.131Z",
+  "state": "waiting-for-eligible-games",
+  "publishedThisRun": 0,
+  "gradedThisRun": 11,
   "skipped": [],
   "cadence": "Daily, approximately 05:27 Pacific daylight time / 04:27 Pacific standard time. Scheduled jobs can be delayed.",
   "grading": "Completed results from the licensed historical source, at least 48 hours after scheduled start. Postponed, changed or ambiguous events remain pending for review.",
-  "sourceThrough": "2026-12-04T01:15:00.000Z",
-  "scheduleAsOf": "2026-12-08T02:24:39.160Z",
-  "completedAt": "2026-12-08T02:24:39.241Z"
+  "sourceThrough": "2026-12-06T21:25:00.000Z",
+  "scheduleAsOf": "2026-12-08T23:38:02.543Z",
+  "completedAt": "2026-12-08T23:38:02.702Z"
 }
