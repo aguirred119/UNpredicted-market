@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "status": "retrospective-research",
   "league": "NHL",
-  "generatedAt": "2026-12-11T06:51:04.490Z",
-  "dataThrough": "2026-12-09T03:00:00.000Z",
+  "generatedAt": "2026-12-12T06:49:10.513Z",
+  "dataThrough": "2026-12-10T02:30:00.000Z",
   "holdoutSeason": 2026,
   "revision": {
     "id": "nhl-valid-seasons-v2",
@@ -37,7 +37,7 @@
       {
         "season": 2027,
         "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nhl_schedules/nhl_schedule_2027.csv",
-        "sha256": "6a748203bd30c9d0f2d9dd2649659a43e1fb054b1ea141a17c68d9291b51fd11"
+        "sha256": "c55d66a217b9a99935f97105eb3326a8f08d7345229a4a594f2251a2a8bb70b2"
       }
     ]
   },
@@ -171,542 +171,6 @@
   ],
   "upcoming": [
     {
-      "sourceEventId": "2026020510",
-      "home": "Detroit Red Wings",
-      "away": "New York Rangers",
-      "eventStart": "2026-12-12T00:00:00.000Z",
-      "form": {
-        "season": 2027,
-        "window": 10,
-        "lagHours": 48,
-        "cutoff": "2026-12-10T00:00:00.000Z",
-        "home": {
-          "team": "Detroit Red Wings",
-          "count": 10,
-          "wins": 3,
-          "losses": 7,
-          "ties": 0,
-          "averageMargin": -0.7,
-          "averageScored": 2.2,
-          "averageAllowed": 2.9,
-          "inputAsOf": "2026-12-05T18:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-05T18:00:00.000Z",
-              "opponent": "Boston Bruins",
-              "venue": "away",
-              "scored": 3,
-              "allowed": 6,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-04T00:00:00.000Z",
-              "opponent": "Colorado Avalanche",
-              "venue": "home",
-              "scored": 0,
-              "allowed": 4,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-02T00:00:00.000Z",
-              "opponent": "Calgary Flames",
-              "venue": "home",
-              "scored": 1,
-              "allowed": 3,
-              "result": "L"
-            },
-            {
-              "date": "2026-11-29T00:00:00.000Z",
-              "opponent": "Nashville Predators",
-              "venue": "home",
-              "scored": 2,
-              "allowed": 3,
-              "result": "L"
-            },
-            {
-              "date": "2026-11-27T20:00:00.000Z",
-              "opponent": "Columbus Blue Jackets",
-              "venue": "away",
-              "scored": 2,
-              "allowed": 0,
-              "result": "W"
-            }
-          ]
-        },
-        "away": {
-          "team": "New York Rangers",
-          "count": 10,
-          "wins": 3,
-          "losses": 7,
-          "ties": 0,
-          "averageMargin": -1.7,
-          "averageScored": 2.3,
-          "averageAllowed": 4,
-          "inputAsOf": "2026-12-09T00:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-09T00:00:00.000Z",
-              "opponent": "Carolina Hurricanes",
-              "venue": "away",
-              "scored": 0,
-              "allowed": 6,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-08T00:00:00.000Z",
-              "opponent": "New Jersey Devils",
-              "venue": "home",
-              "scored": 2,
-              "allowed": 9,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-06T00:00:00.000Z",
-              "opponent": "Colorado Avalanche",
-              "venue": "home",
-              "scored": 3,
-              "allowed": 4,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-04T00:00:00.000Z",
-              "opponent": "San Jose Sharks",
-              "venue": "home",
-              "scored": 10,
-              "allowed": 3,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-01T00:00:00.000Z",
-              "opponent": "Carolina Hurricanes",
-              "venue": "home",
-              "scored": 0,
-              "allowed": 5,
-              "result": "L"
-            }
-          ]
-        }
-      },
-      "eligible": false,
-      "reasons": [
-        "NHL research quality threshold not met"
-      ],
-      "features": {
-        "x": [
-          1,
-          0
-        ],
-        "inputAsOf": "2026-12-09T00:00:00.000Z",
-        "oldestLatest": "2026-12-05T18:00:00.000Z",
-        "sampleSizes": [
-          10,
-          10
-        ]
-      }
-    },
-    {
-      "sourceEventId": "2026020511",
-      "home": "Philadelphia Flyers",
-      "away": "Calgary Flames",
-      "eventStart": "2026-12-12T00:00:00.000Z",
-      "form": {
-        "season": 2027,
-        "window": 10,
-        "lagHours": 48,
-        "cutoff": "2026-12-10T00:00:00.000Z",
-        "home": {
-          "team": "Philadelphia Flyers",
-          "count": 10,
-          "wins": 4,
-          "losses": 6,
-          "ties": 0,
-          "averageMargin": -0.3,
-          "averageScored": 3.1,
-          "averageAllowed": 3.4,
-          "inputAsOf": "2026-12-09T00:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-09T00:00:00.000Z",
-              "opponent": "Winnipeg Jets",
-              "venue": "away",
-              "scored": 3,
-              "allowed": 4,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-06T01:00:00.000Z",
-              "opponent": "Minnesota Wild",
-              "venue": "away",
-              "scored": 1,
-              "allowed": 2,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-04T00:30:00.000Z",
-              "opponent": "New York Islanders",
-              "venue": "home",
-              "scored": 2,
-              "allowed": 3,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-01T00:30:00.000Z",
-              "opponent": "Toronto Maple Leafs",
-              "venue": "away",
-              "scored": 2,
-              "allowed": 3,
-              "result": "L"
-            },
-            {
-              "date": "2026-11-29T00:30:00.000Z",
-              "opponent": "New York Islanders",
-              "venue": "home",
-              "scored": 1,
-              "allowed": 2,
-              "result": "L"
-            }
-          ]
-        },
-        "away": {
-          "team": "Calgary Flames",
-          "count": 10,
-          "wins": 3,
-          "losses": 7,
-          "ties": 0,
-          "averageMargin": -1.3,
-          "averageScored": 2.6,
-          "averageAllowed": 3.9,
-          "inputAsOf": "2026-12-09T01:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-09T01:00:00.000Z",
-              "opponent": "Nashville Predators",
-              "venue": "home",
-              "scored": 6,
-              "allowed": 5,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-05T20:30:00.000Z",
-              "opponent": "Washington Capitals",
-              "venue": "home",
-              "scored": 3,
-              "allowed": 10,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-04T01:00:00.000Z",
-              "opponent": "Buffalo Sabres",
-              "venue": "home",
-              "scored": 0,
-              "allowed": 4,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-02T00:00:00.000Z",
-              "opponent": "Detroit Red Wings",
-              "venue": "away",
-              "scored": 3,
-              "allowed": 1,
-              "result": "W"
-            },
-            {
-              "date": "2026-11-29T00:00:00.000Z",
-              "opponent": "New York Rangers",
-              "venue": "away",
-              "scored": 0,
-              "allowed": 1,
-              "result": "L"
-            }
-          ]
-        }
-      },
-      "eligible": false,
-      "reasons": [
-        "NHL research quality threshold not met"
-      ],
-      "features": {
-        "x": [
-          1,
-          0.10000000000000003
-        ],
-        "inputAsOf": "2026-12-09T01:00:00.000Z",
-        "oldestLatest": "2026-12-09T00:00:00.000Z",
-        "sampleSizes": [
-          10,
-          10
-        ]
-      }
-    },
-    {
-      "sourceEventId": "2026020512",
-      "home": "Carolina Hurricanes",
-      "away": "New York Islanders",
-      "eventStart": "2026-12-12T00:00:00.000Z",
-      "form": {
-        "season": 2027,
-        "window": 10,
-        "lagHours": 48,
-        "cutoff": "2026-12-10T00:00:00.000Z",
-        "home": {
-          "team": "Carolina Hurricanes",
-          "count": 10,
-          "wins": 8,
-          "losses": 2,
-          "ties": 0,
-          "averageMargin": 2.3,
-          "averageScored": 4.1,
-          "averageAllowed": 1.8,
-          "inputAsOf": "2026-12-09T00:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-09T00:00:00.000Z",
-              "opponent": "New York Rangers",
-              "venue": "home",
-              "scored": 6,
-              "allowed": 0,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-06T00:00:00.000Z",
-              "opponent": "Toronto Maple Leafs",
-              "venue": "home",
-              "scored": 4,
-              "allowed": 3,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-04T00:00:00.000Z",
-              "opponent": "Columbus Blue Jackets",
-              "venue": "home",
-              "scored": 2,
-              "allowed": 3,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-01T00:00:00.000Z",
-              "opponent": "New York Rangers",
-              "venue": "away",
-              "scored": 5,
-              "allowed": 0,
-              "result": "W"
-            },
-            {
-              "date": "2026-11-29T00:00:00.000Z",
-              "opponent": "Ottawa Senators",
-              "venue": "home",
-              "scored": 3,
-              "allowed": 2,
-              "result": "W"
-            }
-          ]
-        },
-        "away": {
-          "team": "New York Islanders",
-          "count": 10,
-          "wins": 4,
-          "losses": 6,
-          "ties": 0,
-          "averageMargin": -0.6,
-          "averageScored": 2.3,
-          "averageAllowed": 2.9,
-          "inputAsOf": "2026-12-07T18:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-07T18:00:00.000Z",
-              "opponent": "Colorado Avalanche",
-              "venue": "home",
-              "scored": 1,
-              "allowed": 2,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-05T00:00:00.000Z",
-              "opponent": "San Jose Sharks",
-              "venue": "home",
-              "scored": 2,
-              "allowed": 3,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-04T00:30:00.000Z",
-              "opponent": "Philadelphia Flyers",
-              "venue": "away",
-              "scored": 3,
-              "allowed": 2,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-02T00:00:00.000Z",
-              "opponent": "Florida Panthers",
-              "venue": "home",
-              "scored": 3,
-              "allowed": 6,
-              "result": "L"
-            },
-            {
-              "date": "2026-11-29T00:30:00.000Z",
-              "opponent": "Philadelphia Flyers",
-              "venue": "away",
-              "scored": 2,
-              "allowed": 1,
-              "result": "W"
-            }
-          ]
-        }
-      },
-      "eligible": false,
-      "reasons": [
-        "NHL research quality threshold not met"
-      ],
-      "features": {
-        "x": [
-          2.9,
-          0.4
-        ],
-        "inputAsOf": "2026-12-09T00:00:00.000Z",
-        "oldestLatest": "2026-12-07T18:00:00.000Z",
-        "sampleSizes": [
-          10,
-          10
-        ]
-      }
-    },
-    {
-      "sourceEventId": "2026020513",
-      "home": "San Jose Sharks",
-      "away": "Los Angeles Kings",
-      "eventStart": "2026-12-12T03:00:00.000Z",
-      "form": {
-        "season": 2027,
-        "window": 10,
-        "lagHours": 48,
-        "cutoff": "2026-12-10T03:00:00.000Z",
-        "home": {
-          "team": "San Jose Sharks",
-          "count": 10,
-          "wins": 4,
-          "losses": 6,
-          "ties": 0,
-          "averageMargin": -1.8,
-          "averageScored": 2.8,
-          "averageAllowed": 4.6,
-          "inputAsOf": "2026-12-09T03:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-09T03:00:00.000Z",
-              "opponent": "Seattle Kraken",
-              "venue": "home",
-              "scored": 5,
-              "allowed": 4,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-06T20:00:00.000Z",
-              "opponent": "Pittsburgh Penguins",
-              "venue": "away",
-              "scored": 2,
-              "allowed": 3,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-05T00:00:00.000Z",
-              "opponent": "New York Islanders",
-              "venue": "away",
-              "scored": 3,
-              "allowed": 2,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-04T00:00:00.000Z",
-              "opponent": "New York Rangers",
-              "venue": "away",
-              "scored": 3,
-              "allowed": 10,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-02T00:30:00.000Z",
-              "opponent": "New Jersey Devils",
-              "venue": "away",
-              "scored": 2,
-              "allowed": 5,
-              "result": "L"
-            }
-          ]
-        },
-        "away": {
-          "team": "Los Angeles Kings",
-          "count": 10,
-          "wins": 7,
-          "losses": 3,
-          "ties": 0,
-          "averageMargin": 0.7,
-          "averageScored": 3.4,
-          "averageAllowed": 2.7,
-          "inputAsOf": "2026-12-06T03:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-06T03:00:00.000Z",
-              "opponent": "Utah Mammoth",
-              "venue": "home",
-              "scored": 4,
-              "allowed": 1,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-04T03:00:00.000Z",
-              "opponent": "Minnesota Wild",
-              "venue": "home",
-              "scored": 3,
-              "allowed": 5,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-02T03:00:00.000Z",
-              "opponent": "Vegas Golden Knights",
-              "venue": "home",
-              "scored": 4,
-              "allowed": 3,
-              "result": "W"
-            },
-            {
-              "date": "2026-11-29T02:00:00.000Z",
-              "opponent": "Anaheim Ducks",
-              "venue": "home",
-              "scored": 5,
-              "allowed": 4,
-              "result": "W"
-            },
-            {
-              "date": "2026-11-27T21:00:00.000Z",
-              "opponent": "Anaheim Ducks",
-              "venue": "away",
-              "scored": 5,
-              "allowed": 3,
-              "result": "W"
-            }
-          ]
-        }
-      },
-      "eligible": false,
-      "reasons": [
-        "NHL research quality threshold not met"
-      ],
-      "features": {
-        "x": [
-          -2.5,
-          -0.29999999999999993
-        ],
-        "inputAsOf": "2026-12-09T03:00:00.000Z",
-        "oldestLatest": "2026-12-06T03:00:00.000Z",
-        "sampleSizes": [
-          10,
-          10
-        ]
-      }
-    },
-    {
       "sourceEventId": "2026020514",
       "home": "Boston Bruins",
       "away": "New Jersey Devils",
@@ -772,14 +236,22 @@
         "away": {
           "team": "New Jersey Devils",
           "count": 10,
-          "wins": 8,
-          "losses": 2,
+          "wins": 9,
+          "losses": 1,
           "ties": 0,
-          "averageMargin": 1.8,
-          "averageScored": 4.7,
-          "averageAllowed": 2.9,
-          "inputAsOf": "2026-12-08T00:00:00.000Z",
+          "averageMargin": 2.5,
+          "averageScored": 5.2,
+          "averageAllowed": 2.7,
+          "inputAsOf": "2026-12-10T00:00:00.000Z",
           "recent": [
+            {
+              "date": "2026-12-10T00:00:00.000Z",
+              "opponent": "Detroit Red Wings",
+              "venue": "home",
+              "scored": 7,
+              "allowed": 1,
+              "result": "W"
+            },
             {
               "date": "2026-12-08T00:00:00.000Z",
               "opponent": "New York Rangers",
@@ -811,14 +283,6 @@
               "scored": 5,
               "allowed": 2,
               "result": "W"
-            },
-            {
-              "date": "2026-11-29T00:00:00.000Z",
-              "opponent": "Winnipeg Jets",
-              "venue": "home",
-              "scored": 2,
-              "allowed": 1,
-              "result": "W"
             }
           ]
         }
@@ -829,11 +293,11 @@
       ],
       "features": {
         "x": [
-          -2.7,
-          -0.4
+          -3.4,
+          -0.5
         ],
-        "inputAsOf": "2026-12-09T00:00:00.000Z",
-        "oldestLatest": "2026-12-08T00:00:00.000Z",
+        "inputAsOf": "2026-12-10T00:00:00.000Z",
+        "oldestLatest": "2026-12-09T00:00:00.000Z",
         "sampleSizes": [
           10,
           10
@@ -1392,11 +856,19 @@
           "wins": 3,
           "losses": 7,
           "ties": 0,
-          "averageMargin": -0.4,
+          "averageMargin": -0.6,
           "averageScored": 2.5,
-          "averageAllowed": 2.9,
-          "inputAsOf": "2026-12-06T00:00:00.000Z",
+          "averageAllowed": 3.1,
+          "inputAsOf": "2026-12-10T00:30:00.000Z",
           "recent": [
+            {
+              "date": "2026-12-10T00:30:00.000Z",
+              "opponent": "Dallas Stars",
+              "venue": "away",
+              "scored": 0,
+              "allowed": 3,
+              "result": "L"
+            },
             {
               "date": "2026-12-06T00:00:00.000Z",
               "opponent": "Carolina Hurricanes",
@@ -1428,14 +900,6 @@
               "scored": 2,
               "allowed": 3,
               "result": "L"
-            },
-            {
-              "date": "2026-11-27T18:00:00.000Z",
-              "opponent": "Boston Bruins",
-              "venue": "away",
-              "scored": 3,
-              "allowed": 1,
-              "result": "W"
             }
           ]
         },
@@ -1499,11 +963,11 @@
       ],
       "features": {
         "x": [
-          -1.3,
+          -1.5,
           -0.3
         ],
-        "inputAsOf": "2026-12-09T00:00:00.000Z",
-        "oldestLatest": "2026-12-06T00:00:00.000Z",
+        "inputAsOf": "2026-12-10T00:30:00.000Z",
+        "oldestLatest": "2026-12-09T00:00:00.000Z",
         "sampleSizes": [
           10,
           10
@@ -1660,11 +1124,19 @@
           "wins": 3,
           "losses": 7,
           "ties": 0,
-          "averageMargin": -0.7,
-          "averageScored": 2.2,
-          "averageAllowed": 2.9,
-          "inputAsOf": "2026-12-05T18:00:00.000Z",
+          "averageMargin": -1.2,
+          "averageScored": 1.9,
+          "averageAllowed": 3.1,
+          "inputAsOf": "2026-12-10T00:00:00.000Z",
           "recent": [
+            {
+              "date": "2026-12-10T00:00:00.000Z",
+              "opponent": "New Jersey Devils",
+              "venue": "away",
+              "scored": 1,
+              "allowed": 7,
+              "result": "L"
+            },
             {
               "date": "2026-12-05T18:00:00.000Z",
               "opponent": "Boston Bruins",
@@ -1696,14 +1168,6 @@
               "scored": 2,
               "allowed": 3,
               "result": "L"
-            },
-            {
-              "date": "2026-11-27T20:00:00.000Z",
-              "opponent": "Columbus Blue Jackets",
-              "venue": "away",
-              "scored": 2,
-              "allowed": 0,
-              "result": "W"
             }
           ]
         },
@@ -1767,11 +1231,11 @@
       ],
       "features": {
         "x": [
-          -1.2,
+          -1.7,
           -0.3
         ],
-        "inputAsOf": "2026-12-09T00:00:00.000Z",
-        "oldestLatest": "2026-12-05T18:00:00.000Z",
+        "inputAsOf": "2026-12-10T00:00:00.000Z",
+        "oldestLatest": "2026-12-09T00:00:00.000Z",
         "sampleSizes": [
           10,
           10
@@ -1928,11 +1392,19 @@
           "wins": 7,
           "losses": 3,
           "ties": 0,
-          "averageMargin": 0.7,
-          "averageScored": 3.4,
-          "averageAllowed": 2.7,
-          "inputAsOf": "2026-12-06T03:00:00.000Z",
+          "averageMargin": 0.9,
+          "averageScored": 3.5,
+          "averageAllowed": 2.6,
+          "inputAsOf": "2026-12-10T00:30:00.000Z",
           "recent": [
+            {
+              "date": "2026-12-10T00:30:00.000Z",
+              "opponent": "Toronto Maple Leafs",
+              "venue": "home",
+              "scored": 3,
+              "allowed": 0,
+              "result": "W"
+            },
             {
               "date": "2026-12-06T03:00:00.000Z",
               "opponent": "Vancouver Canucks",
@@ -1964,14 +1436,6 @@
               "scored": 7,
               "allowed": 4,
               "result": "W"
-            },
-            {
-              "date": "2026-11-27T19:00:00.000Z",
-              "opponent": "St. Louis Blues",
-              "venue": "away",
-              "scored": 3,
-              "allowed": 5,
-              "result": "L"
             }
           ]
         },
@@ -2035,11 +1499,11 @@
       ],
       "features": {
         "x": [
-          -0.40000000000000013,
+          -0.20000000000000007,
           0
         ],
-        "inputAsOf": "2026-12-09T01:00:00.000Z",
-        "oldestLatest": "2026-12-06T03:00:00.000Z",
+        "inputAsOf": "2026-12-10T00:30:00.000Z",
+        "oldestLatest": "2026-12-09T01:00:00.000Z",
         "sampleSizes": [
           10,
           10
@@ -2193,14 +1657,22 @@
         "home": {
           "team": "Los Angeles Kings",
           "count": 10,
-          "wins": 7,
-          "losses": 3,
+          "wins": 8,
+          "losses": 2,
           "ties": 0,
-          "averageMargin": 0.7,
-          "averageScored": 3.4,
+          "averageMargin": 1.1,
+          "averageScored": 3.8,
           "averageAllowed": 2.7,
-          "inputAsOf": "2026-12-06T03:00:00.000Z",
+          "inputAsOf": "2026-12-10T02:30:00.000Z",
           "recent": [
+            {
+              "date": "2026-12-10T02:30:00.000Z",
+              "opponent": "San Jose Sharks",
+              "venue": "home",
+              "scored": 6,
+              "allowed": 3,
+              "result": "W"
+            },
             {
               "date": "2026-12-06T03:00:00.000Z",
               "opponent": "Utah Mammoth",
@@ -2231,14 +1703,6 @@
               "venue": "home",
               "scored": 5,
               "allowed": 4,
-              "result": "W"
-            },
-            {
-              "date": "2026-11-27T21:00:00.000Z",
-              "opponent": "Anaheim Ducks",
-              "venue": "away",
-              "scored": 5,
-              "allowed": 3,
               "result": "W"
             }
           ]
@@ -2303,11 +1767,11 @@
       ],
       "features": {
         "x": [
-          3.0999999999999996,
-          0.6
+          3.5,
+          0.7000000000000001
         ],
-        "inputAsOf": "2026-12-08T02:00:00.000Z",
-        "oldestLatest": "2026-12-06T03:00:00.000Z",
+        "inputAsOf": "2026-12-10T02:30:00.000Z",
+        "oldestLatest": "2026-12-08T02:00:00.000Z",
         "sampleSizes": [
           10,
           10
@@ -2732,11 +2196,19 @@
           "wins": 3,
           "losses": 7,
           "ties": 0,
-          "averageMargin": -0.4,
+          "averageMargin": -0.6,
           "averageScored": 2.5,
-          "averageAllowed": 2.9,
-          "inputAsOf": "2026-12-06T00:00:00.000Z",
+          "averageAllowed": 3.1,
+          "inputAsOf": "2026-12-10T00:30:00.000Z",
           "recent": [
+            {
+              "date": "2026-12-10T00:30:00.000Z",
+              "opponent": "Dallas Stars",
+              "venue": "away",
+              "scored": 0,
+              "allowed": 3,
+              "result": "L"
+            },
             {
               "date": "2026-12-06T00:00:00.000Z",
               "opponent": "Carolina Hurricanes",
@@ -2768,14 +2240,6 @@
               "scored": 2,
               "allowed": 3,
               "result": "L"
-            },
-            {
-              "date": "2026-11-27T18:00:00.000Z",
-              "opponent": "Boston Bruins",
-              "venue": "away",
-              "scored": 3,
-              "allowed": 1,
-              "result": "W"
             }
           ]
         },
@@ -2839,11 +2303,11 @@
       ],
       "features": {
         "x": [
-          0,
+          -0.19999999999999996,
           0
         ],
-        "inputAsOf": "2026-12-09T00:00:00.000Z",
-        "oldestLatest": "2026-12-06T00:00:00.000Z",
+        "inputAsOf": "2026-12-10T00:30:00.000Z",
+        "oldestLatest": "2026-12-09T00:00:00.000Z",
         "sampleSizes": [
           10,
           10
@@ -2978,6 +2442,676 @@
         ],
         "inputAsOf": "2026-12-09T01:00:00.000Z",
         "oldestLatest": "2026-12-08T00:00:00.000Z",
+        "sampleSizes": [
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "sourceEventId": "2026020531",
+      "home": "Ottawa Senators",
+      "away": "Buffalo Sabres",
+      "eventStart": "2026-12-14T19:00:00.000Z",
+      "form": {
+        "season": 2027,
+        "window": 10,
+        "lagHours": 48,
+        "cutoff": "2026-12-12T19:00:00.000Z",
+        "home": {
+          "team": "Ottawa Senators",
+          "count": 10,
+          "wins": 7,
+          "losses": 3,
+          "ties": 0,
+          "averageMargin": 1.1,
+          "averageScored": 3.3,
+          "averageAllowed": 2.2,
+          "inputAsOf": "2026-12-09T00:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-09T00:00:00.000Z",
+              "opponent": "Anaheim Ducks",
+              "venue": "home",
+              "scored": 6,
+              "allowed": 1,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-07T00:00:00.000Z",
+              "opponent": "Montreal Canadiens",
+              "venue": "away",
+              "scored": 2,
+              "allowed": 1,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-06T00:00:00.000Z",
+              "opponent": "Tampa Bay Lightning",
+              "venue": "home",
+              "scored": 4,
+              "allowed": 0,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-04T00:00:00.000Z",
+              "opponent": "New Jersey Devils",
+              "venue": "home",
+              "scored": 1,
+              "allowed": 5,
+              "result": "L"
+            },
+            {
+              "date": "2026-11-30T18:00:00.000Z",
+              "opponent": "Nashville Predators",
+              "venue": "away",
+              "scored": 3,
+              "allowed": 2,
+              "result": "W"
+            }
+          ]
+        },
+        "away": {
+          "team": "Buffalo Sabres",
+          "count": 10,
+          "wins": 5,
+          "losses": 5,
+          "ties": 0,
+          "averageMargin": 0.9,
+          "averageScored": 4.1,
+          "averageAllowed": 3.2,
+          "inputAsOf": "2026-12-07T01:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-07T01:00:00.000Z",
+              "opponent": "Seattle Kraken",
+              "venue": "away",
+              "scored": 3,
+              "allowed": 5,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-05T02:00:00.000Z",
+              "opponent": "Vancouver Canucks",
+              "venue": "away",
+              "scored": 6,
+              "allowed": 4,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-04T01:00:00.000Z",
+              "opponent": "Calgary Flames",
+              "venue": "away",
+              "scored": 4,
+              "allowed": 0,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-02T01:00:00.000Z",
+              "opponent": "Edmonton Oilers",
+              "venue": "away",
+              "scored": 2,
+              "allowed": 3,
+              "result": "L"
+            },
+            {
+              "date": "2026-11-28T01:00:00.000Z",
+              "opponent": "Pittsburgh Penguins",
+              "venue": "home",
+              "scored": 3,
+              "allowed": 6,
+              "result": "L"
+            }
+          ]
+        }
+      },
+      "eligible": false,
+      "reasons": [
+        "NHL research quality threshold not met"
+      ],
+      "features": {
+        "x": [
+          0.20000000000000007,
+          0.19999999999999996
+        ],
+        "inputAsOf": "2026-12-09T00:00:00.000Z",
+        "oldestLatest": "2026-12-07T01:00:00.000Z",
+        "sampleSizes": [
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "sourceEventId": "2026020532",
+      "home": "Philadelphia Flyers",
+      "away": "Florida Panthers",
+      "eventStart": "2026-12-15T00:00:00.000Z",
+      "form": {
+        "season": 2027,
+        "window": 10,
+        "lagHours": 48,
+        "cutoff": "2026-12-13T00:00:00.000Z",
+        "home": {
+          "team": "Philadelphia Flyers",
+          "count": 10,
+          "wins": 4,
+          "losses": 6,
+          "ties": 0,
+          "averageMargin": -0.3,
+          "averageScored": 3.1,
+          "averageAllowed": 3.4,
+          "inputAsOf": "2026-12-09T00:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-09T00:00:00.000Z",
+              "opponent": "Winnipeg Jets",
+              "venue": "away",
+              "scored": 3,
+              "allowed": 4,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-06T01:00:00.000Z",
+              "opponent": "Minnesota Wild",
+              "venue": "away",
+              "scored": 1,
+              "allowed": 2,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-04T00:30:00.000Z",
+              "opponent": "New York Islanders",
+              "venue": "home",
+              "scored": 2,
+              "allowed": 3,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-01T00:30:00.000Z",
+              "opponent": "Toronto Maple Leafs",
+              "venue": "away",
+              "scored": 2,
+              "allowed": 3,
+              "result": "L"
+            },
+            {
+              "date": "2026-11-29T00:30:00.000Z",
+              "opponent": "New York Islanders",
+              "venue": "home",
+              "scored": 1,
+              "allowed": 2,
+              "result": "L"
+            }
+          ]
+        },
+        "away": {
+          "team": "Florida Panthers",
+          "count": 10,
+          "wins": 6,
+          "losses": 4,
+          "ties": 0,
+          "averageMargin": 0.5,
+          "averageScored": 3.3,
+          "averageAllowed": 2.8,
+          "inputAsOf": "2026-12-09T00:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-09T00:00:00.000Z",
+              "opponent": "Boston Bruins",
+              "venue": "home",
+              "scored": 7,
+              "allowed": 3,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-05T18:00:00.000Z",
+              "opponent": "Montreal Canadiens",
+              "venue": "away",
+              "scored": 2,
+              "allowed": 4,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-04T00:00:00.000Z",
+              "opponent": "Toronto Maple Leafs",
+              "venue": "away",
+              "scored": 2,
+              "allowed": 1,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-02T00:00:00.000Z",
+              "opponent": "New York Islanders",
+              "venue": "away",
+              "scored": 6,
+              "allowed": 3,
+              "result": "W"
+            },
+            {
+              "date": "2026-11-28T23:00:00.000Z",
+              "opponent": "Tampa Bay Lightning",
+              "venue": "home",
+              "scored": 1,
+              "allowed": 2,
+              "result": "L"
+            }
+          ]
+        }
+      },
+      "eligible": false,
+      "reasons": [
+        "NHL research quality threshold not met"
+      ],
+      "features": {
+        "x": [
+          -0.8,
+          -0.19999999999999996
+        ],
+        "inputAsOf": "2026-12-09T00:00:00.000Z",
+        "oldestLatest": "2026-12-09T00:00:00.000Z",
+        "sampleSizes": [
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "sourceEventId": "2026020533",
+      "home": "Montreal Canadiens",
+      "away": "Edmonton Oilers",
+      "eventStart": "2026-12-15T00:30:00.000Z",
+      "form": {
+        "season": 2027,
+        "window": 10,
+        "lagHours": 48,
+        "cutoff": "2026-12-13T00:30:00.000Z",
+        "home": {
+          "team": "Montreal Canadiens",
+          "count": 10,
+          "wins": 2,
+          "losses": 8,
+          "ties": 0,
+          "averageMargin": -1.4,
+          "averageScored": 1.7,
+          "averageAllowed": 3.1,
+          "inputAsOf": "2026-12-09T00:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-09T00:00:00.000Z",
+              "opponent": "Vegas Golden Knights",
+              "venue": "home",
+              "scored": 3,
+              "allowed": 5,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-07T00:00:00.000Z",
+              "opponent": "Ottawa Senators",
+              "venue": "home",
+              "scored": 1,
+              "allowed": 2,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-05T18:00:00.000Z",
+              "opponent": "Florida Panthers",
+              "venue": "home",
+              "scored": 4,
+              "allowed": 2,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-03T00:30:00.000Z",
+              "opponent": "Tampa Bay Lightning",
+              "venue": "home",
+              "scored": 1,
+              "allowed": 2,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-01T02:30:00.000Z",
+              "opponent": "Utah Mammoth",
+              "venue": "away",
+              "scored": 0,
+              "allowed": 1,
+              "result": "L"
+            }
+          ]
+        },
+        "away": {
+          "team": "Edmonton Oilers",
+          "count": 10,
+          "wins": 5,
+          "losses": 5,
+          "ties": 0,
+          "averageMargin": 0,
+          "averageScored": 3.3,
+          "averageAllowed": 3.3,
+          "inputAsOf": "2026-12-09T01:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-09T01:00:00.000Z",
+              "opponent": "Minnesota Wild",
+              "venue": "away",
+              "scored": 5,
+              "allowed": 1,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-07T00:00:00.000Z",
+              "opponent": "Chicago Blackhawks",
+              "venue": "away",
+              "scored": 4,
+              "allowed": 2,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-04T01:00:00.000Z",
+              "opponent": "Washington Capitals",
+              "venue": "home",
+              "scored": 4,
+              "allowed": 2,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-02T01:00:00.000Z",
+              "opponent": "Buffalo Sabres",
+              "venue": "home",
+              "scored": 3,
+              "allowed": 2,
+              "result": "W"
+            },
+            {
+              "date": "2026-11-29T03:00:00.000Z",
+              "opponent": "Seattle Kraken",
+              "venue": "away",
+              "scored": 3,
+              "allowed": 2,
+              "result": "W"
+            }
+          ]
+        }
+      },
+      "eligible": false,
+      "reasons": [
+        "NHL research quality threshold not met"
+      ],
+      "features": {
+        "x": [
+          -1.4,
+          -0.3
+        ],
+        "inputAsOf": "2026-12-09T01:00:00.000Z",
+        "oldestLatest": "2026-12-09T00:00:00.000Z",
+        "sampleSizes": [
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "sourceEventId": "2026020534",
+      "home": "Colorado Avalanche",
+      "away": "Utah Mammoth",
+      "eventStart": "2026-12-15T02:00:00.000Z",
+      "form": {
+        "season": 2027,
+        "window": 10,
+        "lagHours": 48,
+        "cutoff": "2026-12-13T02:00:00.000Z",
+        "home": {
+          "team": "Colorado Avalanche",
+          "count": 10,
+          "wins": 8,
+          "losses": 2,
+          "ties": 0,
+          "averageMargin": 1.7,
+          "averageScored": 3.9,
+          "averageAllowed": 2.2,
+          "inputAsOf": "2026-12-09T01:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-09T01:00:00.000Z",
+              "opponent": "St. Louis Blues",
+              "venue": "away",
+              "scored": 2,
+              "allowed": 5,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-07T18:00:00.000Z",
+              "opponent": "New York Islanders",
+              "venue": "away",
+              "scored": 2,
+              "allowed": 1,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-06T00:00:00.000Z",
+              "opponent": "New York Rangers",
+              "venue": "away",
+              "scored": 4,
+              "allowed": 3,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-04T00:00:00.000Z",
+              "opponent": "Detroit Red Wings",
+              "venue": "away",
+              "scored": 4,
+              "allowed": 0,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-02T01:00:00.000Z",
+              "opponent": "Boston Bruins",
+              "venue": "away",
+              "scored": 6,
+              "allowed": 3,
+              "result": "W"
+            }
+          ]
+        },
+        "away": {
+          "team": "Utah Mammoth",
+          "count": 10,
+          "wins": 6,
+          "losses": 4,
+          "ties": 0,
+          "averageMargin": -0.5,
+          "averageScored": 3.2,
+          "averageAllowed": 3.7,
+          "inputAsOf": "2026-12-06T03:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-06T03:00:00.000Z",
+              "opponent": "Los Angeles Kings",
+              "venue": "away",
+              "scored": 1,
+              "allowed": 4,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-04T03:00:00.000Z",
+              "opponent": "Vegas Golden Knights",
+              "venue": "away",
+              "scored": 1,
+              "allowed": 6,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-03T02:30:00.000Z",
+              "opponent": "Winnipeg Jets",
+              "venue": "home",
+              "scored": 6,
+              "allowed": 5,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-01T02:30:00.000Z",
+              "opponent": "Montreal Canadiens",
+              "venue": "home",
+              "scored": 1,
+              "allowed": 0,
+              "result": "W"
+            },
+            {
+              "date": "2026-11-29T01:00:00.000Z",
+              "opponent": "Dallas Stars",
+              "venue": "away",
+              "scored": 4,
+              "allowed": 7,
+              "result": "L"
+            }
+          ]
+        }
+      },
+      "eligible": false,
+      "reasons": [
+        "NHL research quality threshold not met"
+      ],
+      "features": {
+        "x": [
+          2.2,
+          0.20000000000000007
+        ],
+        "inputAsOf": "2026-12-09T01:00:00.000Z",
+        "oldestLatest": "2026-12-06T03:00:00.000Z",
+        "sampleSizes": [
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "sourceEventId": "2026020535",
+      "home": "San Jose Sharks",
+      "away": "Vancouver Canucks",
+      "eventStart": "2026-12-15T03:00:00.000Z",
+      "form": {
+        "season": 2027,
+        "window": 10,
+        "lagHours": 48,
+        "cutoff": "2026-12-13T03:00:00.000Z",
+        "home": {
+          "team": "San Jose Sharks",
+          "count": 10,
+          "wins": 3,
+          "losses": 7,
+          "ties": 0,
+          "averageMargin": -2.2,
+          "averageScored": 2.7,
+          "averageAllowed": 4.9,
+          "inputAsOf": "2026-12-10T02:30:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-10T02:30:00.000Z",
+              "opponent": "Los Angeles Kings",
+              "venue": "away",
+              "scored": 3,
+              "allowed": 6,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-09T03:00:00.000Z",
+              "opponent": "Seattle Kraken",
+              "venue": "home",
+              "scored": 5,
+              "allowed": 4,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-06T20:00:00.000Z",
+              "opponent": "Pittsburgh Penguins",
+              "venue": "away",
+              "scored": 2,
+              "allowed": 3,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-05T00:00:00.000Z",
+              "opponent": "New York Islanders",
+              "venue": "away",
+              "scored": 3,
+              "allowed": 2,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-04T00:00:00.000Z",
+              "opponent": "New York Rangers",
+              "venue": "away",
+              "scored": 3,
+              "allowed": 10,
+              "result": "L"
+            }
+          ]
+        },
+        "away": {
+          "team": "Vancouver Canucks",
+          "count": 10,
+          "wins": 1,
+          "losses": 9,
+          "ties": 0,
+          "averageMargin": -2.4,
+          "averageScored": 2.2,
+          "averageAllowed": 4.6,
+          "inputAsOf": "2026-12-08T02:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-08T02:00:00.000Z",
+              "opponent": "Washington Capitals",
+              "venue": "home",
+              "scored": 2,
+              "allowed": 4,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-06T03:00:00.000Z",
+              "opponent": "Dallas Stars",
+              "venue": "home",
+              "scored": 2,
+              "allowed": 5,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-05T02:00:00.000Z",
+              "opponent": "Buffalo Sabres",
+              "venue": "home",
+              "scored": 4,
+              "allowed": 6,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-02T00:00:00.000Z",
+              "opponent": "Washington Capitals",
+              "venue": "away",
+              "scored": 0,
+              "allowed": 3,
+              "result": "L"
+            },
+            {
+              "date": "2026-11-29T22:00:00.000Z",
+              "opponent": "Boston Bruins",
+              "venue": "away",
+              "scored": 3,
+              "allowed": 4,
+              "result": "L"
+            }
+          ]
+        }
+      },
+      "eligible": false,
+      "reasons": [
+        "NHL research quality threshold not met"
+      ],
+      "features": {
+        "x": [
+          0.19999999999999973,
+          0.19999999999999998
+        ],
+        "inputAsOf": "2026-12-10T02:30:00.000Z",
+        "oldestLatest": "2026-12-08T02:00:00.000Z",
         "sampleSizes": [
           10,
           10
