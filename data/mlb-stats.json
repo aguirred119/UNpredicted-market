@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "status": "descriptive-statistics",
   "league": "MLB",
-  "generatedAt": "2026-12-11T06:47:14.538Z",
+  "generatedAt": "2026-12-12T06:45:07.336Z",
   "teamStatistics": null,
   "currentSeasonStatus": "source-not-connected",
   "historicalStatistics": {
     "season": 2025,
     "window": 20,
     "lagHours": 48,
-    "cutoff": "2026-12-09T06:47:14.538Z",
+    "cutoff": "2026-12-10T06:45:07.336Z",
     "completedGames": 2426,
     "dataThrough": "2025-09-28T23:59:59.999Z",
     "teams": [
@@ -1644,7 +1644,7 @@
       {
         "season": 2025,
         "url": "https://www.retrosheet.org/gamelogs/gl2025.zip",
-        "sha256": "f8a36120bc5f6925ffc914f964167f745e61a3421be9318e2ee24a576392693a"
+        "sha256": "ddc6dcf2aa66fa37a6b8913248971b3e954fb3063c42094569ee1aaacd83c405"
       }
     ]
   },

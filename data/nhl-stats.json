@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "status": "descriptive-statistics",
   "league": "NHL",
-  "generatedAt": "2026-12-11T06:47:14.538Z",
+  "generatedAt": "2026-12-12T06:45:07.336Z",
   "teamStatistics": {
     "season": 2027,
     "window": 10,
     "lagHours": 48,
-    "cutoff": "2026-12-09T06:47:14.538Z",
-    "completedGames": 495,
-    "dataThrough": "2026-12-09T03:00:00.000Z",
+    "cutoff": "2026-12-10T06:45:07.336Z",
+    "completedGames": 498,
+    "dataThrough": "2026-12-10T02:30:00.000Z",
     "teams": [
       {
         "team": "Anaheim Ducks",
@@ -441,11 +441,19 @@
         "wins": 7,
         "losses": 3,
         "ties": 0,
-        "averageMargin": 0.7,
-        "averageScored": 3.4,
-        "averageAllowed": 2.7,
-        "inputAsOf": "2026-12-06T03:00:00.000Z",
+        "averageMargin": 0.9,
+        "averageScored": 3.5,
+        "averageAllowed": 2.6,
+        "inputAsOf": "2026-12-10T00:30:00.000Z",
         "recent": [
+          {
+            "date": "2026-12-10T00:30:00.000Z",
+            "opponent": "Toronto Maple Leafs",
+            "venue": "home",
+            "scored": 3,
+            "allowed": 0,
+            "result": "W"
+          },
           {
             "date": "2026-12-06T03:00:00.000Z",
             "opponent": "Vancouver Canucks",
@@ -477,14 +485,6 @@
             "scored": 7,
             "allowed": 4,
             "result": "W"
-          },
-          {
-            "date": "2026-11-27T19:00:00.000Z",
-            "opponent": "St. Louis Blues",
-            "venue": "away",
-            "scored": 3,
-            "allowed": 5,
-            "result": "L"
           }
         ]
       },
@@ -494,11 +494,19 @@
         "wins": 3,
         "losses": 7,
         "ties": 0,
-        "averageMargin": -0.7,
-        "averageScored": 2.2,
-        "averageAllowed": 2.9,
-        "inputAsOf": "2026-12-05T18:00:00.000Z",
+        "averageMargin": -1.2,
+        "averageScored": 1.9,
+        "averageAllowed": 3.1,
+        "inputAsOf": "2026-12-10T00:00:00.000Z",
         "recent": [
+          {
+            "date": "2026-12-10T00:00:00.000Z",
+            "opponent": "New Jersey Devils",
+            "venue": "away",
+            "scored": 1,
+            "allowed": 7,
+            "result": "L"
+          },
           {
             "date": "2026-12-05T18:00:00.000Z",
             "opponent": "Boston Bruins",
@@ -530,14 +538,6 @@
             "scored": 2,
             "allowed": 3,
             "result": "L"
-          },
-          {
-            "date": "2026-11-27T20:00:00.000Z",
-            "opponent": "Columbus Blue Jackets",
-            "venue": "away",
-            "scored": 2,
-            "allowed": 0,
-            "result": "W"
           }
         ]
       },
@@ -650,14 +650,22 @@
       {
         "team": "Los Angeles Kings",
         "count": 10,
-        "wins": 7,
-        "losses": 3,
+        "wins": 8,
+        "losses": 2,
         "ties": 0,
-        "averageMargin": 0.7,
-        "averageScored": 3.4,
+        "averageMargin": 1.1,
+        "averageScored": 3.8,
         "averageAllowed": 2.7,
-        "inputAsOf": "2026-12-06T03:00:00.000Z",
+        "inputAsOf": "2026-12-10T02:30:00.000Z",
         "recent": [
+          {
+            "date": "2026-12-10T02:30:00.000Z",
+            "opponent": "San Jose Sharks",
+            "venue": "home",
+            "scored": 6,
+            "allowed": 3,
+            "result": "W"
+          },
           {
             "date": "2026-12-06T03:00:00.000Z",
             "opponent": "Utah Mammoth",
@@ -688,14 +696,6 @@
             "venue": "home",
             "scored": 5,
             "allowed": 4,
-            "result": "W"
-          },
-          {
-            "date": "2026-11-27T21:00:00.000Z",
-            "opponent": "Anaheim Ducks",
-            "venue": "away",
-            "scored": 5,
-            "allowed": 3,
             "result": "W"
           }
         ]
@@ -862,14 +862,22 @@
       {
         "team": "New Jersey Devils",
         "count": 10,
-        "wins": 8,
-        "losses": 2,
+        "wins": 9,
+        "losses": 1,
         "ties": 0,
-        "averageMargin": 1.8,
-        "averageScored": 4.7,
-        "averageAllowed": 2.9,
-        "inputAsOf": "2026-12-08T00:00:00.000Z",
+        "averageMargin": 2.5,
+        "averageScored": 5.2,
+        "averageAllowed": 2.7,
+        "inputAsOf": "2026-12-10T00:00:00.000Z",
         "recent": [
+          {
+            "date": "2026-12-10T00:00:00.000Z",
+            "opponent": "Detroit Red Wings",
+            "venue": "home",
+            "scored": 7,
+            "allowed": 1,
+            "result": "W"
+          },
           {
             "date": "2026-12-08T00:00:00.000Z",
             "opponent": "New York Rangers",
@@ -900,14 +908,6 @@
             "venue": "home",
             "scored": 5,
             "allowed": 2,
-            "result": "W"
-          },
-          {
-            "date": "2026-11-29T00:00:00.000Z",
-            "opponent": "Winnipeg Jets",
-            "venue": "home",
-            "scored": 2,
-            "allowed": 1,
             "result": "W"
           }
         ]
@@ -1180,14 +1180,22 @@
       {
         "team": "San Jose Sharks",
         "count": 10,
-        "wins": 4,
-        "losses": 6,
+        "wins": 3,
+        "losses": 7,
         "ties": 0,
-        "averageMargin": -1.8,
-        "averageScored": 2.8,
-        "averageAllowed": 4.6,
-        "inputAsOf": "2026-12-09T03:00:00.000Z",
+        "averageMargin": -2.2,
+        "averageScored": 2.7,
+        "averageAllowed": 4.9,
+        "inputAsOf": "2026-12-10T02:30:00.000Z",
         "recent": [
+          {
+            "date": "2026-12-10T02:30:00.000Z",
+            "opponent": "Los Angeles Kings",
+            "venue": "away",
+            "scored": 3,
+            "allowed": 6,
+            "result": "L"
+          },
           {
             "date": "2026-12-09T03:00:00.000Z",
             "opponent": "Seattle Kraken",
@@ -1218,14 +1226,6 @@
             "venue": "away",
             "scored": 3,
             "allowed": 10,
-            "result": "L"
-          },
-          {
-            "date": "2026-12-02T00:30:00.000Z",
-            "opponent": "New Jersey Devils",
-            "venue": "away",
-            "scored": 2,
-            "allowed": 5,
             "result": "L"
           }
         ]
@@ -1395,11 +1395,19 @@
         "wins": 3,
         "losses": 7,
         "ties": 0,
-        "averageMargin": -0.4,
+        "averageMargin": -0.6,
         "averageScored": 2.5,
-        "averageAllowed": 2.9,
-        "inputAsOf": "2026-12-06T00:00:00.000Z",
+        "averageAllowed": 3.1,
+        "inputAsOf": "2026-12-10T00:30:00.000Z",
         "recent": [
+          {
+            "date": "2026-12-10T00:30:00.000Z",
+            "opponent": "Dallas Stars",
+            "venue": "away",
+            "scored": 0,
+            "allowed": 3,
+            "result": "L"
+          },
           {
             "date": "2026-12-06T00:00:00.000Z",
             "opponent": "Carolina Hurricanes",
@@ -1431,14 +1439,6 @@
             "scored": 2,
             "allowed": 3,
             "result": "L"
-          },
-          {
-            "date": "2026-11-27T18:00:00.000Z",
-            "opponent": "Boston Bruins",
-            "venue": "away",
-            "scored": 3,
-            "allowed": 1,
-            "result": "W"
           }
         ]
       },
@@ -1713,7 +1713,7 @@
     "season": 2026,
     "window": 10,
     "lagHours": 48,
-    "cutoff": "2026-12-09T06:47:14.538Z",
+    "cutoff": "2026-12-10T06:45:07.336Z",
     "completedGames": 1312,
     "dataThrough": "2026-04-17T02:00:00.000Z",
     "teams": [
@@ -3424,7 +3424,7 @@
       {
         "season": 2027,
         "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nhl_schedules/nhl_schedule_2027.csv",
-        "sha256": "6a748203bd30c9d0f2d9dd2649659a43e1fb054b1ea141a17c68d9291b51fd11"
+        "sha256": "c55d66a217b9a99935f97105eb3326a8f08d7345229a4a594f2251a2a8bb70b2"
       },
       {
         "season": 2026,
