@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "status": "retrospective-research",
-  "generatedAt": "2026-12-12T05:58:07.391Z",
-  "dataThrough": "2026-12-08T01:15:00.000Z",
+  "generatedAt": "2026-12-13T04:40:54.928Z",
+  "dataThrough": "2026-12-11T01:15:00.000Z",
   "holdoutSeasons": [
     2024,
     2025
@@ -15,13 +15,13 @@
     "sources": [
       {
         "url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
-        "sha256": "87943d468e6386345b6b53392112e6fc29d8ceac42b22a600f9cbb544b3f5de1"
+        "sha256": "48c47aa8adce78a05820bf7087cb3a432aaabe1c00a6b4a7991fc230e093740e"
       }
     ]
   },
   "processing": {
-    "excluded": 5196,
-    "completedGames": 2274,
+    "excluded": 5195,
+    "completedGames": 2275,
     "lagHours": 48,
     "minimumGamesPerTeam": 4,
     "historyWindow": 8,
@@ -147,9 +147,9 @@
     "season": 2026,
     "window": 8,
     "lagHours": 48,
-    "cutoff": "2026-12-10T05:58:07.391Z",
-    "completedGames": 184,
-    "dataThrough": "2026-12-08T01:15:00.000Z",
+    "cutoff": "2026-12-11T04:40:54.928Z",
+    "completedGames": 185,
+    "dataThrough": "2026-12-11T01:15:00.000Z",
     "teams": [
       {
         "team": "Arizona Cardinals",
@@ -1217,11 +1217,19 @@
         "wins": 6,
         "losses": 2,
         "ties": 0,
-        "averageMargin": 5.875,
-        "averageScored": 20.375,
-        "averageAllowed": 14.5,
-        "inputAsOf": "2026-12-06T21:25:00.000Z",
+        "averageMargin": 5.375,
+        "averageScored": 19.75,
+        "averageAllowed": 14.375,
+        "inputAsOf": "2026-12-11T01:15:00.000Z",
         "recent": [
+          {
+            "date": "2026-12-11T01:15:00.000Z",
+            "opponent": "New England Patriots",
+            "venue": "away",
+            "scored": 10,
+            "allowed": 9,
+            "result": "W"
+          },
           {
             "date": "2026-12-06T21:25:00.000Z",
             "opponent": "Carolina Panthers",
@@ -1253,28 +1261,28 @@
             "scored": 6,
             "allowed": 23,
             "result": "L"
-          },
-          {
-            "date": "2026-11-01T18:00:00.000Z",
-            "opponent": "Detroit Lions",
-            "venue": "away",
-            "scored": 15,
-            "allowed": 19,
-            "result": "L"
           }
         ]
       },
       {
         "team": "New England Patriots",
         "count": 8,
-        "wins": 6,
-        "losses": 2,
+        "wins": 5,
+        "losses": 3,
         "ties": 0,
-        "averageMargin": 5.75,
-        "averageScored": 29.5,
-        "averageAllowed": 23.75,
-        "inputAsOf": "2026-12-06T21:25:00.000Z",
+        "averageMargin": 5.25,
+        "averageScored": 27,
+        "averageAllowed": 21.75,
+        "inputAsOf": "2026-12-11T01:15:00.000Z",
         "recent": [
+          {
+            "date": "2026-12-11T01:15:00.000Z",
+            "opponent": "Minnesota Vikings",
+            "venue": "home",
+            "scored": 9,
+            "allowed": 10,
+            "result": "L"
+          },
           {
             "date": "2026-12-06T21:25:00.000Z",
             "opponent": "Buffalo Bills",
@@ -1306,14 +1314,6 @@
             "scored": 24,
             "allowed": 19,
             "result": "W"
-          },
-          {
-            "date": "2026-10-23T00:15:00.000Z",
-            "opponent": "Chicago Bears",
-            "venue": "away",
-            "scored": 24,
-            "allowed": 30,
-            "result": "L"
           }
         ]
       },
