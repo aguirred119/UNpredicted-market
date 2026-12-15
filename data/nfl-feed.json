@@ -4,26 +4,26 @@
   "checks": [
     {
       "league": "NFL",
-      "eventId": "690e2ee2ed5f0875f7cbaecdc51373f5",
-      "sourceGameId": "2026_14_PIT_JAX",
-      "home": "Jacksonville Jaguars",
-      "away": "Pittsburgh Steelers",
-      "eventStart": "2026-12-15T01:15:00.000Z",
-      "status": "already-published",
+      "eventId": "790af233087803c297861901ffa271d7",
+      "sourceGameId": "2026_15_SF_LAC",
+      "home": "Los Angeles Chargers",
+      "away": "San Francisco 49ers",
+      "eventStart": "2026-12-18T01:15:00.000Z",
+      "status": "published",
       "reasons": [],
-      "forecastId": "nfl-2026_14_PIT_JAX-form-v1",
-      "checkedAt": "2026-12-14T03:51:35.827Z"
+      "forecastId": "nfl-2026_15_SF_LAC-form-v1",
+      "checkedAt": "2026-12-15T10:10:08.489Z"
     }
   ],
   "mode": "experimental",
-  "lastAttemptAt": "2026-12-14T03:51:34.572Z",
-  "state": "waiting-for-eligible-games",
-  "publishedThisRun": 0,
+  "lastAttemptAt": "2026-12-15T10:10:06.868Z",
+  "state": "published",
+  "publishedThisRun": 1,
   "gradedThisRun": 0,
   "skipped": [],
   "cadence": "Daily, approximately 05:27 Pacific daylight time / 04:27 Pacific standard time. Scheduled jobs can be delayed.",
   "grading": "Completed results from the licensed historical source, at least 48 hours after scheduled start. Postponed, changed or ambiguous events remain pending for review.",
   "sourceThrough": "2026-12-11T01:15:00.000Z",
-  "scheduleAsOf": "2026-12-14T03:51:35.810Z",
-  "completedAt": "2026-12-14T03:51:35.849Z"
+  "scheduleAsOf": "2026-12-15T10:10:08.477Z",
+  "completedAt": "2026-12-15T10:10:08.535Z"
 }
