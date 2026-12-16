@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "retrospective-research",
-  "generatedAt": "2026-12-16T05:59:58.602Z",
+  "generatedAt": "2026-12-16T21:14:32.310Z",
   "dataThrough": "2026-12-14T01:20:00.000Z",
   "holdoutSeasons": [
     2024,
@@ -15,7 +15,7 @@
     "sources": [
       {
         "url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
-        "sha256": "11571c60878bcb424a6bcb85dd82ec7daf2042b53cad4816ef1870c448d0ce04"
+        "sha256": "cd34d1b87fe84ff1e549f451b352fd520d65349bfc5e3b293f2677bb170414ca"
       }
     ]
   },
@@ -147,7 +147,7 @@
     "season": 2026,
     "window": 8,
     "lagHours": 48,
-    "cutoff": "2026-12-14T05:59:58.602Z",
+    "cutoff": "2026-12-14T21:14:32.310Z",
     "completedGames": 198,
     "dataThrough": "2026-12-14T01:20:00.000Z",
     "teams": [
