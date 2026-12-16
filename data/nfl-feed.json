@@ -9,21 +9,21 @@
       "home": "Los Angeles Chargers",
       "away": "San Francisco 49ers",
       "eventStart": "2026-12-18T01:15:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_15_SF_LAC-form-v1",
-      "checkedAt": "2026-12-15T10:10:08.489Z"
+      "checkedAt": "2026-12-16T06:00:00.031Z"
     }
   ],
   "mode": "experimental",
-  "lastAttemptAt": "2026-12-15T10:10:06.868Z",
-  "state": "published",
-  "publishedThisRun": 1,
-  "gradedThisRun": 0,
+  "lastAttemptAt": "2026-12-16T05:59:58.601Z",
+  "state": "waiting-for-eligible-games",
+  "publishedThisRun": 0,
+  "gradedThisRun": 13,
   "skipped": [],
   "cadence": "Daily, approximately 05:27 Pacific daylight time / 04:27 Pacific standard time. Scheduled jobs can be delayed.",
   "grading": "Completed results from the licensed historical source, at least 48 hours after scheduled start. Postponed, changed or ambiguous events remain pending for review.",
-  "sourceThrough": "2026-12-11T01:15:00.000Z",
-  "scheduleAsOf": "2026-12-15T10:10:08.477Z",
-  "completedAt": "2026-12-15T10:10:08.535Z"
+  "sourceThrough": "2026-12-14T01:20:00.000Z",
+  "scheduleAsOf": "2026-12-16T06:00:00.001Z",
+  "completedAt": "2026-12-16T06:00:00.208Z"
 }
