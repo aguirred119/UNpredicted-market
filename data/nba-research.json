@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "retrospective-research",
-  "generatedAt": "2026-12-16T05:55:37.080Z",
+  "generatedAt": "2026-12-16T21:01:29.377Z",
   "dataThrough": "2026-12-14T02:00:00.000Z",
   "holdoutSeason": 2026,
   "source": {
@@ -33,12 +33,12 @@
       {
         "season": 2027,
         "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2027.csv",
-        "sha256": "1c915794ef7b999d89154695e0211cb16d731a1278c34f8a0892631c35a191bb"
+        "sha256": "a5ef30457bd92df3d002bfc0268aa5acac7d6051003f8f1fb9c2fdf53598fc9f"
       }
     ]
   },
   "processing": {
-    "excluded": 399,
+    "excluded": 401,
     "completedGames": 5275,
     "lagHours": 48,
     "minimumGamesPerTeam": 10,
@@ -165,7 +165,7 @@
     "season": 2027,
     "window": 20,
     "lagHours": 48,
-    "cutoff": "2026-12-14T05:55:37.080Z",
+    "cutoff": "2026-12-14T21:01:29.377Z",
     "completedGames": 368,
     "dataThrough": "2026-12-14T02:00:00.000Z",
     "teams": [
