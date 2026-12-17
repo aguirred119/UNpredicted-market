@@ -12,18 +12,42 @@
       "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_15_SF_LAC-form-v1",
-      "checkedAt": "2026-12-16T21:14:34.061Z"
+      "checkedAt": "2026-12-17T17:57:38.299Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "171aba127aaad3dcbe32a02fc194eb32",
+      "sourceGameId": "2026_15_SEA_PHI",
+      "home": "Philadelphia Eagles",
+      "away": "Seattle Seahawks",
+      "eventStart": "2026-12-19T22:00:00.000Z",
+      "status": "published",
+      "reasons": [],
+      "forecastId": "nfl-2026_15_SEA_PHI-form-v1",
+      "checkedAt": "2026-12-17T17:57:38.299Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "784568b1df055bf7eb8780c110d5e910",
+      "sourceGameId": "2026_15_CHI_BUF",
+      "home": "Buffalo Bills",
+      "away": "Chicago Bears",
+      "eventStart": "2026-12-20T01:20:00.000Z",
+      "status": "published",
+      "reasons": [],
+      "forecastId": "nfl-2026_15_CHI_BUF-form-v1",
+      "checkedAt": "2026-12-17T17:57:38.299Z"
     }
   ],
   "mode": "experimental",
-  "lastAttemptAt": "2026-12-16T21:14:32.310Z",
-  "state": "waiting-for-eligible-games",
-  "publishedThisRun": 0,
-  "gradedThisRun": 0,
+  "lastAttemptAt": "2026-12-17T17:57:36.830Z",
+  "state": "published",
+  "publishedThisRun": 2,
+  "gradedThisRun": 1,
   "skipped": [],
   "cadence": "Daily, approximately 05:27 Pacific daylight time / 04:27 Pacific standard time. Scheduled jobs can be delayed.",
   "grading": "Completed results from the licensed historical source, at least 48 hours after scheduled start. Postponed, changed or ambiguous events remain pending for review.",
-  "sourceThrough": "2026-12-14T01:20:00.000Z",
-  "scheduleAsOf": "2026-12-16T21:14:34.020Z",
-  "completedAt": "2026-12-16T21:14:34.075Z"
+  "sourceThrough": "2026-12-15T01:15:00.000Z",
+  "scheduleAsOf": "2026-12-17T17:57:38.258Z",
+  "completedAt": "2026-12-17T17:57:38.372Z"
 }
