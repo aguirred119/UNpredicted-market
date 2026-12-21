@@ -5,146 +5,6 @@
     {
       "league": "NBA",
       "eventId": null,
-      "sourceGameId": "401910149",
-      "home": "Brooklyn Nets",
-      "away": "Washington Wizards",
-      "eventStart": "2026-12-20T20:00:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
-    },
-    {
-      "league": "NBA",
-      "eventId": null,
-      "sourceGameId": "401910150",
-      "home": "Toronto Raptors",
-      "away": "Houston Rockets",
-      "eventStart": "2026-12-20T20:30:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
-    },
-    {
-      "league": "NBA",
-      "eventId": null,
-      "sourceGameId": "401910151",
-      "home": "Memphis Grizzlies",
-      "away": "Phoenix Suns",
-      "eventStart": "2026-12-20T21:00:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
-    },
-    {
-      "league": "NBA",
-      "eventId": null,
-      "sourceGameId": "401910152",
-      "home": "Cleveland Cavaliers",
-      "away": "Utah Jazz",
-      "eventStart": "2026-12-20T23:00:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
-    },
-    {
-      "league": "NBA",
-      "eventId": null,
-      "sourceGameId": "401910153",
-      "home": "Miami Heat",
-      "away": "Sacramento Kings",
-      "eventStart": "2026-12-20T23:00:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
-    },
-    {
-      "league": "NBA",
-      "eventId": null,
-      "sourceGameId": "401910154",
-      "home": "Atlanta Hawks",
-      "away": "Oklahoma City Thunder",
-      "eventStart": "2026-12-21T00:00:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
-    },
-    {
-      "league": "NBA",
-      "eventId": null,
-      "sourceGameId": "401910155",
-      "home": "New Orleans Pelicans",
-      "away": "San Antonio Spurs",
-      "eventStart": "2026-12-21T00:00:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
-    },
-    {
-      "league": "NBA",
-      "eventId": null,
-      "sourceGameId": "401910156",
-      "home": "Boston Celtics",
-      "away": "Detroit Pistons",
-      "eventStart": "2026-12-21T01:00:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
-    },
-    {
-      "league": "NBA",
-      "eventId": null,
-      "sourceGameId": "401910157",
-      "home": "Milwaukee Bucks",
-      "away": "Golden State Warriors",
-      "eventStart": "2026-12-21T01:00:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
-    },
-    {
-      "league": "NBA",
-      "eventId": null,
-      "sourceGameId": "401910158",
-      "home": "LA Clippers",
-      "away": "Indiana Pacers",
-      "eventStart": "2026-12-21T03:00:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
-    },
-    {
-      "league": "NBA",
-      "eventId": null,
       "sourceGameId": "401910159",
       "home": "Charlotte Hornets",
       "away": "Philadelphia 76ers",
@@ -154,7 +14,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
@@ -168,7 +28,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
@@ -182,7 +42,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
@@ -196,7 +56,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
@@ -210,7 +70,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
@@ -224,7 +84,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
@@ -238,7 +98,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
@@ -252,7 +112,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
@@ -266,7 +126,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
@@ -280,7 +140,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
@@ -294,7 +154,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
@@ -308,7 +168,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
@@ -322,225 +182,365 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
-      "eventId": "fc1961ecd80ca6764043b43bd20d2888",
-      "sourceGameId": null,
+      "eventId": null,
+      "sourceGameId": "401910172",
+      "home": "Atlanta Hawks",
+      "away": "Detroit Pistons",
+      "eventStart": "2026-12-24T00:00:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-21T21:02:54.970Z"
+    },
+    {
+      "league": "NBA",
+      "eventId": null,
+      "sourceGameId": "401910173",
+      "home": "Orlando Magic",
+      "away": "Charlotte Hornets",
+      "eventStart": "2026-12-24T00:00:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-21T21:02:54.970Z"
+    },
+    {
+      "league": "NBA",
+      "eventId": null,
+      "sourceGameId": "401910174",
+      "home": "Washington Wizards",
+      "away": "Cleveland Cavaliers",
+      "eventStart": "2026-12-24T00:00:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-21T21:02:54.970Z"
+    },
+    {
+      "league": "NBA",
+      "eventId": null,
+      "sourceGameId": "401910175",
+      "home": "Boston Celtics",
+      "away": "Portland Trail Blazers",
+      "eventStart": "2026-12-24T00:30:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-21T21:02:54.970Z"
+    },
+    {
+      "league": "NBA",
+      "eventId": null,
+      "sourceGameId": "401910176",
       "home": "Brooklyn Nets",
-      "away": "Washington Wizards",
-      "eventStart": "2026-12-20T20:10:00.000Z",
+      "away": "San Antonio Spurs",
+      "eventStart": "2026-12-24T00:30:00.000Z",
       "status": "blocked",
       "reasons": [
-        "No unique eligible regular-season statistical-source event matches these teams and start time"
+        "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
-      "eventId": "b6dbc24afd9de9febdc6ca54794f18b1",
-      "sourceGameId": null,
-      "home": "Toronto Raptors",
+      "eventId": null,
+      "sourceGameId": "401910177",
+      "home": "Miami Heat",
+      "away": "Chicago Bulls",
+      "eventStart": "2026-12-24T00:30:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-21T21:02:54.970Z"
+    },
+    {
+      "league": "NBA",
+      "eventId": null,
+      "sourceGameId": "401910178",
+      "home": "New York Knicks",
+      "away": "Utah Jazz",
+      "eventStart": "2026-12-24T00:30:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-21T21:02:54.970Z"
+    },
+    {
+      "league": "NBA",
+      "eventId": null,
+      "sourceGameId": "401910179",
+      "home": "Philadelphia 76ers",
       "away": "Houston Rockets",
-      "eventStart": "2026-12-20T20:40:00.000Z",
+      "eventStart": "2026-12-24T00:30:00.000Z",
       "status": "blocked",
       "reasons": [
-        "No unique eligible regular-season statistical-source event matches these teams and start time"
+        "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
-      "eventId": "f8ac339a665eda5683d45e0493363148",
-      "sourceGameId": null,
+      "eventId": null,
+      "sourceGameId": "401910180",
       "home": "Memphis Grizzlies",
-      "away": "Phoenix Suns",
-      "eventStart": "2026-12-20T21:10:00.000Z",
+      "away": "Toronto Raptors",
+      "eventStart": "2026-12-24T01:00:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-21T21:02:54.970Z"
+    },
+    {
+      "league": "NBA",
+      "eventId": null,
+      "sourceGameId": "401910181",
+      "home": "Milwaukee Bucks",
+      "away": "Minnesota Timberwolves",
+      "eventStart": "2026-12-24T01:00:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-21T21:02:54.970Z"
+    },
+    {
+      "league": "NBA",
+      "eventId": null,
+      "sourceGameId": "401910182",
+      "home": "New Orleans Pelicans",
+      "away": "Oklahoma City Thunder",
+      "eventStart": "2026-12-24T01:00:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-21T21:02:54.970Z"
+    },
+    {
+      "league": "NBA",
+      "eventId": null,
+      "sourceGameId": "401910183",
+      "home": "Phoenix Suns",
+      "away": "Indiana Pacers",
+      "eventStart": "2026-12-24T02:00:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-21T21:02:54.970Z"
+    },
+    {
+      "league": "NBA",
+      "eventId": null,
+      "sourceGameId": "401910184",
+      "home": "Los Angeles Lakers",
+      "away": "Denver Nuggets",
+      "eventStart": "2026-12-24T03:00:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-21T21:02:54.970Z"
+    },
+    {
+      "league": "NBA",
+      "eventId": null,
+      "sourceGameId": "401910185",
+      "home": "Sacramento Kings",
+      "away": "Dallas Mavericks",
+      "eventStart": "2026-12-24T03:00:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-21T21:02:54.970Z"
+    },
+    {
+      "league": "NBA",
+      "eventId": null,
+      "sourceGameId": "401910186",
+      "home": "LA Clippers",
+      "away": "Golden State Warriors",
+      "eventStart": "2026-12-24T03:30:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-21T21:02:54.970Z"
+    },
+    {
+      "league": "NBA",
+      "eventId": "dd9fa39a6ba8816678764ec93ef67b8b",
+      "sourceGameId": null,
+      "home": "Charlotte Hornets",
+      "away": "Philadelphia 76ers",
+      "eventStart": "2026-12-22T00:10:00.000Z",
       "status": "blocked",
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
-      "eventId": "63710a92da97008a76f8505525594146",
+      "eventId": "f8ea204f50d5bb3fef7bea4eed6acd37",
       "sourceGameId": null,
       "home": "Cleveland Cavaliers",
-      "away": "Utah Jazz",
-      "eventStart": "2026-12-20T23:10:00.000Z",
+      "away": "New York Knicks",
+      "eventStart": "2026-12-22T00:10:00.000Z",
       "status": "blocked",
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
-      "eventId": "4d243c3c96b31d13fc381239e6cec042",
+      "eventId": "cb8922b3ac0e004b0dbf29e5bf98509e",
+      "sourceGameId": null,
+      "home": "Orlando Magic",
+      "away": "Sacramento Kings",
+      "eventStart": "2026-12-22T00:10:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-21T21:02:54.970Z"
+    },
+    {
+      "league": "NBA",
+      "eventId": "5cfb7d965de425be6f221c01d4fd4d36",
+      "sourceGameId": null,
+      "home": "Brooklyn Nets",
+      "away": "Portland Trail Blazers",
+      "eventStart": "2026-12-22T00:40:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-21T21:02:54.970Z"
+    },
+    {
+      "league": "NBA",
+      "eventId": "1e66036661055475504803371bc82ec3",
       "sourceGameId": null,
       "home": "Miami Heat",
-      "away": "Sacramento Kings",
-      "eventStart": "2026-12-20T23:10:00.000Z",
+      "away": "Chicago Bulls",
+      "eventStart": "2026-12-22T00:40:00.000Z",
       "status": "blocked",
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
-      "eventId": "f619028bc3348673fa24593a827e1b4f",
-      "sourceGameId": null,
-      "home": "Atlanta Hawks",
-      "away": "Oklahoma City Thunder",
-      "eventStart": "2026-12-21T00:10:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "No unique eligible regular-season statistical-source event matches these teams and start time"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
-    },
-    {
-      "league": "NBA",
-      "eventId": "7368856be3f6d4491e4926d982f05ff8",
+      "eventId": "5a32e711737a0a8e2e2e1882a3d375b9",
       "sourceGameId": null,
       "home": "New Orleans Pelicans",
-      "away": "San Antonio Spurs",
-      "eventStart": "2026-12-21T00:10:00.000Z",
+      "away": "Memphis Grizzlies",
+      "eventStart": "2026-12-22T01:10:00.000Z",
       "status": "blocked",
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
-      "eventId": "e58faf763286daa4529f08c169a0f70a",
+      "eventId": "ed4c5282f50add2243a234ceedcd6f90",
       "sourceGameId": null,
-      "home": "Boston Celtics",
-      "away": "Detroit Pistons",
-      "eventStart": "2026-12-21T01:10:00.000Z",
+      "home": "San Antonio Spurs",
+      "away": "Milwaukee Bucks",
+      "eventStart": "2026-12-22T01:10:00.000Z",
       "status": "blocked",
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
-      "eventId": "b1721a91fff98ad0e9ea93c9efdff72e",
+      "eventId": "f5a5219eab1cc44727004fe2bbc4ea22",
       "sourceGameId": null,
-      "home": "Milwaukee Bucks",
-      "away": "Golden State Warriors",
-      "eventStart": "2026-12-21T01:10:00.000Z",
+      "home": "Minnesota Timberwolves",
+      "away": "Phoenix Suns",
+      "eventStart": "2026-12-22T01:10:00.000Z",
       "status": "blocked",
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     },
     {
       "league": "NBA",
-      "eventId": "0f149fbe9cee55717a879f879613bbc2",
+      "eventId": "483be8704eeb3002663fd426b539bc84",
+      "sourceGameId": null,
+      "home": "Los Angeles Lakers",
+      "away": "Indiana Pacers",
+      "eventStart": "2026-12-22T03:10:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-21T21:02:54.970Z"
+    },
+    {
+      "league": "NBA",
+      "eventId": "9536629c7d2edf902f2dd7eac0729c35",
       "sourceGameId": null,
       "home": "Los Angeles Clippers",
-      "away": "Indiana Pacers",
-      "eventStart": "2026-12-21T03:10:00.000Z",
+      "away": "Denver Nuggets",
+      "eventStart": "2026-12-22T03:40:00.000Z",
       "status": "blocked",
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-20T17:19:20.856Z"
+      "checkedAt": "2026-12-21T21:02:54.970Z"
     }
   ],
   "mode": "experimental",
-  "lastAttemptAt": "2026-12-20T17:19:15.000Z",
+  "lastAttemptAt": "2026-12-21T21:02:50.366Z",
   "state": "waiting-for-eligible-games",
   "publishedThisRun": 0,
   "gradedThisRun": 0,
   "skipped": [
-    {
-      "event": "Washington Wizards at Brooklyn Nets",
-      "eventStart": "2026-12-20T20:00:00.000Z",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ]
-    },
-    {
-      "event": "Houston Rockets at Toronto Raptors",
-      "eventStart": "2026-12-20T20:30:00.000Z",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ]
-    },
-    {
-      "event": "Phoenix Suns at Memphis Grizzlies",
-      "eventStart": "2026-12-20T21:00:00.000Z",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ]
-    },
-    {
-      "event": "Utah Jazz at Cleveland Cavaliers",
-      "eventStart": "2026-12-20T23:00:00.000Z",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ]
-    },
-    {
-      "event": "Sacramento Kings at Miami Heat",
-      "eventStart": "2026-12-20T23:00:00.000Z",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ]
-    },
-    {
-      "event": "Oklahoma City Thunder at Atlanta Hawks",
-      "eventStart": "2026-12-21T00:00:00.000Z",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ]
-    },
-    {
-      "event": "San Antonio Spurs at New Orleans Pelicans",
-      "eventStart": "2026-12-21T00:00:00.000Z",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ]
-    },
-    {
-      "event": "Detroit Pistons at Boston Celtics",
-      "eventStart": "2026-12-21T01:00:00.000Z",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ]
-    },
-    {
-      "event": "Golden State Warriors at Milwaukee Bucks",
-      "eventStart": "2026-12-21T01:00:00.000Z",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ]
-    },
-    {
-      "event": "Indiana Pacers at LA Clippers",
-      "eventStart": "2026-12-21T03:00:00.000Z",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ]
-    },
     {
       "event": "Philadelphia 76ers at Charlotte Hornets",
       "eventStart": "2026-12-22T00:00:00.000Z",
@@ -633,71 +633,176 @@
       ]
     },
     {
-      "event": "Washington Wizards at Brooklyn Nets",
-      "eventStart": "2026-12-20T20:10:00.000Z",
+      "event": "Detroit Pistons at Atlanta Hawks",
+      "eventStart": "2026-12-24T00:00:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Charlotte Hornets at Orlando Magic",
+      "eventStart": "2026-12-24T00:00:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Cleveland Cavaliers at Washington Wizards",
+      "eventStart": "2026-12-24T00:00:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Portland Trail Blazers at Boston Celtics",
+      "eventStart": "2026-12-24T00:30:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "San Antonio Spurs at Brooklyn Nets",
+      "eventStart": "2026-12-24T00:30:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Chicago Bulls at Miami Heat",
+      "eventStart": "2026-12-24T00:30:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Utah Jazz at New York Knicks",
+      "eventStart": "2026-12-24T00:30:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Houston Rockets at Philadelphia 76ers",
+      "eventStart": "2026-12-24T00:30:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Toronto Raptors at Memphis Grizzlies",
+      "eventStart": "2026-12-24T01:00:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Minnesota Timberwolves at Milwaukee Bucks",
+      "eventStart": "2026-12-24T01:00:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Oklahoma City Thunder at New Orleans Pelicans",
+      "eventStart": "2026-12-24T01:00:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Indiana Pacers at Phoenix Suns",
+      "eventStart": "2026-12-24T02:00:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Denver Nuggets at Los Angeles Lakers",
+      "eventStart": "2026-12-24T03:00:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Dallas Mavericks at Sacramento Kings",
+      "eventStart": "2026-12-24T03:00:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Golden State Warriors at LA Clippers",
+      "eventStart": "2026-12-24T03:30:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Philadelphia 76ers at Charlotte Hornets",
+      "eventStart": "2026-12-22T00:10:00.000Z",
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ]
     },
     {
-      "event": "Houston Rockets at Toronto Raptors",
-      "eventStart": "2026-12-20T20:40:00.000Z",
+      "event": "New York Knicks at Cleveland Cavaliers",
+      "eventStart": "2026-12-22T00:10:00.000Z",
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ]
     },
     {
-      "event": "Phoenix Suns at Memphis Grizzlies",
-      "eventStart": "2026-12-20T21:10:00.000Z",
+      "event": "Sacramento Kings at Orlando Magic",
+      "eventStart": "2026-12-22T00:10:00.000Z",
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ]
     },
     {
-      "event": "Utah Jazz at Cleveland Cavaliers",
-      "eventStart": "2026-12-20T23:10:00.000Z",
+      "event": "Portland Trail Blazers at Brooklyn Nets",
+      "eventStart": "2026-12-22T00:40:00.000Z",
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ]
     },
     {
-      "event": "Sacramento Kings at Miami Heat",
-      "eventStart": "2026-12-20T23:10:00.000Z",
+      "event": "Chicago Bulls at Miami Heat",
+      "eventStart": "2026-12-22T00:40:00.000Z",
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ]
     },
     {
-      "event": "Oklahoma City Thunder at Atlanta Hawks",
-      "eventStart": "2026-12-21T00:10:00.000Z",
+      "event": "Memphis Grizzlies at New Orleans Pelicans",
+      "eventStart": "2026-12-22T01:10:00.000Z",
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ]
     },
     {
-      "event": "San Antonio Spurs at New Orleans Pelicans",
-      "eventStart": "2026-12-21T00:10:00.000Z",
+      "event": "Milwaukee Bucks at San Antonio Spurs",
+      "eventStart": "2026-12-22T01:10:00.000Z",
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ]
     },
     {
-      "event": "Detroit Pistons at Boston Celtics",
-      "eventStart": "2026-12-21T01:10:00.000Z",
+      "event": "Phoenix Suns at Minnesota Timberwolves",
+      "eventStart": "2026-12-22T01:10:00.000Z",
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ]
     },
     {
-      "event": "Golden State Warriors at Milwaukee Bucks",
-      "eventStart": "2026-12-21T01:10:00.000Z",
+      "event": "Indiana Pacers at Los Angeles Lakers",
+      "eventStart": "2026-12-22T03:10:00.000Z",
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ]
     },
     {
-      "event": "Indiana Pacers at Los Angeles Clippers",
-      "eventStart": "2026-12-21T03:10:00.000Z",
+      "event": "Denver Nuggets at Los Angeles Clippers",
+      "eventStart": "2026-12-22T03:40:00.000Z",
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ]
@@ -705,7 +810,7 @@
   ],
   "cadence": "Daily, approximately 05:17 Pacific daylight time / 04:17 Pacific standard time. Scheduled jobs can be delayed.",
   "grading": "Completed results from the licensed historical source, at least 48 hours after scheduled start. Postponed, changed or ambiguous events remain pending for review.",
-  "sourceThrough": "2026-12-18T02:00:00.000Z",
-  "scheduleAsOf": "2026-12-20T17:19:20.811Z",
-  "completedAt": "2026-12-20T17:19:20.888Z"
+  "sourceThrough": "2026-12-19T01:00:00.000Z",
+  "scheduleAsOf": "2026-12-21T21:02:54.953Z",
+  "completedAt": "2026-12-21T21:02:54.996Z"
 }
