@@ -4,26 +4,38 @@
   "checks": [
     {
       "league": "NFL",
-      "eventId": "b2759105c27a25289ea1938f290c50fd",
-      "sourceGameId": "2026_15_NE_KC",
-      "home": "Kansas City Chiefs",
-      "away": "New England Patriots",
-      "eventStart": "2026-12-22T01:15:00.000Z",
-      "status": "already-published",
+      "eventId": "3f226ec5402c6ec4d84a59be80c2fa67",
+      "sourceGameId": "2026_16_HOU_PHI",
+      "home": "Philadelphia Eagles",
+      "away": "Houston Texans",
+      "eventStart": "2026-12-25T01:15:00.000Z",
+      "status": "published",
       "reasons": [],
-      "forecastId": "nfl-2026_15_NE_KC-form-v1",
-      "checkedAt": "2026-12-21T21:10:03.994Z"
+      "forecastId": "nfl-2026_16_HOU_PHI-form-v1",
+      "checkedAt": "2026-12-22T19:27:58.092Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "2828c07018dfafbe96aba205809cc7ac",
+      "sourceGameId": "2026_16_GB_CHI",
+      "home": "Chicago Bears",
+      "away": "Green Bay Packers",
+      "eventStart": "2026-12-25T18:00:00.000Z",
+      "status": "published",
+      "reasons": [],
+      "forecastId": "nfl-2026_16_GB_CHI-form-v1",
+      "checkedAt": "2026-12-22T19:27:58.092Z"
     }
   ],
   "mode": "experimental",
-  "lastAttemptAt": "2026-12-21T21:10:02.042Z",
-  "state": "waiting-for-eligible-games",
-  "publishedThisRun": 0,
-  "gradedThisRun": 0,
+  "lastAttemptAt": "2026-12-22T19:27:56.611Z",
+  "state": "published",
+  "publishedThisRun": 2,
+  "gradedThisRun": 10,
   "skipped": [],
   "cadence": "Daily, approximately 05:27 Pacific daylight time / 04:27 Pacific standard time. Scheduled jobs can be delayed.",
   "grading": "Completed results from the licensed historical source, at least 48 hours after scheduled start. Postponed, changed or ambiguous events remain pending for review.",
-  "sourceThrough": "2026-12-18T01:15:00.000Z",
-  "scheduleAsOf": "2026-12-21T21:10:03.956Z",
-  "completedAt": "2026-12-21T21:10:04.022Z"
+  "sourceThrough": "2026-12-20T18:00:00.000Z",
+  "scheduleAsOf": "2026-12-22T19:27:58.040Z",
+  "completedAt": "2026-12-22T19:27:58.230Z"
 }
