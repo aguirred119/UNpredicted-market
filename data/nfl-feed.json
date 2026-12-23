@@ -9,10 +9,10 @@
       "home": "Philadelphia Eagles",
       "away": "Houston Texans",
       "eventStart": "2026-12-25T01:15:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_16_HOU_PHI-form-v1",
-      "checkedAt": "2026-12-22T19:27:58.092Z"
+      "checkedAt": "2026-12-23T19:08:47.795Z"
     },
     {
       "league": "NFL",
@@ -21,21 +21,45 @@
       "home": "Chicago Bears",
       "away": "Green Bay Packers",
       "eventStart": "2026-12-25T18:00:00.000Z",
-      "status": "published",
+      "status": "already-published",
       "reasons": [],
       "forecastId": "nfl-2026_16_GB_CHI-form-v1",
-      "checkedAt": "2026-12-22T19:27:58.092Z"
+      "checkedAt": "2026-12-23T19:08:47.795Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "126f27c71e8130ef87de0d137e833d9b",
+      "sourceGameId": "2026_16_BUF_DEN",
+      "home": "Denver Broncos",
+      "away": "Buffalo Bills",
+      "eventStart": "2026-12-25T21:30:00.000Z",
+      "status": "published",
+      "reasons": [],
+      "forecastId": "nfl-2026_16_BUF_DEN-form-v1",
+      "checkedAt": "2026-12-23T19:08:47.795Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "f1af9705dbd2bbe4f1555f080ad06ba2",
+      "sourceGameId": "2026_16_LA_SEA",
+      "home": "Seattle Seahawks",
+      "away": "Los Angeles Rams",
+      "eventStart": "2026-12-26T01:15:00.000Z",
+      "status": "published",
+      "reasons": [],
+      "forecastId": "nfl-2026_16_LA_SEA-form-v1",
+      "checkedAt": "2026-12-23T19:08:47.795Z"
     }
   ],
   "mode": "experimental",
-  "lastAttemptAt": "2026-12-22T19:27:56.611Z",
+  "lastAttemptAt": "2026-12-23T19:08:46.164Z",
   "state": "published",
   "publishedThisRun": 2,
-  "gradedThisRun": 10,
+  "gradedThisRun": 4,
   "skipped": [],
   "cadence": "Daily, approximately 05:27 Pacific daylight time / 04:27 Pacific standard time. Scheduled jobs can be delayed.",
   "grading": "Completed results from the licensed historical source, at least 48 hours after scheduled start. Postponed, changed or ambiguous events remain pending for review.",
-  "sourceThrough": "2026-12-20T18:00:00.000Z",
-  "scheduleAsOf": "2026-12-22T19:27:58.040Z",
-  "completedAt": "2026-12-22T19:27:58.230Z"
+  "sourceThrough": "2026-12-21T01:20:00.000Z",
+  "scheduleAsOf": "2026-12-23T19:08:47.757Z",
+  "completedAt": "2026-12-23T19:08:47.937Z"
 }
