@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "status": "descriptive-statistics",
   "league": "NHL",
-  "generatedAt": "2026-12-25T19:27:04.808Z",
+  "generatedAt": "2026-12-26T18:20:51.059Z",
   "teamStatistics": {
     "season": 2027,
     "window": 10,
     "lagHours": 48,
-    "cutoff": "2026-12-23T19:27:04.808Z",
+    "cutoff": "2026-12-24T18:20:51.059Z",
     "completedGames": 600,
     "dataThrough": "2026-12-23T02:40:00.000Z",
     "teams": [
@@ -1713,7 +1713,7 @@
     "season": 2026,
     "window": 10,
     "lagHours": 48,
-    "cutoff": "2026-12-23T19:27:04.808Z",
+    "cutoff": "2026-12-24T18:20:51.059Z",
     "completedGames": 1312,
     "dataThrough": "2026-04-17T02:00:00.000Z",
     "teams": [
@@ -3424,12 +3424,12 @@
       {
         "season": 2027,
         "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nhl_schedules/nhl_schedule_2027.csv",
-        "sha256": "c50e41dc0c852d6b184059af29dd3147692bf5caafdd53b7f82dc2c042b78c40"
+        "sha256": "5782d095076d1eda6f35e447a2bd88f5bc33daf2c604ad2b43d27dd7e2097555"
       },
       {
         "season": 2026,
         "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nhl_schedules/nhl_schedule_2026.csv",
-        "sha256": "28f971353bcce7f9f29a56df48cc2cd27b1a9a5e7dd6f3076832ce5f8d22976e"
+        "sha256": "b241e39c8f6519514a1e1e8e7fc2c435b4f7572d3a6109842cc6bc4198e3c5ff"
       }
     ]
   },
