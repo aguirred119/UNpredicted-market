@@ -5,101 +5,6 @@
     {
       "league": "NHL",
       "eventId": null,
-      "sourceGameId": "2026020620",
-      "home": "Buffalo Sabres",
-      "away": "Detroit Red Wings",
-      "eventStart": "2026-12-29T00:00:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "NHL research quality threshold not met",
-        "Provider teams/start time do not match",
-        "Less than 30 minutes before start"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
-    },
-    {
-      "league": "NHL",
-      "eventId": null,
-      "sourceGameId": "2026020621",
-      "home": "Florida Panthers",
-      "away": "Nashville Predators",
-      "eventStart": "2026-12-29T00:00:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "NHL research quality threshold not met",
-        "Provider teams/start time do not match",
-        "Less than 30 minutes before start"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
-    },
-    {
-      "league": "NHL",
-      "eventId": null,
-      "sourceGameId": "2026020622",
-      "home": "Washington Capitals",
-      "away": "Edmonton Oilers",
-      "eventStart": "2026-12-29T00:00:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "NHL research quality threshold not met",
-        "Provider teams/start time do not match",
-        "Less than 30 minutes before start"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
-    },
-    {
-      "league": "NHL",
-      "eventId": null,
-      "sourceGameId": "2026020623",
-      "home": "Carolina Hurricanes",
-      "away": "Tampa Bay Lightning",
-      "eventStart": "2026-12-29T00:00:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "NHL research quality threshold not met",
-        "Provider teams/start time do not match",
-        "Less than 30 minutes before start"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
-    },
-    {
-      "league": "NHL",
-      "eventId": null,
-      "sourceGameId": "2026020624",
-      "home": "Winnipeg Jets",
-      "away": "San Jose Sharks",
-      "eventStart": "2026-12-29T00:00:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "NHL research quality threshold not met",
-        "Provider teams/start time do not match",
-        "Less than 30 minutes before start"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
-    },
-    {
-      "league": "NHL",
-      "eventId": null,
-      "sourceGameId": "2026020625",
-      "home": "Vancouver Canucks",
-      "away": "Los Angeles Kings",
-      "eventStart": "2026-12-29T02:30:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "NHL research quality threshold not met",
-        "Provider teams/start time do not match"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
-    },
-    {
-      "league": "NHL",
-      "eventId": null,
       "sourceGameId": "2026020626",
       "home": "Montreal Canadiens",
       "away": "Columbus Blue Jackets",
@@ -110,7 +15,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -125,7 +30,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -140,7 +45,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -155,7 +60,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -170,7 +75,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -185,7 +90,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -200,7 +105,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -215,7 +120,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -230,7 +135,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -245,7 +150,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -260,7 +165,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -275,7 +180,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -290,7 +195,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -305,7 +210,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -320,7 +225,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -335,7 +240,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -350,7 +255,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -365,7 +270,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -380,7 +285,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -395,7 +300,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -410,7 +315,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -425,91 +330,67 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
-      "eventId": "adacbf80f8e838205af348bb486af4ea",
-      "sourceGameId": null,
-      "home": "Buffalo Sabres",
-      "away": "Detroit Red Wings",
-      "eventStart": "2026-12-29T00:10:00.000Z",
+      "eventId": null,
+      "sourceGameId": "2026020648",
+      "home": "Calgary Flames",
+      "away": "Winnipeg Jets",
+      "eventStart": "2027-01-01T01:00:00.000Z",
       "status": "blocked",
       "reasons": [
-        "No unique eligible regular-season statistical-source event matches these teams and start time"
+        "NHL research quality threshold not met",
+        "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
-      "eventId": "9bd3d6ead60b2da1986273290a6a5975",
-      "sourceGameId": null,
-      "home": "Carolina Hurricanes",
-      "away": "Tampa Bay Lightning",
-      "eventStart": "2026-12-29T00:10:00.000Z",
+      "eventId": null,
+      "sourceGameId": "2026020649",
+      "home": "Dallas Stars",
+      "away": "New York Rangers",
+      "eventStart": "2027-01-01T02:00:00.000Z",
       "status": "blocked",
       "reasons": [
-        "No unique eligible regular-season statistical-source event matches these teams and start time"
+        "NHL research quality threshold not met",
+        "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
-      "eventId": "48793bcb274ba526dc7fcec8f236566c",
-      "sourceGameId": null,
-      "home": "Washington Capitals",
-      "away": "Edmonton Oilers",
-      "eventStart": "2026-12-29T00:10:00.000Z",
+      "eventId": null,
+      "sourceGameId": "2026020650",
+      "home": "Nashville Predators",
+      "away": "Florida Panthers",
+      "eventStart": "2027-01-01T19:00:00.000Z",
       "status": "blocked",
       "reasons": [
-        "No unique eligible regular-season statistical-source event matches these teams and start time"
+        "NHL research quality threshold not met",
+        "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
-      "eventId": "ddda2bd7af9441513bebe7d0814792ea",
-      "sourceGameId": null,
-      "home": "Florida Panthers",
-      "away": "Nashville Predators",
-      "eventStart": "2026-12-29T00:10:00.000Z",
+      "eventId": null,
+      "sourceGameId": "2026020651",
+      "home": "Chicago Blackhawks",
+      "away": "Boston Bruins",
+      "eventStart": "2027-01-01T20:00:00.000Z",
       "status": "blocked",
       "reasons": [
-        "No unique eligible regular-season statistical-source event matches these teams and start time"
+        "NHL research quality threshold not met",
+        "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
-    },
-    {
-      "league": "NHL",
-      "eventId": "ef02c612fcf65755e297bc367ff2f1d4",
-      "sourceGameId": null,
-      "home": "Winnipeg Jets",
-      "away": "San Jose Sharks",
-      "eventStart": "2026-12-29T00:10:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "No unique eligible regular-season statistical-source event matches these teams and start time"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
-    },
-    {
-      "league": "NHL",
-      "eventId": "2351c7f3eb58e0c620551c74f201849a",
-      "sourceGameId": null,
-      "home": "Vancouver Canucks",
-      "away": "Los Angeles Kings",
-      "eventStart": "2026-12-29T02:40:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "No unique eligible regular-season statistical-source event matches these teams and start time"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -523,7 +404,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -537,7 +418,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -551,7 +432,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -565,7 +446,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -579,7 +460,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -593,7 +474,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -607,7 +488,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -621,7 +502,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -635,7 +516,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -649,7 +530,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     },
     {
       "league": "NHL",
@@ -663,68 +544,85 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-28T23:33:41.682Z"
+      "checkedAt": "2026-12-29T20:59:17.689Z"
+    },
+    {
+      "league": "NHL",
+      "eventId": "82accebb69088402498766087ab25628",
+      "sourceGameId": null,
+      "home": "New York Islanders",
+      "away": "Washington Capitals",
+      "eventStart": "2026-12-30T21:10:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-29T20:59:17.689Z"
+    },
+    {
+      "league": "NHL",
+      "eventId": "07ccd6d514e65a8a31a3dd41323b6560",
+      "sourceGameId": null,
+      "home": "Florida Panthers",
+      "away": "Buffalo Sabres",
+      "eventStart": "2026-12-31T00:10:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-29T20:59:17.689Z"
+    },
+    {
+      "league": "NHL",
+      "eventId": "52c5f49ae1d74d56519ccc29c09e94ce",
+      "sourceGameId": null,
+      "home": "Boston Bruins",
+      "away": "Edmonton Oilers",
+      "eventStart": "2026-12-31T00:40:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-29T20:59:17.689Z"
+    },
+    {
+      "league": "NHL",
+      "eventId": "0b27e75fa01799a7ccb12fc471360ca3",
+      "sourceGameId": null,
+      "home": "Vancouver Canucks",
+      "away": "Seattle Kraken",
+      "eventStart": "2026-12-31T02:40:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-29T20:59:17.689Z"
+    },
+    {
+      "league": "NHL",
+      "eventId": "a0fd3f9821500a51ecf57afc386f6547",
+      "sourceGameId": null,
+      "home": "Los Angeles Kings",
+      "away": "Toronto Maple Leafs",
+      "eventStart": "2026-12-31T03:10:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-29T20:59:17.689Z"
     }
   ],
   "mode": "experimental",
-  "lastAttemptAt": "2026-12-28T23:33:37.438Z",
+  "lastAttemptAt": "2026-12-29T20:59:13.543Z",
   "state": "waiting-for-eligible-games",
   "publishedThisRun": 0,
   "gradedThisRun": 0,
   "skipped": [
-    {
-      "event": "Detroit Red Wings at Buffalo Sabres",
-      "eventStart": "2026-12-29T00:00:00.000Z",
-      "reasons": [
-        "NHL research quality threshold not met",
-        "Provider teams/start time do not match",
-        "Less than 30 minutes before start"
-      ]
-    },
-    {
-      "event": "Nashville Predators at Florida Panthers",
-      "eventStart": "2026-12-29T00:00:00.000Z",
-      "reasons": [
-        "NHL research quality threshold not met",
-        "Provider teams/start time do not match",
-        "Less than 30 minutes before start"
-      ]
-    },
-    {
-      "event": "Edmonton Oilers at Washington Capitals",
-      "eventStart": "2026-12-29T00:00:00.000Z",
-      "reasons": [
-        "NHL research quality threshold not met",
-        "Provider teams/start time do not match",
-        "Less than 30 minutes before start"
-      ]
-    },
-    {
-      "event": "Tampa Bay Lightning at Carolina Hurricanes",
-      "eventStart": "2026-12-29T00:00:00.000Z",
-      "reasons": [
-        "NHL research quality threshold not met",
-        "Provider teams/start time do not match",
-        "Less than 30 minutes before start"
-      ]
-    },
-    {
-      "event": "San Jose Sharks at Winnipeg Jets",
-      "eventStart": "2026-12-29T00:00:00.000Z",
-      "reasons": [
-        "NHL research quality threshold not met",
-        "Provider teams/start time do not match",
-        "Less than 30 minutes before start"
-      ]
-    },
-    {
-      "event": "Los Angeles Kings at Vancouver Canucks",
-      "eventStart": "2026-12-29T02:30:00.000Z",
-      "reasons": [
-        "NHL research quality threshold not met",
-        "Provider teams/start time do not match"
-      ]
-    },
     {
       "event": "Columbus Blue Jackets at Montreal Canadiens",
       "eventStart": "2026-12-30T00:00:00.000Z",
@@ -902,45 +800,35 @@
       ]
     },
     {
-      "event": "Detroit Red Wings at Buffalo Sabres",
-      "eventStart": "2026-12-29T00:10:00.000Z",
+      "event": "Winnipeg Jets at Calgary Flames",
+      "eventStart": "2027-01-01T01:00:00.000Z",
       "reasons": [
-        "No unique eligible regular-season statistical-source event matches these teams and start time"
+        "NHL research quality threshold not met",
+        "Provider teams/start time do not match"
       ]
     },
     {
-      "event": "Tampa Bay Lightning at Carolina Hurricanes",
-      "eventStart": "2026-12-29T00:10:00.000Z",
+      "event": "New York Rangers at Dallas Stars",
+      "eventStart": "2027-01-01T02:00:00.000Z",
       "reasons": [
-        "No unique eligible regular-season statistical-source event matches these teams and start time"
+        "NHL research quality threshold not met",
+        "Provider teams/start time do not match"
       ]
     },
     {
-      "event": "Edmonton Oilers at Washington Capitals",
-      "eventStart": "2026-12-29T00:10:00.000Z",
+      "event": "Florida Panthers at Nashville Predators",
+      "eventStart": "2027-01-01T19:00:00.000Z",
       "reasons": [
-        "No unique eligible regular-season statistical-source event matches these teams and start time"
+        "NHL research quality threshold not met",
+        "Provider teams/start time do not match"
       ]
     },
     {
-      "event": "Nashville Predators at Florida Panthers",
-      "eventStart": "2026-12-29T00:10:00.000Z",
+      "event": "Boston Bruins at Chicago Blackhawks",
+      "eventStart": "2027-01-01T20:00:00.000Z",
       "reasons": [
-        "No unique eligible regular-season statistical-source event matches these teams and start time"
-      ]
-    },
-    {
-      "event": "San Jose Sharks at Winnipeg Jets",
-      "eventStart": "2026-12-29T00:10:00.000Z",
-      "reasons": [
-        "No unique eligible regular-season statistical-source event matches these teams and start time"
-      ]
-    },
-    {
-      "event": "Los Angeles Kings at Vancouver Canucks",
-      "eventStart": "2026-12-29T02:40:00.000Z",
-      "reasons": [
-        "No unique eligible regular-season statistical-source event matches these teams and start time"
+        "NHL research quality threshold not met",
+        "Provider teams/start time do not match"
       ]
     },
     {
@@ -1019,11 +907,46 @@
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ]
+    },
+    {
+      "event": "Washington Capitals at New York Islanders",
+      "eventStart": "2026-12-30T21:10:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
+    },
+    {
+      "event": "Buffalo Sabres at Florida Panthers",
+      "eventStart": "2026-12-31T00:10:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
+    },
+    {
+      "event": "Edmonton Oilers at Boston Bruins",
+      "eventStart": "2026-12-31T00:40:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
+    },
+    {
+      "event": "Seattle Kraken at Vancouver Canucks",
+      "eventStart": "2026-12-31T02:40:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
+    },
+    {
+      "event": "Toronto Maple Leafs at Los Angeles Kings",
+      "eventStart": "2026-12-31T03:10:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
     }
   ],
   "cadence": "Daily around 13:57 UTC. Scheduled jobs can be delayed.",
   "grading": "Official final game result including overtime and shootouts from the dated community source, at least 48 hours after scheduled start. Ambiguous or changed identities remain pending.",
-  "sourceThrough": "2026-12-26T23:00:00.000Z",
-  "scheduleAsOf": "2026-12-28T23:33:41.668Z",
-  "completedAt": "2026-12-28T23:33:41.721Z"
+  "sourceThrough": "2026-12-27T20:00:00.000Z",
+  "scheduleAsOf": "2026-12-29T20:59:17.634Z",
+  "completedAt": "2026-12-29T20:59:17.725Z"
 }
