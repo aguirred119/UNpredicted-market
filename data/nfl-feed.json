@@ -4,26 +4,26 @@
   "checks": [
     {
       "league": "NFL",
-      "eventId": "ca92c191ebf7361ea56f9bbc09a5f51b",
-      "sourceGameId": "2026_16_NYG_DET",
-      "home": "Detroit Lions",
-      "away": "New York Giants",
-      "eventStart": "2026-12-29T01:15:00.000Z",
-      "status": "already-published",
+      "eventId": "be268ce293cf4fad1c0c867a3ca4c257",
+      "sourceGameId": "2026_17_BAL_CIN",
+      "home": "Cincinnati Bengals",
+      "away": "Baltimore Ravens",
+      "eventStart": "2027-01-01T01:15:00.000Z",
+      "status": "published",
       "reasons": [],
-      "forecastId": "nfl-2026_16_NYG_DET-form-v1",
-      "checkedAt": "2026-12-28T22:44:06.778Z"
+      "forecastId": "nfl-2026_17_BAL_CIN-form-v1",
+      "checkedAt": "2026-12-29T20:10:40.305Z"
     }
   ],
   "mode": "experimental",
-  "lastAttemptAt": "2026-12-28T22:44:05.069Z",
-  "state": "waiting-for-eligible-games",
-  "publishedThisRun": 0,
-  "gradedThisRun": 3,
+  "lastAttemptAt": "2026-12-29T20:10:38.039Z",
+  "state": "published",
+  "publishedThisRun": 1,
+  "gradedThisRun": 7,
   "skipped": [],
   "cadence": "Daily, approximately 05:27 Pacific daylight time / 04:27 Pacific standard time. Scheduled jobs can be delayed.",
   "grading": "Completed results from the licensed historical source, at least 48 hours after scheduled start. Postponed, changed or ambiguous events remain pending for review.",
-  "sourceThrough": "2026-12-26T21:30:00.000Z",
-  "scheduleAsOf": "2026-12-28T22:44:06.758Z",
-  "completedAt": "2026-12-28T22:44:06.852Z"
+  "sourceThrough": "2026-12-27T18:00:00.000Z",
+  "scheduleAsOf": "2026-12-29T20:10:40.258Z",
+  "completedAt": "2026-12-29T20:10:40.493Z"
 }
