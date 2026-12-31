@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "status": "retrospective-research",
-  "generatedAt": "2026-12-30T23:36:34.811Z",
-  "dataThrough": "2026-12-28T02:00:00.000Z",
+  "generatedAt": "2026-12-31T19:48:35.843Z",
+  "dataThrough": "2026-12-29T03:30:00.000Z",
   "holdoutSeason": 2026,
   "source": {
     "name": "SportsDataverse / hoopR NBA schedules (ESPN upstream)",
@@ -33,13 +33,13 @@
       {
         "season": 2027,
         "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2027.csv",
-        "sha256": "f3b53a83fbb773e69841c1199d35ac0e6410027396aade47b193b276fb67050a"
+        "sha256": "ba87a65fa9ca898d2a8bb4883863883be4868084b2c50e3b59c4d457ae166247"
       }
     ]
   },
   "processing": {
-    "excluded": 401,
-    "completedGames": 5383,
+    "excluded": 403,
+    "completedGames": 5387,
     "lagHours": 48,
     "minimumGamesPerTeam": 10,
     "historyWindow": 20,
@@ -165,9 +165,9 @@
     "season": 2027,
     "window": 20,
     "lagHours": 48,
-    "cutoff": "2026-12-28T23:36:34.811Z",
-    "completedGames": 476,
-    "dataThrough": "2026-12-28T02:00:00.000Z",
+    "cutoff": "2026-12-29T19:48:35.843Z",
+    "completedGames": 480,
+    "dataThrough": "2026-12-29T03:30:00.000Z",
     "teams": [
       {
         "team": "Atlanta Hawks",
@@ -228,11 +228,19 @@
         "wins": 14,
         "losses": 6,
         "ties": 0,
-        "averageMargin": 9.5,
-        "averageScored": 113.3,
-        "averageAllowed": 103.8,
-        "inputAsOf": "2026-12-25T19:30:00.000Z",
+        "averageMargin": 9.95,
+        "averageScored": 115.1,
+        "averageAllowed": 105.15,
+        "inputAsOf": "2026-12-29T01:00:00.000Z",
         "recent": [
+          {
+            "date": "2026-12-29T01:00:00.000Z",
+            "opponent": "Cleveland Cavaliers",
+            "venue": "home",
+            "scored": 134,
+            "allowed": 120,
+            "result": "W"
+          },
           {
             "date": "2026-12-25T19:30:00.000Z",
             "opponent": "Miami Heat",
@@ -263,14 +271,6 @@
             "venue": "home",
             "scored": 144,
             "allowed": 129,
-            "result": "W"
-          },
-          {
-            "date": "2026-12-17T00:00:00.000Z",
-            "opponent": "Washington Wizards",
-            "venue": "home",
-            "scored": 119,
-            "allowed": 114,
             "result": "W"
           }
         ]
@@ -440,11 +440,19 @@
         "wins": 9,
         "losses": 11,
         "ties": 0,
-        "averageMargin": -2.65,
-        "averageScored": 115.05,
-        "averageAllowed": 117.7,
-        "inputAsOf": "2026-12-27T23:00:00.000Z",
+        "averageMargin": -2.75,
+        "averageScored": 115,
+        "averageAllowed": 117.75,
+        "inputAsOf": "2026-12-29T01:00:00.000Z",
         "recent": [
+          {
+            "date": "2026-12-29T01:00:00.000Z",
+            "opponent": "Boston Celtics",
+            "venue": "away",
+            "scored": 120,
+            "allowed": 134,
+            "result": "L"
+          },
           {
             "date": "2026-12-27T23:00:00.000Z",
             "opponent": "Washington Wizards",
@@ -476,14 +484,6 @@
             "scored": 119,
             "allowed": 115,
             "result": "W"
-          },
-          {
-            "date": "2026-12-19T00:30:00.000Z",
-            "opponent": "Detroit Pistons",
-            "venue": "away",
-            "scored": 109,
-            "allowed": 118,
-            "result": "L"
           }
         ]
       },
@@ -543,14 +543,22 @@
       {
         "team": "Denver Nuggets",
         "count": 20,
-        "wins": 12,
-        "losses": 8,
+        "wins": 11,
+        "losses": 9,
         "ties": 0,
-        "averageMargin": 2.7,
-        "averageScored": 117.35,
-        "averageAllowed": 114.65,
-        "inputAsOf": "2026-12-28T01:00:00.000Z",
+        "averageMargin": 1.7,
+        "averageScored": 116.6,
+        "averageAllowed": 114.9,
+        "inputAsOf": "2026-12-29T03:30:00.000Z",
         "recent": [
+          {
+            "date": "2026-12-29T03:30:00.000Z",
+            "opponent": "Minnesota Timberwolves",
+            "venue": "home",
+            "scored": 101,
+            "allowed": 113,
+            "result": "L"
+          },
           {
             "date": "2026-12-28T01:00:00.000Z",
             "opponent": "Indiana Pacers",
@@ -582,14 +590,6 @@
             "scored": 126,
             "allowed": 88,
             "result": "W"
-          },
-          {
-            "date": "2026-12-20T02:00:00.000Z",
-            "opponent": "Los Angeles Lakers",
-            "venue": "home",
-            "scored": 106,
-            "allowed": 114,
-            "result": "L"
           }
         ]
       },
@@ -652,11 +652,19 @@
         "wins": 8,
         "losses": 12,
         "ties": 0,
-        "averageMargin": -5.8,
-        "averageScored": 108.9,
-        "averageAllowed": 114.7,
-        "inputAsOf": "2026-12-28T01:30:00.000Z",
+        "averageMargin": -4.05,
+        "averageScored": 110,
+        "averageAllowed": 114.05,
+        "inputAsOf": "2026-12-29T02:00:00.000Z",
         "recent": [
+          {
+            "date": "2026-12-29T02:00:00.000Z",
+            "opponent": "Phoenix Suns",
+            "venue": "away",
+            "scored": 107,
+            "allowed": 110,
+            "result": "L"
+          },
           {
             "date": "2026-12-28T01:30:00.000Z",
             "opponent": "Minnesota Timberwolves",
@@ -688,14 +696,6 @@
             "scored": 118,
             "allowed": 128,
             "result": "L"
-          },
-          {
-            "date": "2026-12-21T01:00:00.000Z",
-            "opponent": "Milwaukee Bucks",
-            "venue": "away",
-            "scored": 116,
-            "allowed": 101,
-            "result": "W"
           }
         ]
       },
@@ -1076,11 +1076,19 @@
         "wins": 12,
         "losses": 8,
         "ties": 0,
-        "averageMargin": 3.1,
-        "averageScored": 112.75,
-        "averageAllowed": 109.65,
-        "inputAsOf": "2026-12-28T01:30:00.000Z",
+        "averageMargin": 3.3,
+        "averageScored": 113.1,
+        "averageAllowed": 109.8,
+        "inputAsOf": "2026-12-29T03:30:00.000Z",
         "recent": [
+          {
+            "date": "2026-12-29T03:30:00.000Z",
+            "opponent": "Denver Nuggets",
+            "venue": "away",
+            "scored": 113,
+            "allowed": 101,
+            "result": "W"
+          },
           {
             "date": "2026-12-28T01:30:00.000Z",
             "opponent": "Golden State Warriors",
@@ -1112,14 +1120,6 @@
             "scored": 113,
             "allowed": 119,
             "result": "L"
-          },
-          {
-            "date": "2026-12-19T01:00:00.000Z",
-            "opponent": "Los Angeles Lakers",
-            "venue": "home",
-            "scored": 116,
-            "allowed": 131,
-            "result": "L"
           }
         ]
       },
@@ -1129,11 +1129,19 @@
         "wins": 4,
         "losses": 16,
         "ties": 0,
-        "averageMargin": -4.25,
-        "averageScored": 109.55,
-        "averageAllowed": 113.8,
-        "inputAsOf": "2026-12-26T23:00:00.000Z",
+        "averageMargin": -4.5,
+        "averageScored": 108.9,
+        "averageAllowed": 113.4,
+        "inputAsOf": "2026-12-29T00:30:00.000Z",
         "recent": [
+          {
+            "date": "2026-12-29T00:30:00.000Z",
+            "opponent": "Toronto Raptors",
+            "venue": "away",
+            "scored": 95,
+            "allowed": 108,
+            "result": "L"
+          },
           {
             "date": "2026-12-26T23:00:00.000Z",
             "opponent": "Brooklyn Nets",
@@ -1164,14 +1172,6 @@
             "venue": "home",
             "scored": 96,
             "allowed": 109,
-            "result": "L"
-          },
-          {
-            "date": "2026-12-19T01:00:00.000Z",
-            "opponent": "Sacramento Kings",
-            "venue": "home",
-            "scored": 112,
-            "allowed": 123,
             "result": "L"
           }
         ]
@@ -1391,14 +1391,22 @@
       {
         "team": "Phoenix Suns",
         "count": 20,
-        "wins": 10,
-        "losses": 10,
+        "wins": 11,
+        "losses": 9,
         "ties": 0,
-        "averageMargin": -0.35,
-        "averageScored": 112.05,
-        "averageAllowed": 112.4,
-        "inputAsOf": "2026-12-27T01:00:00.000Z",
+        "averageMargin": 0.2,
+        "averageScored": 111.4,
+        "averageAllowed": 111.2,
+        "inputAsOf": "2026-12-29T02:00:00.000Z",
         "recent": [
+          {
+            "date": "2026-12-29T02:00:00.000Z",
+            "opponent": "Golden State Warriors",
+            "venue": "home",
+            "scored": 110,
+            "allowed": 107,
+            "result": "W"
+          },
           {
             "date": "2026-12-27T01:00:00.000Z",
             "opponent": "Dallas Mavericks",
@@ -1429,14 +1437,6 @@
             "venue": "away",
             "scored": 105,
             "allowed": 96,
-            "result": "W"
-          },
-          {
-            "date": "2026-12-19T01:00:00.000Z",
-            "opponent": "Milwaukee Bucks",
-            "venue": "away",
-            "scored": 119,
-            "allowed": 113,
             "result": "W"
           }
         ]
@@ -1603,14 +1603,22 @@
       {
         "team": "Toronto Raptors",
         "count": 20,
-        "wins": 7,
-        "losses": 13,
+        "wins": 8,
+        "losses": 12,
         "ties": 0,
-        "averageMargin": -3.55,
-        "averageScored": 108.2,
-        "averageAllowed": 111.75,
-        "inputAsOf": "2026-12-27T00:00:00.000Z",
+        "averageMargin": -2.35,
+        "averageScored": 108,
+        "averageAllowed": 110.35,
+        "inputAsOf": "2026-12-29T00:30:00.000Z",
         "recent": [
+          {
+            "date": "2026-12-29T00:30:00.000Z",
+            "opponent": "New Orleans Pelicans",
+            "venue": "home",
+            "scored": 108,
+            "allowed": 95,
+            "result": "W"
+          },
           {
             "date": "2026-12-27T00:00:00.000Z",
             "opponent": "Orlando Magic",
@@ -1641,14 +1649,6 @@
             "venue": "home",
             "scored": 108,
             "allowed": 106,
-            "result": "W"
-          },
-          {
-            "date": "2026-12-19T00:00:00.000Z",
-            "opponent": "Golden State Warriors",
-            "venue": "home",
-            "scored": 115,
-            "allowed": 112,
             "result": "W"
           }
         ]
@@ -1762,937 +1762,6 @@
     ]
   },
   "upcoming": [
-    {
-      "sourceEventId": "401910220",
-      "home": "Detroit Pistons",
-      "away": "New Orleans Pelicans",
-      "event": "New Orleans Pelicans at Detroit Pistons",
-      "eventStart": "2026-12-31T00:00:00.000Z",
-      "form": {
-        "season": 2027,
-        "window": 20,
-        "lagHours": 48,
-        "cutoff": "2026-12-29T00:00:00.000Z",
-        "home": {
-          "team": "Detroit Pistons",
-          "count": 20,
-          "wins": 11,
-          "losses": 9,
-          "ties": 0,
-          "averageMargin": 1.95,
-          "averageScored": 108.45,
-          "averageAllowed": 106.5,
-          "inputAsOf": "2026-12-28T00:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-28T00:00:00.000Z",
-              "opponent": "Portland Trail Blazers",
-              "venue": "home",
-              "scored": 104,
-              "allowed": 97,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-27T01:00:00.000Z",
-              "opponent": "Chicago Bulls",
-              "venue": "away",
-              "scored": 115,
-              "allowed": 106,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-24T00:00:00.000Z",
-              "opponent": "Atlanta Hawks",
-              "venue": "away",
-              "scored": 102,
-              "allowed": 129,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-23T01:00:00.000Z",
-              "opponent": "Oklahoma City Thunder",
-              "venue": "away",
-              "scored": 127,
-              "allowed": 117,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-21T01:00:00.000Z",
-              "opponent": "Boston Celtics",
-              "venue": "away",
-              "scored": 115,
-              "allowed": 118,
-              "result": "L"
-            }
-          ]
-        },
-        "away": {
-          "team": "New Orleans Pelicans",
-          "count": 20,
-          "wins": 4,
-          "losses": 16,
-          "ties": 0,
-          "averageMargin": -4.25,
-          "averageScored": 109.55,
-          "averageAllowed": 113.8,
-          "inputAsOf": "2026-12-26T23:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-26T23:00:00.000Z",
-              "opponent": "Brooklyn Nets",
-              "venue": "away",
-              "scored": 110,
-              "allowed": 113,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-24T01:00:00.000Z",
-              "opponent": "Oklahoma City Thunder",
-              "venue": "home",
-              "scored": 98,
-              "allowed": 108,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-22T01:00:00.000Z",
-              "opponent": "Memphis Grizzlies",
-              "venue": "home",
-              "scored": 90,
-              "allowed": 102,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-21T00:00:00.000Z",
-              "opponent": "San Antonio Spurs",
-              "venue": "home",
-              "scored": 96,
-              "allowed": 109,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-19T01:00:00.000Z",
-              "opponent": "Sacramento Kings",
-              "venue": "home",
-              "scored": 112,
-              "allowed": 123,
-              "result": "L"
-            }
-          ]
-        }
-      },
-      "eligible": true,
-      "reasons": [],
-      "features": {
-        "x": [
-          6.2,
-          0.35000000000000003
-        ],
-        "inputAsOf": "2026-12-28T00:00:00.000Z",
-        "oldestLatest": "2026-12-26T23:00:00.000Z",
-        "sampleSizes": [
-          20,
-          20
-        ]
-      }
-    },
-    {
-      "sourceEventId": "401910221",
-      "home": "Toronto Raptors",
-      "away": "Washington Wizards",
-      "event": "Washington Wizards at Toronto Raptors",
-      "eventStart": "2026-12-31T00:30:00.000Z",
-      "form": {
-        "season": 2027,
-        "window": 20,
-        "lagHours": 48,
-        "cutoff": "2026-12-29T00:30:00.000Z",
-        "home": {
-          "team": "Toronto Raptors",
-          "count": 20,
-          "wins": 7,
-          "losses": 13,
-          "ties": 0,
-          "averageMargin": -3.55,
-          "averageScored": 108.2,
-          "averageAllowed": 111.75,
-          "inputAsOf": "2026-12-27T00:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-27T00:00:00.000Z",
-              "opponent": "Orlando Magic",
-              "venue": "away",
-              "scored": 84,
-              "allowed": 94,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-24T01:00:00.000Z",
-              "opponent": "Memphis Grizzlies",
-              "venue": "away",
-              "scored": 104,
-              "allowed": 141,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-23T00:00:00.000Z",
-              "opponent": "Washington Wizards",
-              "venue": "away",
-              "scored": 102,
-              "allowed": 109,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-20T20:30:00.000Z",
-              "opponent": "Houston Rockets",
-              "venue": "home",
-              "scored": 108,
-              "allowed": 106,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-19T00:00:00.000Z",
-              "opponent": "Golden State Warriors",
-              "venue": "home",
-              "scored": 115,
-              "allowed": 112,
-              "result": "W"
-            }
-          ]
-        },
-        "away": {
-          "team": "Washington Wizards",
-          "count": 20,
-          "wins": 8,
-          "losses": 12,
-          "ties": 0,
-          "averageMargin": -6.25,
-          "averageScored": 108.65,
-          "averageAllowed": 114.9,
-          "inputAsOf": "2026-12-27T23:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-27T23:00:00.000Z",
-              "opponent": "Cleveland Cavaliers",
-              "venue": "away",
-              "scored": 104,
-              "allowed": 123,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-26T18:00:00.000Z",
-              "opponent": "Portland Trail Blazers",
-              "venue": "home",
-              "scored": 123,
-              "allowed": 113,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-24T00:00:00.000Z",
-              "opponent": "Cleveland Cavaliers",
-              "venue": "home",
-              "scored": 112,
-              "allowed": 125,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-23T00:00:00.000Z",
-              "opponent": "Toronto Raptors",
-              "venue": "home",
-              "scored": 109,
-              "allowed": 102,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-20T20:00:00.000Z",
-              "opponent": "Brooklyn Nets",
-              "venue": "away",
-              "scored": 102,
-              "allowed": 105,
-              "result": "L"
-            }
-          ]
-        }
-      },
-      "eligible": true,
-      "reasons": [],
-      "features": {
-        "x": [
-          2.7,
-          -0.050000000000000044
-        ],
-        "inputAsOf": "2026-12-27T23:00:00.000Z",
-        "oldestLatest": "2026-12-27T00:00:00.000Z",
-        "sampleSizes": [
-          20,
-          20
-        ]
-      }
-    },
-    {
-      "sourceEventId": "401910222",
-      "home": "Chicago Bulls",
-      "away": "Boston Celtics",
-      "event": "Boston Celtics at Chicago Bulls",
-      "eventStart": "2026-12-31T01:00:00.000Z",
-      "form": {
-        "season": 2027,
-        "window": 20,
-        "lagHours": 48,
-        "cutoff": "2026-12-29T01:00:00.000Z",
-        "home": {
-          "team": "Chicago Bulls",
-          "count": 20,
-          "wins": 11,
-          "losses": 9,
-          "ties": 0,
-          "averageMargin": 2.4,
-          "averageScored": 116.2,
-          "averageAllowed": 113.8,
-          "inputAsOf": "2026-12-27T01:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-27T01:00:00.000Z",
-              "opponent": "Detroit Pistons",
-              "venue": "home",
-              "scored": 106,
-              "allowed": 115,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-24T00:30:00.000Z",
-              "opponent": "Miami Heat",
-              "venue": "away",
-              "scored": 143,
-              "allowed": 110,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-22T00:30:00.000Z",
-              "opponent": "Miami Heat",
-              "venue": "away",
-              "scored": 122,
-              "allowed": 128,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-20T01:00:00.000Z",
-              "opponent": "Dallas Mavericks",
-              "venue": "away",
-              "scored": 107,
-              "allowed": 128,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-19T01:00:00.000Z",
-              "opponent": "San Antonio Spurs",
-              "venue": "away",
-              "scored": 111,
-              "allowed": 107,
-              "result": "W"
-            }
-          ]
-        },
-        "away": {
-          "team": "Boston Celtics",
-          "count": 20,
-          "wins": 14,
-          "losses": 6,
-          "ties": 0,
-          "averageMargin": 9.5,
-          "averageScored": 113.3,
-          "averageAllowed": 103.8,
-          "inputAsOf": "2026-12-25T19:30:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-25T19:30:00.000Z",
-              "opponent": "Miami Heat",
-              "venue": "home",
-              "scored": 131,
-              "allowed": 85,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-24T00:30:00.000Z",
-              "opponent": "Portland Trail Blazers",
-              "venue": "home",
-              "scored": 107,
-              "allowed": 104,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-21T01:00:00.000Z",
-              "opponent": "Detroit Pistons",
-              "venue": "home",
-              "scored": 118,
-              "allowed": 115,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-19T00:30:00.000Z",
-              "opponent": "Utah Jazz",
-              "venue": "home",
-              "scored": 144,
-              "allowed": 129,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-17T00:00:00.000Z",
-              "opponent": "Washington Wizards",
-              "venue": "home",
-              "scored": 119,
-              "allowed": 114,
-              "result": "W"
-            }
-          ]
-        }
-      },
-      "eligible": true,
-      "reasons": [],
-      "features": {
-        "x": [
-          -7.1,
-          -0.1499999999999999
-        ],
-        "inputAsOf": "2026-12-27T01:00:00.000Z",
-        "oldestLatest": "2026-12-25T19:30:00.000Z",
-        "sampleSizes": [
-          20,
-          20
-        ]
-      }
-    },
-    {
-      "sourceEventId": "401910223",
-      "home": "Phoenix Suns",
-      "away": "Philadelphia 76ers",
-      "event": "Philadelphia 76ers at Phoenix Suns",
-      "eventStart": "2026-12-31T02:00:00.000Z",
-      "form": {
-        "season": 2027,
-        "window": 20,
-        "lagHours": 48,
-        "cutoff": "2026-12-29T02:00:00.000Z",
-        "home": {
-          "team": "Phoenix Suns",
-          "count": 20,
-          "wins": 10,
-          "losses": 10,
-          "ties": 0,
-          "averageMargin": -0.35,
-          "averageScored": 112.05,
-          "averageAllowed": 112.4,
-          "inputAsOf": "2026-12-27T01:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-27T01:00:00.000Z",
-              "opponent": "Dallas Mavericks",
-              "venue": "away",
-              "scored": 109,
-              "allowed": 117,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-24T02:00:00.000Z",
-              "opponent": "Indiana Pacers",
-              "venue": "home",
-              "scored": 82,
-              "allowed": 111,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-22T01:00:00.000Z",
-              "opponent": "Minnesota Timberwolves",
-              "venue": "away",
-              "scored": 119,
-              "allowed": 113,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-20T21:00:00.000Z",
-              "opponent": "Memphis Grizzlies",
-              "venue": "away",
-              "scored": 105,
-              "allowed": 96,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-19T01:00:00.000Z",
-              "opponent": "Milwaukee Bucks",
-              "venue": "away",
-              "scored": 119,
-              "allowed": 113,
-              "result": "W"
-            }
-          ]
-        },
-        "away": {
-          "team": "Philadelphia 76ers",
-          "count": 20,
-          "wins": 12,
-          "losses": 8,
-          "ties": 0,
-          "averageMargin": -2.55,
-          "averageScored": 111.55,
-          "averageAllowed": 114.1,
-          "inputAsOf": "2026-12-28T02:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-28T02:00:00.000Z",
-              "opponent": "LA Clippers",
-              "venue": "away",
-              "scored": 119,
-              "allowed": 117,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-25T22:00:00.000Z",
-              "opponent": "Los Angeles Lakers",
-              "venue": "away",
-              "scored": 126,
-              "allowed": 104,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-24T00:30:00.000Z",
-              "opponent": "Houston Rockets",
-              "venue": "home",
-              "scored": 97,
-              "allowed": 124,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-22T00:00:00.000Z",
-              "opponent": "Charlotte Hornets",
-              "venue": "away",
-              "scored": 96,
-              "allowed": 107,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-18T00:00:00.000Z",
-              "opponent": "Dallas Mavericks",
-              "venue": "home",
-              "scored": 111,
-              "allowed": 108,
-              "result": "W"
-            }
-          ]
-        }
-      },
-      "eligible": true,
-      "reasons": [],
-      "features": {
-        "x": [
-          2.1999999999999997,
-          -0.09999999999999998
-        ],
-        "inputAsOf": "2026-12-28T02:00:00.000Z",
-        "oldestLatest": "2026-12-27T01:00:00.000Z",
-        "sampleSizes": [
-          20,
-          20
-        ]
-      }
-    },
-    {
-      "sourceEventId": "401910224",
-      "home": "Utah Jazz",
-      "away": "New York Knicks",
-      "event": "New York Knicks at Utah Jazz",
-      "eventStart": "2026-12-31T02:00:00.000Z",
-      "form": {
-        "season": 2027,
-        "window": 20,
-        "lagHours": 48,
-        "cutoff": "2026-12-29T02:00:00.000Z",
-        "home": {
-          "team": "Utah Jazz",
-          "count": 20,
-          "wins": 8,
-          "losses": 12,
-          "ties": 0,
-          "averageMargin": -1.95,
-          "averageScored": 114.55,
-          "averageAllowed": 116.5,
-          "inputAsOf": "2026-12-27T23:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-27T23:00:00.000Z",
-              "opponent": "Sacramento Kings",
-              "venue": "away",
-              "scored": 122,
-              "allowed": 117,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-26T22:00:00.000Z",
-              "opponent": "Indiana Pacers",
-              "venue": "home",
-              "scored": 114,
-              "allowed": 118,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-24T00:30:00.000Z",
-              "opponent": "New York Knicks",
-              "venue": "away",
-              "scored": 127,
-              "allowed": 114,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-20T23:00:00.000Z",
-              "opponent": "Cleveland Cavaliers",
-              "venue": "away",
-              "scored": 115,
-              "allowed": 119,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-19T00:30:00.000Z",
-              "opponent": "Boston Celtics",
-              "venue": "away",
-              "scored": 129,
-              "allowed": 144,
-              "result": "L"
-            }
-          ]
-        },
-        "away": {
-          "team": "New York Knicks",
-          "count": 20,
-          "wins": 10,
-          "losses": 10,
-          "ties": 0,
-          "averageMargin": -0.4,
-          "averageScored": 108.25,
-          "averageAllowed": 108.65,
-          "inputAsOf": "2026-12-27T23:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-27T23:00:00.000Z",
-              "opponent": "Brooklyn Nets",
-              "venue": "home",
-              "scored": 115,
-              "allowed": 106,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-25T17:00:00.000Z",
-              "opponent": "San Antonio Spurs",
-              "venue": "home",
-              "scored": 91,
-              "allowed": 93,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-24T00:30:00.000Z",
-              "opponent": "Utah Jazz",
-              "venue": "home",
-              "scored": 114,
-              "allowed": 127,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-22T00:00:00.000Z",
-              "opponent": "Cleveland Cavaliers",
-              "venue": "away",
-              "scored": 100,
-              "allowed": 107,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-19T00:00:00.000Z",
-              "opponent": "Washington Wizards",
-              "venue": "away",
-              "scored": 105,
-              "allowed": 108,
-              "result": "L"
-            }
-          ]
-        }
-      },
-      "eligible": true,
-      "reasons": [],
-      "features": {
-        "x": [
-          -1.5499999999999998,
-          -0.09999999999999998
-        ],
-        "inputAsOf": "2026-12-27T23:00:00.000Z",
-        "oldestLatest": "2026-12-27T23:00:00.000Z",
-        "sampleSizes": [
-          20,
-          20
-        ]
-      }
-    },
-    {
-      "sourceEventId": "401910225",
-      "home": "Golden State Warriors",
-      "away": "Houston Rockets",
-      "event": "Houston Rockets at Golden State Warriors",
-      "eventStart": "2026-12-31T03:00:00.000Z",
-      "form": {
-        "season": 2027,
-        "window": 20,
-        "lagHours": 48,
-        "cutoff": "2026-12-29T03:00:00.000Z",
-        "home": {
-          "team": "Golden State Warriors",
-          "count": 20,
-          "wins": 8,
-          "losses": 12,
-          "ties": 0,
-          "averageMargin": -5.8,
-          "averageScored": 108.9,
-          "averageAllowed": 114.7,
-          "inputAsOf": "2026-12-28T01:30:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-28T01:30:00.000Z",
-              "opponent": "Minnesota Timberwolves",
-              "venue": "home",
-              "scored": 105,
-              "allowed": 104,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-26T03:30:00.000Z",
-              "opponent": "Denver Nuggets",
-              "venue": "home",
-              "scored": 108,
-              "allowed": 116,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-24T03:30:00.000Z",
-              "opponent": "LA Clippers",
-              "venue": "away",
-              "scored": 109,
-              "allowed": 114,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-23T03:30:00.000Z",
-              "opponent": "Dallas Mavericks",
-              "venue": "home",
-              "scored": 118,
-              "allowed": 128,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-21T01:00:00.000Z",
-              "opponent": "Milwaukee Bucks",
-              "venue": "away",
-              "scored": 116,
-              "allowed": 101,
-              "result": "W"
-            }
-          ]
-        },
-        "away": {
-          "team": "Houston Rockets",
-          "count": 20,
-          "wins": 14,
-          "losses": 6,
-          "ties": 0,
-          "averageMargin": 7.95,
-          "averageScored": 118.95,
-          "averageAllowed": 111,
-          "inputAsOf": "2026-12-27T20:30:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-27T20:30:00.000Z",
-              "opponent": "Oklahoma City Thunder",
-              "venue": "home",
-              "scored": 102,
-              "allowed": 119,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-24T00:30:00.000Z",
-              "opponent": "Philadelphia 76ers",
-              "venue": "away",
-              "scored": 124,
-              "allowed": 97,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-20T20:30:00.000Z",
-              "opponent": "Toronto Raptors",
-              "venue": "away",
-              "scored": 106,
-              "allowed": 108,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-19T01:00:00.000Z",
-              "opponent": "Memphis Grizzlies",
-              "venue": "away",
-              "scored": 131,
-              "allowed": 104,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-17T01:30:00.000Z",
-              "opponent": "Milwaukee Bucks",
-              "venue": "home",
-              "scored": 122,
-              "allowed": 111,
-              "result": "W"
-            }
-          ]
-        }
-      },
-      "eligible": true,
-      "reasons": [],
-      "features": {
-        "x": [
-          -13.75,
-          -0.29999999999999993
-        ],
-        "inputAsOf": "2026-12-28T01:30:00.000Z",
-        "oldestLatest": "2026-12-27T20:30:00.000Z",
-        "sampleSizes": [
-          20,
-          20
-        ]
-      }
-    },
-    {
-      "sourceEventId": "401910226",
-      "home": "Charlotte Hornets",
-      "away": "San Antonio Spurs",
-      "event": "San Antonio Spurs at Charlotte Hornets",
-      "eventStart": "2026-12-31T18:00:00.000Z",
-      "form": {
-        "season": 2027,
-        "window": 20,
-        "lagHours": 48,
-        "cutoff": "2026-12-29T18:00:00.000Z",
-        "home": {
-          "team": "Charlotte Hornets",
-          "count": 20,
-          "wins": 9,
-          "losses": 11,
-          "ties": 0,
-          "averageMargin": 1.25,
-          "averageScored": 109.6,
-          "averageAllowed": 108.35,
-          "inputAsOf": "2026-12-27T23:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-27T23:00:00.000Z",
-              "opponent": "Miami Heat",
-              "venue": "away",
-              "scored": 129,
-              "allowed": 123,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-26T20:30:00.000Z",
-              "opponent": "Atlanta Hawks",
-              "venue": "away",
-              "scored": 111,
-              "allowed": 107,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-24T00:00:00.000Z",
-              "opponent": "Orlando Magic",
-              "venue": "away",
-              "scored": 129,
-              "allowed": 114,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-22T00:00:00.000Z",
-              "opponent": "Philadelphia 76ers",
-              "venue": "home",
-              "scored": 107,
-              "allowed": 96,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-19T23:00:00.000Z",
-              "opponent": "Portland Trail Blazers",
-              "venue": "home",
-              "scored": 108,
-              "allowed": 119,
-              "result": "L"
-            }
-          ]
-        },
-        "away": {
-          "team": "San Antonio Spurs",
-          "count": 20,
-          "wins": 16,
-          "losses": 4,
-          "ties": 0,
-          "averageMargin": 8.75,
-          "averageScored": 113,
-          "averageAllowed": 104.25,
-          "inputAsOf": "2026-12-28T00:00:00.000Z",
-          "recent": [
-            {
-              "date": "2026-12-28T00:00:00.000Z",
-              "opponent": "Atlanta Hawks",
-              "venue": "home",
-              "scored": 132,
-              "allowed": 96,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-25T17:00:00.000Z",
-              "opponent": "New York Knicks",
-              "venue": "away",
-              "scored": 93,
-              "allowed": 91,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-24T00:30:00.000Z",
-              "opponent": "Brooklyn Nets",
-              "venue": "away",
-              "scored": 94,
-              "allowed": 90,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-22T01:00:00.000Z",
-              "opponent": "Milwaukee Bucks",
-              "venue": "home",
-              "scored": 118,
-              "allowed": 103,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-21T00:00:00.000Z",
-              "opponent": "New Orleans Pelicans",
-              "venue": "away",
-              "scored": 109,
-              "allowed": 96,
-              "result": "W"
-            }
-          ]
-        }
-      },
-      "eligible": true,
-      "reasons": [],
-      "features": {
-        "x": [
-          -7.5,
-          -0.35000000000000003
-        ],
-        "inputAsOf": "2026-12-28T00:00:00.000Z",
-        "oldestLatest": "2026-12-27T23:00:00.000Z",
-        "sampleSizes": [
-          20,
-          20
-        ]
-      }
-    },
     {
       "sourceEventId": "401910227",
       "home": "Atlanta Hawks",
@@ -2843,11 +1912,19 @@
           "wins": 9,
           "losses": 11,
           "ties": 0,
-          "averageMargin": -2.65,
-          "averageScored": 115.05,
-          "averageAllowed": 117.7,
-          "inputAsOf": "2026-12-27T23:00:00.000Z",
+          "averageMargin": -2.75,
+          "averageScored": 115,
+          "averageAllowed": 117.75,
+          "inputAsOf": "2026-12-29T01:00:00.000Z",
           "recent": [
+            {
+              "date": "2026-12-29T01:00:00.000Z",
+              "opponent": "Boston Celtics",
+              "venue": "away",
+              "scored": 120,
+              "allowed": 134,
+              "result": "L"
+            },
             {
               "date": "2026-12-27T23:00:00.000Z",
               "opponent": "Washington Wizards",
@@ -2879,14 +1956,6 @@
               "scored": 119,
               "allowed": 115,
               "result": "W"
-            },
-            {
-              "date": "2026-12-19T00:30:00.000Z",
-              "opponent": "Detroit Pistons",
-              "venue": "away",
-              "scored": 109,
-              "allowed": 118,
-              "result": "L"
             }
           ]
         },
@@ -2948,11 +2017,11 @@
       "reasons": [],
       "features": {
         "x": [
-          6.5,
+          6.4,
           0.30000000000000004
         ],
-        "inputAsOf": "2026-12-28T02:00:00.000Z",
-        "oldestLatest": "2026-12-27T23:00:00.000Z",
+        "inputAsOf": "2026-12-29T01:00:00.000Z",
+        "oldestLatest": "2026-12-28T02:00:00.000Z",
         "sampleSizes": [
           20,
           20
@@ -3109,11 +2178,19 @@
           "wins": 12,
           "losses": 8,
           "ties": 0,
-          "averageMargin": 3.1,
-          "averageScored": 112.75,
-          "averageAllowed": 109.65,
-          "inputAsOf": "2026-12-28T01:30:00.000Z",
+          "averageMargin": 3.3,
+          "averageScored": 113.1,
+          "averageAllowed": 109.8,
+          "inputAsOf": "2026-12-29T03:30:00.000Z",
           "recent": [
+            {
+              "date": "2026-12-29T03:30:00.000Z",
+              "opponent": "Denver Nuggets",
+              "venue": "away",
+              "scored": 113,
+              "allowed": 101,
+              "result": "W"
+            },
             {
               "date": "2026-12-28T01:30:00.000Z",
               "opponent": "Golden State Warriors",
@@ -3145,28 +2222,28 @@
               "scored": 113,
               "allowed": 119,
               "result": "L"
-            },
-            {
-              "date": "2026-12-19T01:00:00.000Z",
-              "opponent": "Los Angeles Lakers",
-              "venue": "home",
-              "scored": 116,
-              "allowed": 131,
-              "result": "L"
             }
           ]
         },
         "away": {
           "team": "Denver Nuggets",
           "count": 20,
-          "wins": 12,
-          "losses": 8,
+          "wins": 11,
+          "losses": 9,
           "ties": 0,
-          "averageMargin": 2.7,
-          "averageScored": 117.35,
-          "averageAllowed": 114.65,
-          "inputAsOf": "2026-12-28T01:00:00.000Z",
+          "averageMargin": 1.7,
+          "averageScored": 116.6,
+          "averageAllowed": 114.9,
+          "inputAsOf": "2026-12-29T03:30:00.000Z",
           "recent": [
+            {
+              "date": "2026-12-29T03:30:00.000Z",
+              "opponent": "Minnesota Timberwolves",
+              "venue": "home",
+              "scored": 101,
+              "allowed": 113,
+              "result": "L"
+            },
             {
               "date": "2026-12-28T01:00:00.000Z",
               "opponent": "Indiana Pacers",
@@ -3198,14 +2275,6 @@
               "scored": 126,
               "allowed": 88,
               "result": "W"
-            },
-            {
-              "date": "2026-12-20T02:00:00.000Z",
-              "opponent": "Los Angeles Lakers",
-              "venue": "home",
-              "scored": 106,
-              "allowed": 114,
-              "result": "L"
             }
           ]
         }
@@ -3214,11 +2283,11 @@
       "reasons": [],
       "features": {
         "x": [
-          0.3999999999999999,
-          0
+          1.5999999999999999,
+          0.04999999999999993
         ],
-        "inputAsOf": "2026-12-28T01:30:00.000Z",
-        "oldestLatest": "2026-12-28T01:00:00.000Z",
+        "inputAsOf": "2026-12-29T03:30:00.000Z",
+        "oldestLatest": "2026-12-29T03:30:00.000Z",
         "sampleSizes": [
           20,
           20
@@ -3375,11 +2444,19 @@
           "wins": 4,
           "losses": 16,
           "ties": 0,
-          "averageMargin": -4.25,
-          "averageScored": 109.55,
-          "averageAllowed": 113.8,
-          "inputAsOf": "2026-12-26T23:00:00.000Z",
+          "averageMargin": -4.5,
+          "averageScored": 108.9,
+          "averageAllowed": 113.4,
+          "inputAsOf": "2026-12-29T00:30:00.000Z",
           "recent": [
+            {
+              "date": "2026-12-29T00:30:00.000Z",
+              "opponent": "Toronto Raptors",
+              "venue": "away",
+              "scored": 95,
+              "allowed": 108,
+              "result": "L"
+            },
             {
               "date": "2026-12-26T23:00:00.000Z",
               "opponent": "Brooklyn Nets",
@@ -3410,14 +2487,6 @@
               "venue": "home",
               "scored": 96,
               "allowed": 109,
-              "result": "L"
-            },
-            {
-              "date": "2026-12-19T01:00:00.000Z",
-              "opponent": "Sacramento Kings",
-              "venue": "home",
-              "scored": 112,
-              "allowed": 123,
               "result": "L"
             }
           ]
@@ -3480,11 +2549,11 @@
       "reasons": [],
       "features": {
         "x": [
-          -6.25,
+          -6.5,
           -0.49999999999999994
         ],
-        "inputAsOf": "2026-12-28T02:00:00.000Z",
-        "oldestLatest": "2026-12-26T23:00:00.000Z",
+        "inputAsOf": "2026-12-29T00:30:00.000Z",
+        "oldestLatest": "2026-12-28T02:00:00.000Z",
         "sampleSizes": [
           20,
           20
@@ -3638,14 +2707,22 @@
         "home": {
           "team": "Phoenix Suns",
           "count": 20,
-          "wins": 10,
-          "losses": 10,
+          "wins": 11,
+          "losses": 9,
           "ties": 0,
-          "averageMargin": -0.35,
-          "averageScored": 112.05,
-          "averageAllowed": 112.4,
-          "inputAsOf": "2026-12-27T01:00:00.000Z",
+          "averageMargin": 0.2,
+          "averageScored": 111.4,
+          "averageAllowed": 111.2,
+          "inputAsOf": "2026-12-29T02:00:00.000Z",
           "recent": [
+            {
+              "date": "2026-12-29T02:00:00.000Z",
+              "opponent": "Golden State Warriors",
+              "venue": "home",
+              "scored": 110,
+              "allowed": 107,
+              "result": "W"
+            },
             {
               "date": "2026-12-27T01:00:00.000Z",
               "opponent": "Dallas Mavericks",
@@ -3676,14 +2753,6 @@
               "venue": "away",
               "scored": 105,
               "allowed": 96,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-19T01:00:00.000Z",
-              "opponent": "Milwaukee Bucks",
-              "venue": "away",
-              "scored": 119,
-              "allowed": 113,
               "result": "W"
             }
           ]
@@ -3746,11 +2815,11 @@
       "reasons": [],
       "features": {
         "x": [
-          0.050000000000000044,
-          0
+          0.6000000000000001,
+          0.050000000000000044
         ],
-        "inputAsOf": "2026-12-27T23:00:00.000Z",
-        "oldestLatest": "2026-12-27T01:00:00.000Z",
+        "inputAsOf": "2026-12-29T02:00:00.000Z",
+        "oldestLatest": "2026-12-27T23:00:00.000Z",
         "sampleSizes": [
           20,
           20
@@ -4037,14 +3106,22 @@
         "home": {
           "team": "Toronto Raptors",
           "count": 20,
-          "wins": 7,
-          "losses": 13,
+          "wins": 8,
+          "losses": 12,
           "ties": 0,
-          "averageMargin": -3.55,
-          "averageScored": 108.2,
-          "averageAllowed": 111.75,
-          "inputAsOf": "2026-12-27T00:00:00.000Z",
+          "averageMargin": -2.35,
+          "averageScored": 108,
+          "averageAllowed": 110.35,
+          "inputAsOf": "2026-12-29T00:30:00.000Z",
           "recent": [
+            {
+              "date": "2026-12-29T00:30:00.000Z",
+              "opponent": "New Orleans Pelicans",
+              "venue": "home",
+              "scored": 108,
+              "allowed": 95,
+              "result": "W"
+            },
             {
               "date": "2026-12-27T00:00:00.000Z",
               "opponent": "Orlando Magic",
@@ -4075,14 +3152,6 @@
               "venue": "home",
               "scored": 108,
               "allowed": 106,
-              "result": "W"
-            },
-            {
-              "date": "2026-12-19T00:00:00.000Z",
-              "opponent": "Golden State Warriors",
-              "venue": "home",
-              "scored": 115,
-              "allowed": 112,
               "result": "W"
             }
           ]
@@ -4145,11 +3214,11 @@
       "reasons": [],
       "features": {
         "x": [
-          5.6000000000000005,
-          0.19999999999999998
+          6.800000000000001,
+          0.25
         ],
-        "inputAsOf": "2026-12-28T02:00:00.000Z",
-        "oldestLatest": "2026-12-27T00:00:00.000Z",
+        "inputAsOf": "2026-12-29T00:30:00.000Z",
+        "oldestLatest": "2026-12-28T02:00:00.000Z",
         "sampleSizes": [
           20,
           20
@@ -4492,11 +3561,19 @@
           "wins": 14,
           "losses": 6,
           "ties": 0,
-          "averageMargin": 9.5,
-          "averageScored": 113.3,
-          "averageAllowed": 103.8,
-          "inputAsOf": "2026-12-25T19:30:00.000Z",
+          "averageMargin": 9.95,
+          "averageScored": 115.1,
+          "averageAllowed": 105.15,
+          "inputAsOf": "2026-12-29T01:00:00.000Z",
           "recent": [
+            {
+              "date": "2026-12-29T01:00:00.000Z",
+              "opponent": "Cleveland Cavaliers",
+              "venue": "home",
+              "scored": 134,
+              "allowed": 120,
+              "result": "W"
+            },
             {
               "date": "2026-12-25T19:30:00.000Z",
               "opponent": "Miami Heat",
@@ -4528,14 +3605,6 @@
               "scored": 144,
               "allowed": 129,
               "result": "W"
-            },
-            {
-              "date": "2026-12-17T00:00:00.000Z",
-              "opponent": "Washington Wizards",
-              "venue": "home",
-              "scored": 119,
-              "allowed": 114,
-              "result": "W"
             }
           ]
         }
@@ -4544,11 +3613,11 @@
       "reasons": [],
       "features": {
         "x": [
-          -11.45,
+          -11.899999999999999,
           -0.29999999999999993
         ],
-        "inputAsOf": "2026-12-27T23:00:00.000Z",
-        "oldestLatest": "2026-12-25T19:30:00.000Z",
+        "inputAsOf": "2026-12-29T01:00:00.000Z",
+        "oldestLatest": "2026-12-27T23:00:00.000Z",
         "sampleSizes": [
           20,
           20
@@ -4625,11 +3694,19 @@
           "wins": 9,
           "losses": 11,
           "ties": 0,
-          "averageMargin": -2.65,
-          "averageScored": 115.05,
-          "averageAllowed": 117.7,
-          "inputAsOf": "2026-12-27T23:00:00.000Z",
+          "averageMargin": -2.75,
+          "averageScored": 115,
+          "averageAllowed": 117.75,
+          "inputAsOf": "2026-12-29T01:00:00.000Z",
           "recent": [
+            {
+              "date": "2026-12-29T01:00:00.000Z",
+              "opponent": "Boston Celtics",
+              "venue": "away",
+              "scored": 120,
+              "allowed": 134,
+              "result": "L"
+            },
             {
               "date": "2026-12-27T23:00:00.000Z",
               "opponent": "Washington Wizards",
@@ -4661,14 +3738,6 @@
               "scored": 119,
               "allowed": 115,
               "result": "W"
-            },
-            {
-              "date": "2026-12-19T00:30:00.000Z",
-              "opponent": "Detroit Pistons",
-              "venue": "away",
-              "scored": 109,
-              "allowed": 118,
-              "result": "L"
             }
           ]
         }
@@ -4677,10 +3746,10 @@
       "reasons": [],
       "features": {
         "x": [
-          3.9,
+          4,
           0
         ],
-        "inputAsOf": "2026-12-27T23:00:00.000Z",
+        "inputAsOf": "2026-12-29T01:00:00.000Z",
         "oldestLatest": "2026-12-27T23:00:00.000Z",
         "sampleSizes": [
           20,
@@ -4702,14 +3771,22 @@
         "home": {
           "team": "Denver Nuggets",
           "count": 20,
-          "wins": 12,
-          "losses": 8,
+          "wins": 11,
+          "losses": 9,
           "ties": 0,
-          "averageMargin": 2.7,
-          "averageScored": 117.35,
-          "averageAllowed": 114.65,
-          "inputAsOf": "2026-12-28T01:00:00.000Z",
+          "averageMargin": 1.7,
+          "averageScored": 116.6,
+          "averageAllowed": 114.9,
+          "inputAsOf": "2026-12-29T03:30:00.000Z",
           "recent": [
+            {
+              "date": "2026-12-29T03:30:00.000Z",
+              "opponent": "Minnesota Timberwolves",
+              "venue": "home",
+              "scored": 101,
+              "allowed": 113,
+              "result": "L"
+            },
             {
               "date": "2026-12-28T01:00:00.000Z",
               "opponent": "Indiana Pacers",
@@ -4741,14 +3818,6 @@
               "scored": 126,
               "allowed": 88,
               "result": "W"
-            },
-            {
-              "date": "2026-12-20T02:00:00.000Z",
-              "opponent": "Los Angeles Lakers",
-              "venue": "home",
-              "scored": 106,
-              "allowed": 114,
-              "result": "L"
             }
           ]
         },
@@ -4810,11 +3879,1075 @@
       "reasons": [],
       "features": {
         "x": [
-          3.1,
+          2.1,
+          0.050000000000000044
+        ],
+        "inputAsOf": "2026-12-29T03:30:00.000Z",
+        "oldestLatest": "2026-12-27T23:00:00.000Z",
+        "sampleSizes": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "sourceEventId": "401910243",
+      "home": "Indiana Pacers",
+      "away": "Minnesota Timberwolves",
+      "event": "Minnesota Timberwolves at Indiana Pacers",
+      "eventStart": "2027-01-03T00:00:00.000Z",
+      "form": {
+        "season": 2027,
+        "window": 20,
+        "lagHours": 48,
+        "cutoff": "2027-01-01T00:00:00.000Z",
+        "home": {
+          "team": "Indiana Pacers",
+          "count": 20,
+          "wins": 10,
+          "losses": 10,
+          "ties": 0,
+          "averageMargin": 2.1,
+          "averageScored": 114.7,
+          "averageAllowed": 112.6,
+          "inputAsOf": "2026-12-28T01:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-28T01:00:00.000Z",
+              "opponent": "Denver Nuggets",
+              "venue": "away",
+              "scored": 102,
+              "allowed": 125,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-26T22:00:00.000Z",
+              "opponent": "Utah Jazz",
+              "venue": "away",
+              "scored": 118,
+              "allowed": 114,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-24T02:00:00.000Z",
+              "opponent": "Phoenix Suns",
+              "venue": "away",
+              "scored": 111,
+              "allowed": 82,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-22T03:00:00.000Z",
+              "opponent": "Los Angeles Lakers",
+              "venue": "away",
+              "scored": 108,
+              "allowed": 109,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-21T03:00:00.000Z",
+              "opponent": "LA Clippers",
+              "venue": "away",
+              "scored": 132,
+              "allowed": 124,
+              "result": "W"
+            }
+          ]
+        },
+        "away": {
+          "team": "Minnesota Timberwolves",
+          "count": 20,
+          "wins": 12,
+          "losses": 8,
+          "ties": 0,
+          "averageMargin": 3.3,
+          "averageScored": 113.1,
+          "averageAllowed": 109.8,
+          "inputAsOf": "2026-12-29T03:30:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-29T03:30:00.000Z",
+              "opponent": "Denver Nuggets",
+              "venue": "away",
+              "scored": 113,
+              "allowed": 101,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-28T01:30:00.000Z",
+              "opponent": "Golden State Warriors",
+              "venue": "away",
+              "scored": 104,
+              "allowed": 105,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-26T01:00:00.000Z",
+              "opponent": "Oklahoma City Thunder",
+              "venue": "home",
+              "scored": 107,
+              "allowed": 114,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-24T01:00:00.000Z",
+              "opponent": "Milwaukee Bucks",
+              "venue": "away",
+              "scored": 104,
+              "allowed": 96,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-22T01:00:00.000Z",
+              "opponent": "Phoenix Suns",
+              "venue": "home",
+              "scored": 113,
+              "allowed": 119,
+              "result": "L"
+            }
+          ]
+        }
+      },
+      "eligible": true,
+      "reasons": [],
+      "features": {
+        "x": [
+          -1.1999999999999997,
+          -0.09999999999999998
+        ],
+        "inputAsOf": "2026-12-29T03:30:00.000Z",
+        "oldestLatest": "2026-12-28T01:00:00.000Z",
+        "sampleSizes": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "sourceEventId": "401910244",
+      "home": "New Orleans Pelicans",
+      "away": "Miami Heat",
+      "event": "Miami Heat at New Orleans Pelicans",
+      "eventStart": "2027-01-03T00:00:00.000Z",
+      "form": {
+        "season": 2027,
+        "window": 20,
+        "lagHours": 48,
+        "cutoff": "2027-01-01T00:00:00.000Z",
+        "home": {
+          "team": "New Orleans Pelicans",
+          "count": 20,
+          "wins": 4,
+          "losses": 16,
+          "ties": 0,
+          "averageMargin": -4.5,
+          "averageScored": 108.9,
+          "averageAllowed": 113.4,
+          "inputAsOf": "2026-12-29T00:30:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-29T00:30:00.000Z",
+              "opponent": "Toronto Raptors",
+              "venue": "away",
+              "scored": 95,
+              "allowed": 108,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-26T23:00:00.000Z",
+              "opponent": "Brooklyn Nets",
+              "venue": "away",
+              "scored": 110,
+              "allowed": 113,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-24T01:00:00.000Z",
+              "opponent": "Oklahoma City Thunder",
+              "venue": "home",
+              "scored": 98,
+              "allowed": 108,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-22T01:00:00.000Z",
+              "opponent": "Memphis Grizzlies",
+              "venue": "home",
+              "scored": 90,
+              "allowed": 102,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-21T00:00:00.000Z",
+              "opponent": "San Antonio Spurs",
+              "venue": "home",
+              "scored": 96,
+              "allowed": 109,
+              "result": "L"
+            }
+          ]
+        },
+        "away": {
+          "team": "Miami Heat",
+          "count": 20,
+          "wins": 14,
+          "losses": 6,
+          "ties": 0,
+          "averageMargin": 1.75,
+          "averageScored": 117.85,
+          "averageAllowed": 116.1,
+          "inputAsOf": "2026-12-27T23:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-27T23:00:00.000Z",
+              "opponent": "Charlotte Hornets",
+              "venue": "home",
+              "scored": 123,
+              "allowed": 129,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-25T19:30:00.000Z",
+              "opponent": "Boston Celtics",
+              "venue": "away",
+              "scored": 85,
+              "allowed": 131,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-24T00:30:00.000Z",
+              "opponent": "Chicago Bulls",
+              "venue": "home",
+              "scored": 110,
+              "allowed": 143,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-22T00:30:00.000Z",
+              "opponent": "Chicago Bulls",
+              "venue": "home",
+              "scored": 128,
+              "allowed": 122,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-20T23:00:00.000Z",
+              "opponent": "Sacramento Kings",
+              "venue": "home",
+              "scored": 119,
+              "allowed": 107,
+              "result": "W"
+            }
+          ]
+        }
+      },
+      "eligible": true,
+      "reasons": [],
+      "features": {
+        "x": [
+          -6.25,
+          -0.49999999999999994
+        ],
+        "inputAsOf": "2026-12-29T00:30:00.000Z",
+        "oldestLatest": "2026-12-27T23:00:00.000Z",
+        "sampleSizes": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "sourceEventId": "401910245",
+      "home": "Atlanta Hawks",
+      "away": "Dallas Mavericks",
+      "event": "Dallas Mavericks at Atlanta Hawks",
+      "eventStart": "2027-01-03T00:30:00.000Z",
+      "form": {
+        "season": 2027,
+        "window": 20,
+        "lagHours": 48,
+        "cutoff": "2027-01-01T00:30:00.000Z",
+        "home": {
+          "team": "Atlanta Hawks",
+          "count": 20,
+          "wins": 11,
+          "losses": 9,
+          "ties": 0,
+          "averageMargin": 0.3,
+          "averageScored": 110.55,
+          "averageAllowed": 110.25,
+          "inputAsOf": "2026-12-28T00:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-28T00:00:00.000Z",
+              "opponent": "San Antonio Spurs",
+              "venue": "away",
+              "scored": 96,
+              "allowed": 132,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-26T20:30:00.000Z",
+              "opponent": "Charlotte Hornets",
+              "venue": "home",
+              "scored": 107,
+              "allowed": 111,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-24T00:00:00.000Z",
+              "opponent": "Detroit Pistons",
+              "venue": "home",
+              "scored": 129,
+              "allowed": 102,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-21T00:00:00.000Z",
+              "opponent": "Oklahoma City Thunder",
+              "venue": "home",
+              "scored": 110,
+              "allowed": 120,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-20T00:00:00.000Z",
+              "opponent": "Orlando Magic",
+              "venue": "home",
+              "scored": 99,
+              "allowed": 91,
+              "result": "W"
+            }
+          ]
+        },
+        "away": {
+          "team": "Dallas Mavericks",
+          "count": 20,
+          "wins": 13,
+          "losses": 7,
+          "ties": 0,
+          "averageMargin": 1.6,
+          "averageScored": 114.7,
+          "averageAllowed": 113.1,
+          "inputAsOf": "2026-12-27T01:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-27T01:00:00.000Z",
+              "opponent": "Phoenix Suns",
+              "venue": "home",
+              "scored": 117,
+              "allowed": 109,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-24T03:00:00.000Z",
+              "opponent": "Sacramento Kings",
+              "venue": "away",
+              "scored": 117,
+              "allowed": 111,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-23T03:30:00.000Z",
+              "opponent": "Golden State Warriors",
+              "venue": "away",
+              "scored": 128,
+              "allowed": 118,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-20T01:00:00.000Z",
+              "opponent": "Chicago Bulls",
+              "venue": "home",
+              "scored": 128,
+              "allowed": 107,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-18T00:00:00.000Z",
+              "opponent": "Philadelphia 76ers",
+              "venue": "away",
+              "scored": 108,
+              "allowed": 111,
+              "result": "L"
+            }
+          ]
+        }
+      },
+      "eligible": true,
+      "reasons": [],
+      "features": {
+        "x": [
+          -1.3,
+          -0.09999999999999998
+        ],
+        "inputAsOf": "2026-12-28T00:00:00.000Z",
+        "oldestLatest": "2026-12-27T01:00:00.000Z",
+        "sampleSizes": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "sourceEventId": "401910246",
+      "home": "Chicago Bulls",
+      "away": "Los Angeles Lakers",
+      "event": "Los Angeles Lakers at Chicago Bulls",
+      "eventStart": "2027-01-03T01:00:00.000Z",
+      "form": {
+        "season": 2027,
+        "window": 20,
+        "lagHours": 48,
+        "cutoff": "2027-01-01T01:00:00.000Z",
+        "home": {
+          "team": "Chicago Bulls",
+          "count": 20,
+          "wins": 11,
+          "losses": 9,
+          "ties": 0,
+          "averageMargin": 2.4,
+          "averageScored": 116.2,
+          "averageAllowed": 113.8,
+          "inputAsOf": "2026-12-27T01:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-27T01:00:00.000Z",
+              "opponent": "Detroit Pistons",
+              "venue": "home",
+              "scored": 106,
+              "allowed": 115,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-24T00:30:00.000Z",
+              "opponent": "Miami Heat",
+              "venue": "away",
+              "scored": 143,
+              "allowed": 110,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-22T00:30:00.000Z",
+              "opponent": "Miami Heat",
+              "venue": "away",
+              "scored": 122,
+              "allowed": 128,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-20T01:00:00.000Z",
+              "opponent": "Dallas Mavericks",
+              "venue": "away",
+              "scored": 107,
+              "allowed": 128,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-19T01:00:00.000Z",
+              "opponent": "San Antonio Spurs",
+              "venue": "away",
+              "scored": 111,
+              "allowed": 107,
+              "result": "W"
+            }
+          ]
+        },
+        "away": {
+          "team": "Los Angeles Lakers",
+          "count": 20,
+          "wins": 14,
+          "losses": 6,
+          "ties": 0,
+          "averageMargin": 2,
+          "averageScored": 113.15,
+          "averageAllowed": 111.15,
+          "inputAsOf": "2026-12-28T02:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-28T02:00:00.000Z",
+              "opponent": "Memphis Grizzlies",
+              "venue": "home",
+              "scored": 110,
+              "allowed": 98,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-25T22:00:00.000Z",
+              "opponent": "Philadelphia 76ers",
+              "venue": "home",
+              "scored": 104,
+              "allowed": 126,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-24T03:00:00.000Z",
+              "opponent": "Denver Nuggets",
+              "venue": "home",
+              "scored": 110,
+              "allowed": 132,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-22T03:00:00.000Z",
+              "opponent": "Indiana Pacers",
+              "venue": "home",
+              "scored": 109,
+              "allowed": 108,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-20T02:00:00.000Z",
+              "opponent": "Denver Nuggets",
+              "venue": "away",
+              "scored": 114,
+              "allowed": 106,
+              "result": "W"
+            }
+          ]
+        }
+      },
+      "eligible": true,
+      "reasons": [],
+      "features": {
+        "x": [
+          0.3999999999999999,
+          -0.1499999999999999
+        ],
+        "inputAsOf": "2026-12-28T02:00:00.000Z",
+        "oldestLatest": "2026-12-27T01:00:00.000Z",
+        "sampleSizes": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "sourceEventId": "401910247",
+      "home": "Oklahoma City Thunder",
+      "away": "Utah Jazz",
+      "event": "Utah Jazz at Oklahoma City Thunder",
+      "eventStart": "2027-01-03T01:00:00.000Z",
+      "form": {
+        "season": 2027,
+        "window": 20,
+        "lagHours": 48,
+        "cutoff": "2027-01-01T01:00:00.000Z",
+        "home": {
+          "team": "Oklahoma City Thunder",
+          "count": 20,
+          "wins": 10,
+          "losses": 10,
+          "ties": 0,
+          "averageMargin": 2.3,
+          "averageScored": 114.85,
+          "averageAllowed": 112.55,
+          "inputAsOf": "2026-12-27T20:30:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-27T20:30:00.000Z",
+              "opponent": "Houston Rockets",
+              "venue": "away",
+              "scored": 119,
+              "allowed": 102,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-26T01:00:00.000Z",
+              "opponent": "Minnesota Timberwolves",
+              "venue": "away",
+              "scored": 114,
+              "allowed": 107,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-24T01:00:00.000Z",
+              "opponent": "New Orleans Pelicans",
+              "venue": "away",
+              "scored": 108,
+              "allowed": 98,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-23T01:00:00.000Z",
+              "opponent": "Detroit Pistons",
+              "venue": "home",
+              "scored": 117,
+              "allowed": 127,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-21T00:00:00.000Z",
+              "opponent": "Atlanta Hawks",
+              "venue": "away",
+              "scored": 120,
+              "allowed": 110,
+              "result": "W"
+            }
+          ]
+        },
+        "away": {
+          "team": "Utah Jazz",
+          "count": 20,
+          "wins": 8,
+          "losses": 12,
+          "ties": 0,
+          "averageMargin": -1.95,
+          "averageScored": 114.55,
+          "averageAllowed": 116.5,
+          "inputAsOf": "2026-12-27T23:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-27T23:00:00.000Z",
+              "opponent": "Sacramento Kings",
+              "venue": "away",
+              "scored": 122,
+              "allowed": 117,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-26T22:00:00.000Z",
+              "opponent": "Indiana Pacers",
+              "venue": "home",
+              "scored": 114,
+              "allowed": 118,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-24T00:30:00.000Z",
+              "opponent": "New York Knicks",
+              "venue": "away",
+              "scored": 127,
+              "allowed": 114,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-20T23:00:00.000Z",
+              "opponent": "Cleveland Cavaliers",
+              "venue": "away",
+              "scored": 115,
+              "allowed": 119,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-19T00:30:00.000Z",
+              "opponent": "Boston Celtics",
+              "venue": "away",
+              "scored": 129,
+              "allowed": 144,
+              "result": "L"
+            }
+          ]
+        }
+      },
+      "eligible": true,
+      "reasons": [],
+      "features": {
+        "x": [
+          4.25,
           0.09999999999999998
         ],
-        "inputAsOf": "2026-12-28T01:00:00.000Z",
+        "inputAsOf": "2026-12-27T23:00:00.000Z",
+        "oldestLatest": "2026-12-27T20:30:00.000Z",
+        "sampleSizes": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "sourceEventId": "401910248",
+      "home": "Golden State Warriors",
+      "away": "Brooklyn Nets",
+      "event": "Brooklyn Nets at Golden State Warriors",
+      "eventStart": "2027-01-03T01:30:00.000Z",
+      "form": {
+        "season": 2027,
+        "window": 20,
+        "lagHours": 48,
+        "cutoff": "2027-01-01T01:30:00.000Z",
+        "home": {
+          "team": "Golden State Warriors",
+          "count": 20,
+          "wins": 8,
+          "losses": 12,
+          "ties": 0,
+          "averageMargin": -4.05,
+          "averageScored": 110,
+          "averageAllowed": 114.05,
+          "inputAsOf": "2026-12-29T02:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-29T02:00:00.000Z",
+              "opponent": "Phoenix Suns",
+              "venue": "away",
+              "scored": 107,
+              "allowed": 110,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-28T01:30:00.000Z",
+              "opponent": "Minnesota Timberwolves",
+              "venue": "home",
+              "scored": 105,
+              "allowed": 104,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-26T03:30:00.000Z",
+              "opponent": "Denver Nuggets",
+              "venue": "home",
+              "scored": 108,
+              "allowed": 116,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-24T03:30:00.000Z",
+              "opponent": "LA Clippers",
+              "venue": "away",
+              "scored": 109,
+              "allowed": 114,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-23T03:30:00.000Z",
+              "opponent": "Dallas Mavericks",
+              "venue": "home",
+              "scored": 118,
+              "allowed": 128,
+              "result": "L"
+            }
+          ]
+        },
+        "away": {
+          "team": "Brooklyn Nets",
+          "count": 20,
+          "wins": 9,
+          "losses": 11,
+          "ties": 0,
+          "averageMargin": -3.05,
+          "averageScored": 109.6,
+          "averageAllowed": 112.65,
+          "inputAsOf": "2026-12-27T23:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-27T23:00:00.000Z",
+              "opponent": "New York Knicks",
+              "venue": "away",
+              "scored": 106,
+              "allowed": 115,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-26T23:00:00.000Z",
+              "opponent": "New Orleans Pelicans",
+              "venue": "home",
+              "scored": 113,
+              "allowed": 110,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-24T00:30:00.000Z",
+              "opponent": "San Antonio Spurs",
+              "venue": "home",
+              "scored": 90,
+              "allowed": 94,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-22T00:30:00.000Z",
+              "opponent": "Portland Trail Blazers",
+              "venue": "home",
+              "scored": 112,
+              "allowed": 95,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-20T20:00:00.000Z",
+              "opponent": "Washington Wizards",
+              "venue": "home",
+              "scored": 105,
+              "allowed": 102,
+              "result": "W"
+            }
+          ]
+        }
+      },
+      "eligible": true,
+      "reasons": [],
+      "features": {
+        "x": [
+          -1,
+          -0.04999999999999999
+        ],
+        "inputAsOf": "2026-12-29T02:00:00.000Z",
         "oldestLatest": "2026-12-27T23:00:00.000Z",
+        "sampleSizes": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "sourceEventId": "401910249",
+      "home": "Phoenix Suns",
+      "away": "Sacramento Kings",
+      "event": "Sacramento Kings at Phoenix Suns",
+      "eventStart": "2027-01-03T02:00:00.000Z",
+      "form": {
+        "season": 2027,
+        "window": 20,
+        "lagHours": 48,
+        "cutoff": "2027-01-01T02:00:00.000Z",
+        "home": {
+          "team": "Phoenix Suns",
+          "count": 20,
+          "wins": 11,
+          "losses": 9,
+          "ties": 0,
+          "averageMargin": 0.2,
+          "averageScored": 111.4,
+          "averageAllowed": 111.2,
+          "inputAsOf": "2026-12-29T02:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-29T02:00:00.000Z",
+              "opponent": "Golden State Warriors",
+              "venue": "home",
+              "scored": 110,
+              "allowed": 107,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-27T01:00:00.000Z",
+              "opponent": "Dallas Mavericks",
+              "venue": "away",
+              "scored": 109,
+              "allowed": 117,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-24T02:00:00.000Z",
+              "opponent": "Indiana Pacers",
+              "venue": "home",
+              "scored": 82,
+              "allowed": 111,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-22T01:00:00.000Z",
+              "opponent": "Minnesota Timberwolves",
+              "venue": "away",
+              "scored": 119,
+              "allowed": 113,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-20T21:00:00.000Z",
+              "opponent": "Memphis Grizzlies",
+              "venue": "away",
+              "scored": 105,
+              "allowed": 96,
+              "result": "W"
+            }
+          ]
+        },
+        "away": {
+          "team": "Sacramento Kings",
+          "count": 20,
+          "wins": 3,
+          "losses": 17,
+          "ties": 0,
+          "averageMargin": -10.9,
+          "averageScored": 106.15,
+          "averageAllowed": 117.05,
+          "inputAsOf": "2026-12-27T23:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-27T23:00:00.000Z",
+              "opponent": "Utah Jazz",
+              "venue": "home",
+              "scored": 117,
+              "allowed": 122,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-24T03:00:00.000Z",
+              "opponent": "Dallas Mavericks",
+              "venue": "home",
+              "scored": 111,
+              "allowed": 117,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-22T00:00:00.000Z",
+              "opponent": "Orlando Magic",
+              "venue": "away",
+              "scored": 103,
+              "allowed": 136,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-20T23:00:00.000Z",
+              "opponent": "Miami Heat",
+              "venue": "away",
+              "scored": 107,
+              "allowed": 119,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-19T01:00:00.000Z",
+              "opponent": "New Orleans Pelicans",
+              "venue": "away",
+              "scored": 123,
+              "allowed": 112,
+              "result": "W"
+            }
+          ]
+        }
+      },
+      "eligible": true,
+      "reasons": [],
+      "features": {
+        "x": [
+          11.1,
+          0.4
+        ],
+        "inputAsOf": "2026-12-29T02:00:00.000Z",
+        "oldestLatest": "2026-12-27T23:00:00.000Z",
+        "sampleSizes": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "sourceEventId": "401910250",
+      "home": "Portland Trail Blazers",
+      "away": "Boston Celtics",
+      "event": "Boston Celtics at Portland Trail Blazers",
+      "eventStart": "2027-01-03T03:00:00.000Z",
+      "form": {
+        "season": 2027,
+        "window": 20,
+        "lagHours": 48,
+        "cutoff": "2027-01-01T03:00:00.000Z",
+        "home": {
+          "team": "Portland Trail Blazers",
+          "count": 20,
+          "wins": 8,
+          "losses": 12,
+          "ties": 0,
+          "averageMargin": -1.75,
+          "averageScored": 108.05,
+          "averageAllowed": 109.8,
+          "inputAsOf": "2026-12-28T00:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-28T00:00:00.000Z",
+              "opponent": "Detroit Pistons",
+              "venue": "away",
+              "scored": 97,
+              "allowed": 104,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-26T18:00:00.000Z",
+              "opponent": "Washington Wizards",
+              "venue": "away",
+              "scored": 113,
+              "allowed": 123,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-24T00:30:00.000Z",
+              "opponent": "Boston Celtics",
+              "venue": "away",
+              "scored": 104,
+              "allowed": 107,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-22T00:30:00.000Z",
+              "opponent": "Brooklyn Nets",
+              "venue": "away",
+              "scored": 95,
+              "allowed": 112,
+              "result": "L"
+            },
+            {
+              "date": "2026-12-19T23:00:00.000Z",
+              "opponent": "Charlotte Hornets",
+              "venue": "away",
+              "scored": 119,
+              "allowed": 108,
+              "result": "W"
+            }
+          ]
+        },
+        "away": {
+          "team": "Boston Celtics",
+          "count": 20,
+          "wins": 14,
+          "losses": 6,
+          "ties": 0,
+          "averageMargin": 9.95,
+          "averageScored": 115.1,
+          "averageAllowed": 105.15,
+          "inputAsOf": "2026-12-29T01:00:00.000Z",
+          "recent": [
+            {
+              "date": "2026-12-29T01:00:00.000Z",
+              "opponent": "Cleveland Cavaliers",
+              "venue": "home",
+              "scored": 134,
+              "allowed": 120,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-25T19:30:00.000Z",
+              "opponent": "Miami Heat",
+              "venue": "home",
+              "scored": 131,
+              "allowed": 85,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-24T00:30:00.000Z",
+              "opponent": "Portland Trail Blazers",
+              "venue": "home",
+              "scored": 107,
+              "allowed": 104,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-21T01:00:00.000Z",
+              "opponent": "Detroit Pistons",
+              "venue": "home",
+              "scored": 118,
+              "allowed": 115,
+              "result": "W"
+            },
+            {
+              "date": "2026-12-19T00:30:00.000Z",
+              "opponent": "Utah Jazz",
+              "venue": "home",
+              "scored": 144,
+              "allowed": 129,
+              "result": "W"
+            }
+          ]
+        }
+      },
+      "eligible": true,
+      "reasons": [],
+      "features": {
+        "x": [
+          -11.7,
+          -0.29999999999999993
+        ],
+        "inputAsOf": "2026-12-29T01:00:00.000Z",
+        "oldestLatest": "2026-12-28T00:00:00.000Z",
         "sampleSizes": [
           20,
           20
