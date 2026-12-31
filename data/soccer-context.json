@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-29T20:23:28.772Z",
+  "lastAttemptAt": "2026-12-31T20:08:32.870Z",
   "cadence": "Daily retrieval; upstream community results are not guaranteed to update daily.",
   "leagues": {
     "Premier League": {
@@ -8,7 +8,7 @@
       "league": "Premier League",
       "season": "2026-27",
       "status": "descriptive-statistics",
-      "generatedAt": "2026-12-29T20:23:28.772Z",
+      "generatedAt": "2026-12-31T20:08:32.870Z",
       "dataThrough": "2026-09-20",
       "completedGames": 50,
       "source": {
@@ -26,7 +26,7 @@
         "excluded": 0,
         "limitations": "Community-maintained results can be delayed or corrected. Match dates have day precision; source kickoff times are not used. Only same-season domestic league games. No cup games, injuries, lineups, xG or model probabilities."
       },
-      "scheduleAsOf": "2026-12-29T20:23:29.772Z",
+      "scheduleAsOf": "2026-12-31T20:08:33.355Z",
       "scheduleState": "matched-schedule",
       "teams": [
         {
@@ -1232,69 +1232,6 @@
       ],
       "upcoming": [
         {
-          "eventId": "dd26c58d8d16d61459d2f466db206ed5",
-          "home": "Fulham",
-          "away": "Arsenal",
-          "eventStart": "2026-12-30T19:30:00.000Z",
-          "sourceEventId": "soccer-719afab6c37657f23161ecbe",
-          "sourceDate": "2026-12-30",
-          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
-        },
-        {
-          "eventId": "614e16c3fea8e90c03ccb61f5f66eea7",
-          "home": "Crystal Palace",
-          "away": "Bournemouth",
-          "eventStart": "2026-12-30T19:30:00.000Z",
-          "sourceEventId": "soccer-fa01b4538054d55cf3a3f3f9",
-          "sourceDate": "2026-12-30",
-          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
-        },
-        {
-          "eventId": "59173e89b34c91bdb63264dfe7bc8d44",
-          "home": "Coventry City",
-          "away": "Brentford",
-          "eventStart": "2026-12-30T19:30:00.000Z",
-          "sourceEventId": "soccer-e026ec4535411bb90951906c",
-          "sourceDate": "2026-12-30",
-          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
-        },
-        {
-          "eventId": "f75d58e41afc77de7f5e1fbf892a579d",
-          "home": "Manchester United",
-          "away": "Sunderland",
-          "eventStart": "2026-12-30T19:30:00.000Z",
-          "sourceEventId": "soccer-6175b1cbb551543505e50eca",
-          "sourceDate": "2026-12-30",
-          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
-        },
-        {
-          "eventId": "7173e037440dfe4d2677523af25d7a9c",
-          "home": "Newcastle United",
-          "away": "Nottingham Forest",
-          "eventStart": "2026-12-30T19:30:00.000Z",
-          "sourceEventId": "soccer-de999e15880584d81e2061fa",
-          "sourceDate": "2026-12-30",
-          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
-        },
-        {
-          "eventId": "3a22512dccf13c475e6592e80fc898e3",
-          "home": "Aston Villa",
-          "away": "Liverpool",
-          "eventStart": "2026-12-30T20:15:00.000Z",
-          "sourceEventId": "soccer-0ad0ae8a07b956cda61506f5",
-          "sourceDate": "2026-12-30",
-          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
-        },
-        {
-          "eventId": "9c2249676e25040a6e28e430b8067ed3",
-          "home": "Ipswich Town",
-          "away": "Chelsea",
-          "eventStart": "2026-12-30T20:15:00.000Z",
-          "sourceEventId": "soccer-c5bdd8a8669966ecb14050c6",
-          "sourceDate": "2026-12-30",
-          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
-        },
-        {
           "eventId": "13207f9928ae7f8b9c7649a7cd22d9db",
           "home": "Leeds United",
           "away": "Everton",
@@ -1383,6 +1320,96 @@
           "sourceEventId": "soccer-cb8a02712e42b88d7d28484d",
           "sourceDate": "2027-01-03",
           "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
+        },
+        {
+          "eventId": "c2b760b9a197194db1ae104034a63e8f",
+          "home": "Arsenal",
+          "away": "Brentford",
+          "eventStart": "2027-01-05T19:30:00.000Z",
+          "sourceEventId": "soccer-6406f59d22415eee7053b374",
+          "sourceDate": "2027-01-05",
+          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
+        },
+        {
+          "eventId": "288275191e73a3da4fd9b53a3f0275d8",
+          "home": "Everton",
+          "away": "Aston Villa",
+          "eventStart": "2027-01-05T19:30:00.000Z",
+          "sourceEventId": "soccer-bbf6df8cafc51fa79d05ba45",
+          "sourceDate": "2027-01-05",
+          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
+        },
+        {
+          "eventId": "5c4b83fbb411571b645096c98ebeffb2",
+          "home": "Brighton and Hove Albion",
+          "away": "Bournemouth",
+          "eventStart": "2027-01-05T19:30:00.000Z",
+          "sourceEventId": "soccer-5518d3fe3d7ead35f27e591e",
+          "sourceDate": "2027-01-05",
+          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
+        },
+        {
+          "eventId": "75c97460d6ed0fafc38f640b2cee35ff",
+          "home": "Nottingham Forest",
+          "away": "Hull City",
+          "eventStart": "2027-01-05T19:30:00.000Z",
+          "sourceEventId": "soccer-a1126fccdc518758cd0a1131",
+          "sourceDate": "2027-01-05",
+          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
+        },
+        {
+          "eventId": "33c6284a1177c7cbc60698777868259e",
+          "home": "Sunderland",
+          "away": "Liverpool",
+          "eventStart": "2027-01-05T20:15:00.000Z",
+          "sourceEventId": "soccer-23a9028914ba731fee0bec3a",
+          "sourceDate": "2027-01-05",
+          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
+        },
+        {
+          "eventId": "30d689f0caf857d602baf1e665ce1163",
+          "home": "Crystal Palace",
+          "away": "Chelsea",
+          "eventStart": "2027-01-06T19:30:00.000Z",
+          "sourceEventId": "soccer-462451d2b382ced2d71325b2",
+          "sourceDate": "2027-01-06",
+          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
+        },
+        {
+          "eventId": "b26692ad46335f7642e4b2f472207ab9",
+          "home": "Ipswich Town",
+          "away": "Coventry City",
+          "eventStart": "2027-01-06T19:30:00.000Z",
+          "sourceEventId": "soccer-8b6317631d2b126a774b3faa",
+          "sourceDate": "2027-01-06",
+          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
+        },
+        {
+          "eventId": "5ea1a696daf105b2a55068a330054ce8",
+          "home": "Fulham",
+          "away": "Tottenham Hotspur",
+          "eventStart": "2027-01-06T19:30:00.000Z",
+          "sourceEventId": "soccer-f6ca4aa63fa6891e3cb35ac4",
+          "sourceDate": "2027-01-06",
+          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
+        },
+        {
+          "eventId": "81ef702a63079e4c43f7d5946bc4efb7",
+          "home": "Leeds United",
+          "away": "Manchester City",
+          "eventStart": "2027-01-06T20:15:00.000Z",
+          "sourceEventId": "soccer-d334b826515c6f8cbf320b90",
+          "sourceDate": "2027-01-06",
+          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
+        },
+        {
+          "eventId": "78e49eb1ce1717190332ff4e7c3292dd",
+          "home": "Manchester United",
+          "away": "Newcastle United",
+          "eventStart": "2027-01-07T20:00:00.000Z",
+          "sourceEventId": "soccer-14f4e4bcace1f79e24b6552a",
+          "sourceDate": "2027-01-07",
+          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
         }
       ],
       "skipped": []
@@ -1392,7 +1419,7 @@
       "league": "La Liga",
       "season": "2026-27",
       "status": "descriptive-statistics",
-      "generatedAt": "2026-12-29T20:23:28.772Z",
+      "generatedAt": "2026-12-31T20:08:32.870Z",
       "dataThrough": "2026-09-20",
       "completedGames": 69,
       "source": {
@@ -1410,7 +1437,7 @@
         "excluded": 0,
         "limitations": "Community-maintained results can be delayed or corrected. Match dates have day precision; source kickoff times are not used. Only same-season domestic league games. No cup games, injuries, lineups, xG or model probabilities."
       },
-      "scheduleAsOf": "2026-12-29T20:23:30.012Z",
+      "scheduleAsOf": "2026-12-31T20:08:33.621Z",
       "scheduleState": "matched-schedule",
       "teams": [
         {
@@ -2754,7 +2781,7 @@
       "league": "Serie A",
       "season": "2026-27",
       "status": "descriptive-statistics",
-      "generatedAt": "2026-12-29T20:23:28.772Z",
+      "generatedAt": "2026-12-31T20:08:32.870Z",
       "dataThrough": "2026-09-20",
       "completedGames": 50,
       "source": {
@@ -2772,7 +2799,7 @@
         "excluded": 0,
         "limitations": "Community-maintained results can be delayed or corrected. Match dates have day precision; source kickoff times are not used. Only same-season domestic league games. No cup games, injuries, lineups, xG or model probabilities."
       },
-      "scheduleAsOf": "2026-12-29T20:23:30.211Z",
+      "scheduleAsOf": "2026-12-31T20:08:33.790Z",
       "scheduleState": "matched-schedule",
       "teams": [
         {
@@ -4116,7 +4143,7 @@
       "league": "Bundesliga",
       "season": "2026-27",
       "status": "descriptive-statistics",
-      "generatedAt": "2026-12-29T20:23:28.772Z",
+      "generatedAt": "2026-12-31T20:08:32.870Z",
       "dataThrough": "2026-09-20",
       "completedGames": 36,
       "source": {
@@ -4134,7 +4161,7 @@
         "excluded": 0,
         "limitations": "Community-maintained results can be delayed or corrected. Match dates have day precision; source kickoff times are not used. Only same-season domestic league games. No cup games, injuries, lineups, xG or model probabilities."
       },
-      "scheduleAsOf": "2026-12-29T20:23:30.344Z",
+      "scheduleAsOf": "2026-12-31T20:08:33.912Z",
       "scheduleState": "matched-schedule",
       "teams": [
         {
@@ -5110,6 +5137,42 @@
           "sourceEventId": "soccer-cc07075529073fb68843e4ac",
           "sourceDate": "2027-01-09",
           "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
+        },
+        {
+          "eventId": "4343cd3948709125322835fc410c5c87",
+          "home": "Elversberg",
+          "away": "Eintracht Frankfurt",
+          "eventStart": "2027-01-13T17:30:00.000Z",
+          "sourceEventId": "soccer-bf6b32cc8d6a743bafb36cc8",
+          "sourceDate": "2027-01-13",
+          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
+        },
+        {
+          "eventId": "8a70ecb1075f1466df4af2917dd1059d",
+          "home": "Bayern Munich",
+          "away": "Bayer Leverkusen",
+          "eventStart": "2027-01-13T19:30:00.000Z",
+          "sourceEventId": "soccer-a06655e592a8680c5276ef6e",
+          "sourceDate": "2027-01-13",
+          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
+        },
+        {
+          "eventId": "2d59849d600ff12821ab2431c3d774da",
+          "home": "SC Freiburg",
+          "away": "Hamburger SV",
+          "eventStart": "2027-01-13T19:30:00.000Z",
+          "sourceEventId": "soccer-44f537b3443d65061528f8e3",
+          "sourceDate": "2027-01-13",
+          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
+        },
+        {
+          "eventId": "0d4502c7bedfb75ebe7250cdcc42cb42",
+          "home": "Union Berlin",
+          "away": "SC Paderborn",
+          "eventStart": "2027-01-13T19:30:00.000Z",
+          "sourceEventId": "soccer-c58f393981c08b187e179df7",
+          "sourceDate": "2027-01-13",
+          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
         }
       ],
       "skipped": [
@@ -5140,6 +5203,10 @@
         {
           "event": "TSG Hoffenheim at FSV Mainz 05",
           "reason": "No unique uncompleted source fixture for these teams and competition-local date"
+        },
+        {
+          "event": "Werder Bremen at FC Schalke 04",
+          "reason": "No unique uncompleted source fixture for these teams and competition-local date"
         }
       ]
     },
@@ -5148,7 +5215,7 @@
       "league": "Ligue 1",
       "season": "2026-27",
       "status": "descriptive-statistics",
-      "generatedAt": "2026-12-29T20:23:28.772Z",
+      "generatedAt": "2026-12-31T20:08:32.870Z",
       "dataThrough": "2026-09-20",
       "completedGames": 45,
       "source": {
@@ -5166,7 +5233,7 @@
         "excluded": 0,
         "limitations": "Community-maintained results can be delayed or corrected. Match dates have day precision; source kickoff times are not used. Only same-season domestic league games. No cup games, injuries, lineups, xG or model probabilities."
       },
-      "scheduleAsOf": "2026-12-29T20:23:30.466Z",
+      "scheduleAsOf": "2026-12-31T20:08:34.081Z",
       "scheduleState": "matched-schedule",
       "teams": [
         {
@@ -6325,31 +6392,31 @@
   "refresh": {
     "Premier League": {
       "state": "updated",
-      "attemptedAt": "2026-12-29T20:23:28.772Z",
+      "attemptedAt": "2026-12-31T20:08:32.870Z",
       "resultsChanged": false,
       "sourceFileChanged": false
     },
     "La Liga": {
       "state": "updated",
-      "attemptedAt": "2026-12-29T20:23:28.772Z",
+      "attemptedAt": "2026-12-31T20:08:32.870Z",
       "resultsChanged": false,
       "sourceFileChanged": false
     },
     "Serie A": {
       "state": "updated",
-      "attemptedAt": "2026-12-29T20:23:28.772Z",
+      "attemptedAt": "2026-12-31T20:08:32.870Z",
       "resultsChanged": false,
       "sourceFileChanged": false
     },
     "Bundesliga": {
       "state": "updated",
-      "attemptedAt": "2026-12-29T20:23:28.772Z",
+      "attemptedAt": "2026-12-31T20:08:32.870Z",
       "resultsChanged": false,
       "sourceFileChanged": false
     },
     "Ligue 1": {
       "state": "updated",
-      "attemptedAt": "2026-12-29T20:23:28.772Z",
+      "attemptedAt": "2026-12-31T20:08:32.870Z",
       "resultsChanged": false,
       "sourceFileChanged": false
     }
