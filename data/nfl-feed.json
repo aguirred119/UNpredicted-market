@@ -4,26 +4,477 @@
   "checks": [
     {
       "league": "NFL",
-      "eventId": "be268ce293cf4fad1c0c867a3ca4c257",
+      "eventId": null,
       "sourceGameId": "2026_17_BAL_CIN",
       "home": "Cincinnati Bengals",
       "away": "Baltimore Ravens",
       "eventStart": "2027-01-01T01:15:00.000Z",
-      "status": "published",
-      "reasons": [],
-      "forecastId": "nfl-2026_17_BAL_CIN-form-v1",
-      "checkedAt": "2026-12-29T20:10:40.305Z"
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": null,
+      "sourceGameId": "2026_17_WAS_JAX",
+      "home": "Jacksonville Jaguars",
+      "away": "Washington Commanders",
+      "eventStart": "2027-01-02T21:30:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": null,
+      "sourceGameId": "2026_17_KC_LAC",
+      "home": "Los Angeles Chargers",
+      "away": "Kansas City Chiefs",
+      "eventStart": "2027-01-03T01:00:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": null,
+      "sourceGameId": "2026_17_BUF_MIA",
+      "home": "Miami Dolphins",
+      "away": "Buffalo Bills",
+      "eventStart": "2027-01-03T18:00:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": null,
+      "sourceGameId": "2026_17_IND_CLE",
+      "home": "Cleveland Browns",
+      "away": "Indianapolis Colts",
+      "eventStart": "2027-01-03T18:00:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": null,
+      "sourceGameId": "2026_17_LA_TB",
+      "home": "Tampa Bay Buccaneers",
+      "away": "Los Angeles Rams",
+      "eventStart": "2027-01-03T18:00:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": null,
+      "sourceGameId": "2026_17_MIN_NYJ",
+      "home": "New York Jets",
+      "away": "Minnesota Vikings",
+      "eventStart": "2027-01-03T18:00:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": null,
+      "sourceGameId": "2026_17_NO_ATL",
+      "home": "Atlanta Falcons",
+      "away": "New Orleans Saints",
+      "eventStart": "2027-01-03T18:00:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": null,
+      "sourceGameId": "2026_17_NYG_DAL",
+      "home": "Dallas Cowboys",
+      "away": "New York Giants",
+      "eventStart": "2027-01-03T18:00:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": null,
+      "sourceGameId": "2026_17_PIT_TEN",
+      "home": "Tennessee Titans",
+      "away": "Pittsburgh Steelers",
+      "eventStart": "2027-01-03T18:00:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": null,
+      "sourceGameId": "2026_17_SEA_CAR",
+      "home": "Carolina Panthers",
+      "away": "Seattle Seahawks",
+      "eventStart": "2027-01-03T18:00:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "be268ce293cf4fad1c0c867a3ca4c257",
+      "sourceGameId": null,
+      "home": "Cincinnati Bengals",
+      "away": "Baltimore Ravens",
+      "eventStart": "2027-01-01T01:16:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "c96a3e9e40569b4ed5a546dff131c61d",
+      "sourceGameId": null,
+      "home": "Jacksonville Jaguars",
+      "away": "Washington Commanders",
+      "eventStart": "2027-01-02T21:31:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "67d842cb73300ef923959105698b63bb",
+      "sourceGameId": null,
+      "home": "Los Angeles Chargers",
+      "away": "Kansas City Chiefs",
+      "eventStart": "2027-01-03T01:01:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "e5dd9cc3fd5452d55c250949e946743d",
+      "sourceGameId": null,
+      "home": "Atlanta Falcons",
+      "away": "New Orleans Saints",
+      "eventStart": "2027-01-03T18:01:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "d9a186d988a3ede2a33e504f4890fe52",
+      "sourceGameId": null,
+      "home": "Miami Dolphins",
+      "away": "Buffalo Bills",
+      "eventStart": "2027-01-03T18:01:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "b009f04b4f61b264a5163157c3439dc1",
+      "sourceGameId": null,
+      "home": "Carolina Panthers",
+      "away": "Seattle Seahawks",
+      "eventStart": "2027-01-03T18:01:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "f2e03f9b857485bb13211ee0f5eb5935",
+      "sourceGameId": null,
+      "home": "Cleveland Browns",
+      "away": "Indianapolis Colts",
+      "eventStart": "2027-01-03T18:01:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "c8945d476449633912cf51a346ac98ca",
+      "sourceGameId": null,
+      "home": "Dallas Cowboys",
+      "away": "New York Giants",
+      "eventStart": "2027-01-03T18:01:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
+      "sourceGameId": null,
+      "home": "Tampa Bay Buccaneers",
+      "away": "Los Angeles Rams",
+      "eventStart": "2027-01-03T18:01:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "bfe51fa0034c9d22a69ffd80e2d717f5",
+      "sourceGameId": null,
+      "home": "New York Jets",
+      "away": "Minnesota Vikings",
+      "eventStart": "2027-01-03T18:01:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "d0ffa5ed13cbd7610f9176041464404a",
+      "sourceGameId": null,
+      "home": "Tennessee Titans",
+      "away": "Pittsburgh Steelers",
+      "eventStart": "2027-01-03T18:01:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2026-12-31T19:59:09.827Z"
     }
   ],
   "mode": "experimental",
-  "lastAttemptAt": "2026-12-29T20:10:38.039Z",
-  "state": "published",
-  "publishedThisRun": 1,
-  "gradedThisRun": 7,
-  "skipped": [],
+  "lastAttemptAt": "2026-12-31T19:59:08.394Z",
+  "state": "waiting-for-eligible-games",
+  "publishedThisRun": 0,
+  "gradedThisRun": 4,
+  "skipped": [
+    {
+      "event": "Baltimore Ravens at Cincinnati Bengals",
+      "eventStart": "2027-01-01T01:15:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Washington Commanders at Jacksonville Jaguars",
+      "eventStart": "2027-01-02T21:30:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Kansas City Chiefs at Los Angeles Chargers",
+      "eventStart": "2027-01-03T01:00:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Buffalo Bills at Miami Dolphins",
+      "eventStart": "2027-01-03T18:00:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Indianapolis Colts at Cleveland Browns",
+      "eventStart": "2027-01-03T18:00:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Los Angeles Rams at Tampa Bay Buccaneers",
+      "eventStart": "2027-01-03T18:00:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Minnesota Vikings at New York Jets",
+      "eventStart": "2027-01-03T18:00:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "New Orleans Saints at Atlanta Falcons",
+      "eventStart": "2027-01-03T18:00:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "New York Giants at Dallas Cowboys",
+      "eventStart": "2027-01-03T18:00:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Pittsburgh Steelers at Tennessee Titans",
+      "eventStart": "2027-01-03T18:00:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Seattle Seahawks at Carolina Panthers",
+      "eventStart": "2027-01-03T18:00:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Baltimore Ravens at Cincinnati Bengals",
+      "eventStart": "2027-01-01T01:16:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
+    },
+    {
+      "event": "Washington Commanders at Jacksonville Jaguars",
+      "eventStart": "2027-01-02T21:31:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
+    },
+    {
+      "event": "Kansas City Chiefs at Los Angeles Chargers",
+      "eventStart": "2027-01-03T01:01:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
+    },
+    {
+      "event": "New Orleans Saints at Atlanta Falcons",
+      "eventStart": "2027-01-03T18:01:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
+    },
+    {
+      "event": "Buffalo Bills at Miami Dolphins",
+      "eventStart": "2027-01-03T18:01:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
+    },
+    {
+      "event": "Seattle Seahawks at Carolina Panthers",
+      "eventStart": "2027-01-03T18:01:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
+    },
+    {
+      "event": "Indianapolis Colts at Cleveland Browns",
+      "eventStart": "2027-01-03T18:01:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
+    },
+    {
+      "event": "New York Giants at Dallas Cowboys",
+      "eventStart": "2027-01-03T18:01:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
+    },
+    {
+      "event": "Los Angeles Rams at Tampa Bay Buccaneers",
+      "eventStart": "2027-01-03T18:01:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
+    },
+    {
+      "event": "Minnesota Vikings at New York Jets",
+      "eventStart": "2027-01-03T18:01:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
+    },
+    {
+      "event": "Pittsburgh Steelers at Tennessee Titans",
+      "eventStart": "2027-01-03T18:01:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
+    }
+  ],
   "cadence": "Daily, approximately 05:27 Pacific daylight time / 04:27 Pacific standard time. Scheduled jobs can be delayed.",
   "grading": "Completed results from the licensed historical source, at least 48 hours after scheduled start. Postponed, changed or ambiguous events remain pending for review.",
-  "sourceThrough": "2026-12-27T18:00:00.000Z",
-  "scheduleAsOf": "2026-12-29T20:10:40.258Z",
-  "completedAt": "2026-12-29T20:10:40.493Z"
+  "sourceThrough": "2026-12-29T01:15:00.000Z",
+  "scheduleAsOf": "2026-12-31T19:59:09.814Z",
+  "completedAt": "2026-12-31T19:59:09.958Z"
 }
