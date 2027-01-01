@@ -5,20 +5,6 @@
     {
       "league": "NFL",
       "eventId": null,
-      "sourceGameId": "2026_17_BAL_CIN",
-      "home": "Cincinnati Bengals",
-      "away": "Baltimore Ravens",
-      "eventStart": "2027-01-01T01:15:00.000Z",
-      "status": "blocked",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ],
-      "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
-    },
-    {
-      "league": "NFL",
-      "eventId": null,
       "sourceGameId": "2026_17_WAS_JAX",
       "home": "Jacksonville Jaguars",
       "away": "Washington Commanders",
@@ -28,7 +14,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -42,7 +28,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -56,7 +42,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -70,7 +56,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -84,7 +70,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -98,7 +84,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -112,7 +98,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -126,7 +112,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -140,7 +126,7 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -154,21 +140,63 @@
         "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
-      "eventId": "be268ce293cf4fad1c0c867a3ca4c257",
-      "sourceGameId": null,
-      "home": "Cincinnati Bengals",
-      "away": "Baltimore Ravens",
-      "eventStart": "2027-01-01T01:16:00.000Z",
+      "eventId": null,
+      "sourceGameId": "2026_17_LV_ARI",
+      "home": "Arizona Cardinals",
+      "away": "Las Vegas Raiders",
+      "eventStart": "2027-01-03T21:05:00.000Z",
       "status": "blocked",
       "reasons": [
-        "No unique eligible regular-season statistical-source event matches these teams and start time"
+        "Provider teams/start time do not match"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": null,
+      "sourceGameId": "2026_17_DET_CHI",
+      "home": "Chicago Bears",
+      "away": "Detroit Lions",
+      "eventStart": "2027-01-03T21:25:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2027-01-01T20:05:14.801Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": null,
+      "sourceGameId": "2026_17_PHI_SF",
+      "home": "San Francisco 49ers",
+      "away": "Philadelphia Eagles",
+      "eventStart": "2027-01-03T21:25:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2027-01-01T20:05:14.801Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": null,
+      "sourceGameId": "2026_17_DEN_NE",
+      "home": "New England Patriots",
+      "away": "Denver Broncos",
+      "eventStart": "2027-01-04T01:20:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ],
+      "forecastId": null,
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -182,7 +210,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -196,7 +224,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -210,7 +238,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -224,7 +252,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -238,7 +266,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -252,7 +280,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -266,7 +294,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -280,7 +308,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -294,7 +322,7 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     },
     {
       "league": "NFL",
@@ -308,22 +336,71 @@
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ],
       "forecastId": null,
-      "checkedAt": "2026-12-31T19:59:09.827Z"
+      "checkedAt": "2027-01-01T20:05:14.801Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "08abdb683fcb6d77f66baed136f47283",
+      "sourceGameId": null,
+      "home": "Arizona Cardinals",
+      "away": "Las Vegas Raiders",
+      "eventStart": "2027-01-03T21:06:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2027-01-01T20:05:14.801Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "12089441cea51add4694cdde98b4a5b7",
+      "sourceGameId": null,
+      "home": "Chicago Bears",
+      "away": "Detroit Lions",
+      "eventStart": "2027-01-03T21:26:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2027-01-01T20:05:14.801Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "e7820b1226edbb1ef1fddce6b20f963d",
+      "sourceGameId": null,
+      "home": "San Francisco 49ers",
+      "away": "Philadelphia Eagles",
+      "eventStart": "2027-01-03T21:26:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2027-01-01T20:05:14.801Z"
+    },
+    {
+      "league": "NFL",
+      "eventId": "f62dba1e231083f489c391271a1f171c",
+      "sourceGameId": null,
+      "home": "New England Patriots",
+      "away": "Denver Broncos",
+      "eventStart": "2027-01-04T01:21:00.000Z",
+      "status": "blocked",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ],
+      "forecastId": null,
+      "checkedAt": "2027-01-01T20:05:14.801Z"
     }
   ],
   "mode": "experimental",
-  "lastAttemptAt": "2026-12-31T19:59:08.394Z",
+  "lastAttemptAt": "2027-01-01T20:05:12.831Z",
   "state": "waiting-for-eligible-games",
   "publishedThisRun": 0,
-  "gradedThisRun": 4,
+  "gradedThisRun": 0,
   "skipped": [
-    {
-      "event": "Baltimore Ravens at Cincinnati Bengals",
-      "eventStart": "2027-01-01T01:15:00.000Z",
-      "reasons": [
-        "Provider teams/start time do not match"
-      ]
-    },
     {
       "event": "Washington Commanders at Jacksonville Jaguars",
       "eventStart": "2027-01-02T21:30:00.000Z",
@@ -395,10 +472,31 @@
       ]
     },
     {
-      "event": "Baltimore Ravens at Cincinnati Bengals",
-      "eventStart": "2027-01-01T01:16:00.000Z",
+      "event": "Las Vegas Raiders at Arizona Cardinals",
+      "eventStart": "2027-01-03T21:05:00.000Z",
       "reasons": [
-        "No unique eligible regular-season statistical-source event matches these teams and start time"
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Detroit Lions at Chicago Bears",
+      "eventStart": "2027-01-03T21:25:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Philadelphia Eagles at San Francisco 49ers",
+      "eventStart": "2027-01-03T21:25:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
+      ]
+    },
+    {
+      "event": "Denver Broncos at New England Patriots",
+      "eventStart": "2027-01-04T01:20:00.000Z",
+      "reasons": [
+        "Provider teams/start time do not match"
       ]
     },
     {
@@ -470,11 +568,39 @@
       "reasons": [
         "No unique eligible regular-season statistical-source event matches these teams and start time"
       ]
+    },
+    {
+      "event": "Las Vegas Raiders at Arizona Cardinals",
+      "eventStart": "2027-01-03T21:06:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
+    },
+    {
+      "event": "Detroit Lions at Chicago Bears",
+      "eventStart": "2027-01-03T21:26:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
+    },
+    {
+      "event": "Philadelphia Eagles at San Francisco 49ers",
+      "eventStart": "2027-01-03T21:26:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
+    },
+    {
+      "event": "Denver Broncos at New England Patriots",
+      "eventStart": "2027-01-04T01:21:00.000Z",
+      "reasons": [
+        "No unique eligible regular-season statistical-source event matches these teams and start time"
+      ]
     }
   ],
   "cadence": "Daily, approximately 05:27 Pacific daylight time / 04:27 Pacific standard time. Scheduled jobs can be delayed.",
   "grading": "Completed results from the licensed historical source, at least 48 hours after scheduled start. Postponed, changed or ambiguous events remain pending for review.",
   "sourceThrough": "2026-12-29T01:15:00.000Z",
-  "scheduleAsOf": "2026-12-31T19:59:09.814Z",
-  "completedAt": "2026-12-31T19:59:09.958Z"
+  "scheduleAsOf": "2027-01-01T20:05:14.752Z",
+  "completedAt": "2027-01-01T20:05:14.827Z"
 }
