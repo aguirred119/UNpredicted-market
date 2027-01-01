@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-31T20:08:32.870Z",
+  "lastAttemptAt": "2027-01-01T20:22:20.816Z",
   "cadence": "Daily retrieval; upstream community results are not guaranteed to update daily.",
   "leagues": {
     "Premier League": {
@@ -8,7 +8,7 @@
       "league": "Premier League",
       "season": "2026-27",
       "status": "descriptive-statistics",
-      "generatedAt": "2026-12-31T20:08:32.870Z",
+      "generatedAt": "2027-01-01T20:22:20.816Z",
       "dataThrough": "2026-09-20",
       "completedGames": 50,
       "source": {
@@ -26,7 +26,7 @@
         "excluded": 0,
         "limitations": "Community-maintained results can be delayed or corrected. Match dates have day precision; source kickoff times are not used. Only same-season domestic league games. No cup games, injuries, lineups, xG or model probabilities."
       },
-      "scheduleAsOf": "2026-12-31T20:08:33.355Z",
+      "scheduleAsOf": "2027-01-01T20:22:21.619Z",
       "scheduleState": "matched-schedule",
       "teams": [
         {
@@ -1232,15 +1232,6 @@
       ],
       "upcoming": [
         {
-          "eventId": "13207f9928ae7f8b9c7649a7cd22d9db",
-          "home": "Leeds United",
-          "away": "Everton",
-          "eventStart": "2027-01-01T20:00:00.000Z",
-          "sourceEventId": "soccer-f89b7b521f4146d6f70cb391",
-          "sourceDate": "2027-01-01",
-          "identityBasis": "Exact explicit team aliases and competition-local calendar date; kickoff supplied by The Odds API, not verified by the day-precision results source"
-        },
-        {
           "eventId": "463e4b62d1ce56e5db8c960ad4543782",
           "home": "Brighton and Hove Albion",
           "away": "Manchester United",
@@ -1419,7 +1410,7 @@
       "league": "La Liga",
       "season": "2026-27",
       "status": "descriptive-statistics",
-      "generatedAt": "2026-12-31T20:08:32.870Z",
+      "generatedAt": "2027-01-01T20:22:20.816Z",
       "dataThrough": "2026-09-20",
       "completedGames": 69,
       "source": {
@@ -1437,7 +1428,7 @@
         "excluded": 0,
         "limitations": "Community-maintained results can be delayed or corrected. Match dates have day precision; source kickoff times are not used. Only same-season domestic league games. No cup games, injuries, lineups, xG or model probabilities."
       },
-      "scheduleAsOf": "2026-12-31T20:08:33.621Z",
+      "scheduleAsOf": "2027-01-01T20:22:21.862Z",
       "scheduleState": "matched-schedule",
       "teams": [
         {
@@ -2781,7 +2772,7 @@
       "league": "Serie A",
       "season": "2026-27",
       "status": "descriptive-statistics",
-      "generatedAt": "2026-12-31T20:08:32.870Z",
+      "generatedAt": "2027-01-01T20:22:20.816Z",
       "dataThrough": "2026-09-20",
       "completedGames": 50,
       "source": {
@@ -2799,7 +2790,7 @@
         "excluded": 0,
         "limitations": "Community-maintained results can be delayed or corrected. Match dates have day precision; source kickoff times are not used. Only same-season domestic league games. No cup games, injuries, lineups, xG or model probabilities."
       },
-      "scheduleAsOf": "2026-12-31T20:08:33.790Z",
+      "scheduleAsOf": "2027-01-01T20:22:22.012Z",
       "scheduleState": "matched-schedule",
       "teams": [
         {
@@ -4143,7 +4134,7 @@
       "league": "Bundesliga",
       "season": "2026-27",
       "status": "descriptive-statistics",
-      "generatedAt": "2026-12-31T20:08:32.870Z",
+      "generatedAt": "2027-01-01T20:22:20.816Z",
       "dataThrough": "2026-09-20",
       "completedGames": 36,
       "source": {
@@ -4161,7 +4152,7 @@
         "excluded": 0,
         "limitations": "Community-maintained results can be delayed or corrected. Match dates have day precision; source kickoff times are not used. Only same-season domestic league games. No cup games, injuries, lineups, xG or model probabilities."
       },
-      "scheduleAsOf": "2026-12-31T20:08:33.912Z",
+      "scheduleAsOf": "2027-01-01T20:22:22.279Z",
       "scheduleState": "matched-schedule",
       "teams": [
         {
@@ -5215,7 +5206,7 @@
       "league": "Ligue 1",
       "season": "2026-27",
       "status": "descriptive-statistics",
-      "generatedAt": "2026-12-31T20:08:32.870Z",
+      "generatedAt": "2027-01-01T20:22:20.816Z",
       "dataThrough": "2026-09-20",
       "completedGames": 45,
       "source": {
@@ -5233,7 +5224,7 @@
         "excluded": 0,
         "limitations": "Community-maintained results can be delayed or corrected. Match dates have day precision; source kickoff times are not used. Only same-season domestic league games. No cup games, injuries, lineups, xG or model probabilities."
       },
-      "scheduleAsOf": "2026-12-31T20:08:34.081Z",
+      "scheduleAsOf": "2027-01-01T20:22:22.526Z",
       "scheduleState": "matched-schedule",
       "teams": [
         {
@@ -6385,6 +6376,10 @@
         {
           "event": "Strasbourg at Lille",
           "reason": "No unique uncompleted source fixture for these teams and competition-local date"
+        },
+        {
+          "event": "Lille at Marseille",
+          "reason": "No unique uncompleted source fixture for these teams and competition-local date"
         }
       ]
     }
@@ -6392,31 +6387,31 @@
   "refresh": {
     "Premier League": {
       "state": "updated",
-      "attemptedAt": "2026-12-31T20:08:32.870Z",
+      "attemptedAt": "2027-01-01T20:22:20.816Z",
       "resultsChanged": false,
       "sourceFileChanged": false
     },
     "La Liga": {
       "state": "updated",
-      "attemptedAt": "2026-12-31T20:08:32.870Z",
+      "attemptedAt": "2027-01-01T20:22:20.816Z",
       "resultsChanged": false,
       "sourceFileChanged": false
     },
     "Serie A": {
       "state": "updated",
-      "attemptedAt": "2026-12-31T20:08:32.870Z",
+      "attemptedAt": "2027-01-01T20:22:20.816Z",
       "resultsChanged": false,
       "sourceFileChanged": false
     },
     "Bundesliga": {
       "state": "updated",
-      "attemptedAt": "2026-12-31T20:08:32.870Z",
+      "attemptedAt": "2027-01-01T20:22:20.816Z",
       "resultsChanged": false,
       "sourceFileChanged": false
     },
     "Ligue 1": {
       "state": "updated",
-      "attemptedAt": "2026-12-31T20:08:32.870Z",
+      "attemptedAt": "2027-01-01T20:22:20.816Z",
       "resultsChanged": false,
       "sourceFileChanged": false
     }
